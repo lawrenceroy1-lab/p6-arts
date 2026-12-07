@@ -2,7 +2,7 @@
 // No logins and no scores: T. Roy teaches, students work on paper.
 
 const UNIT_ID = new URLSearchParams(location.search).get("u") || "03";
-const BUILD = 10;               // must match "build" in content/unitXX.json (made by tools/build_unitXX.py)
+const BUILD = 11;               // must match "build" in content/unitXX.json (made by tools/build_unitXX.py)
 let D = null;
 let tab = "need";
 let cleanup = null;
@@ -149,8 +149,10 @@ function Lessons(start) {
     setHash(i);
     const s = S[i], v = s.vote;
     const pics = v && shown && (v.img || v.fig) ? [{ img: v.img, fig: v.fig }] : s.pics;
-    const pcls = s.layout === "grid6" ? "grid6" : `n${Math.min(pics.length, 3)}`;
-    view().innerHTML = withSide(`<div class="slide ${cls(s)}">
+    const pcls = s.layout === "grid6" ? "grid6" : `n${Math.min(pics.length, 4)}`;
+    const L = S.map((x, j) => x.lesson ? j : -1).filter(j => j >= 0), cur = L.filter(j => j <= i).pop();
+    const lessonBar = L.length > 1 ? `<div class="guide-pick small-pick lesson-pick">${L.map(j => `<button class="chip ${j === cur ? "on" : ""}" data-l="${j}">${B(S[j].lesson)}</button>`).join("")}</div>` : "";
+    view().innerHTML = withSide(`${lessonBar}<div class="slide ${cls(s)}">
       <div class="slide-top"><span class="routine">${B(s.routine)}</span><span class="badge">📖 p.${s.page}</span></div>
       <div class="slide-body"><h2>${B(s.title)}</h2>
         <ul class="lines">${s.lines.map(l => `<li>${B(l)}</li>`).join("")}</ul>
@@ -165,7 +167,8 @@ function Lessons(start) {
     on("ans", () => { shown = !shown; draw(); });
     on("lp", () => move(-1));
     on("ln", () => { if (i === S.length - 1) { tab = "acts"; renderTabs(); go(0); } else move(1); });
-    if (s.routine[0] === "DRAW ALONG") { view().querySelector(".slide-body").insertAdjacentHTML("beforeend", `<div class="btnrow"><button class="bigbtn pink" id="toDraw">✏️ Start drawing<span class="th">เริ่มวาด</span></button></div>`); on("toDraw", () => { tab = "draw"; renderTabs(); go(0); }); }
+    if (s.routine[0] === "DRAW ALONG") { view().querySelector(".slide-body").insertAdjacentHTML("beforeend", `<div class="btnrow"><button class="bigbtn pink" id="toDraw">✏️ Start drawing<span class="th">เริ่มวาด</span></button></div>`); on("toDraw", () => { tab = "draw"; renderTabs(); go(Math.max(0, D.guides.findIndex(x => x.id === s.guide))); }); }
+    view().querySelectorAll("[data-l]").forEach(b => b.onclick = () => { i = +b.dataset.l; shown = false; draw(); });
     onJump(k => { i = k; shown = false; draw(); });
   }
   function move(d) { const n = i + d; if (n < 0 || n >= S.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); window.scrollTo({ top: document.getElementById("tabs").offsetTop - 6, behavior: "smooth" }); }

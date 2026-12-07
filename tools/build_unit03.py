@@ -90,8 +90,12 @@ VOCAB = [v for v in VOCAB if v[0] in KEY_WORDS]          # the most important wo
 SLIDES = []
 
 
-def slide(page, routine, title, lines, pics=(), vote=None, tip=None, layout=None):
+def slide(page, routine, title, lines, pics=(), vote=None, tip=None, layout=None, lesson=None, guide=None):
     s = {"page": page, "routine": ROUTINES[routine], "title": title, "lines": list(lines), "pics": [p for p in pics]}
+    if lesson:
+        s["lesson"] = lesson          # first slide of a lesson: shown as a jump button at the top
+    if guide:
+        s["guide"] = guide            # "Start drawing" opens this draw-along guide
     if vote:
         s["vote"] = vote
     if tip:
@@ -104,7 +108,7 @@ def slide(page, routine, title, lines, pics=(), vote=None, tip=None, layout=None
 # Short and simple, following T. Roy's own Unit 3 slides. One idea and one big picture per slide.
 slide(44, "start", P("From 2D to 3D", "จาก 2 มิติ สู่ 3 มิติ"),
       [P("Light and shadow", "แสงและเงา"), P("Today we draw this beach! 🏖️", "วันนี้เราจะวาดชายหาดนี้")],
-      [pic("scenery", "slide-beach-girl.jpg")])
+      [pic("scenery", "slide-beach-girl.jpg")], lesson=P("Lesson 1: The beach", "บทที่ 1: ชายหาด"))
 slide(45, "look", P("Flat shape or solid form?", "รูปร่างแบน หรือรูปทรงสามมิติ"),
       [P("Circle → Sphere · Square → Cube", "วงกลม → ทรงกลม · สี่เหลี่ยมจัตุรัส → ลูกบาศก์")],
       [pic("flatSolid")])
@@ -166,6 +170,49 @@ slide(53, "draw", P("Drawing time!", "ถึงเวลาวาดภาพ"),
       [P("The girl and the coconut tree", "เด็กผู้หญิงกับต้นมะพร้าว"), P("Open ✏️ Draw: The beach", "เปิด ✏️ วาดภาพ: ชายหาด")],
       [pic("scenery", "slide-beach-girl.jpg")])
 
+# ---------------------------------------------------------------- LESSON 2: BLACK PENCIL SHADING AND CAST SHADOWS (book p.51 and 52)
+# Pictures: T. Roy's own step sheets (made in ChatGPT, 8 Dec 2026), cut into img/unit3/l2-*.jpg. Light always from the top left.
+L2 = lambda n, k: pic(None, f"l2-{n}-{k}.jpg")
+slide(51, "start", P("Lesson 2: Shading and shadows", "บทที่ 2: การแรเงาและเงา"),
+      [P("Black pencil shading", "การแรเงาด้วยดินสอดำ"), P("Cast shadows", "เงาตกทอด")],
+      [L2("lion", 4), L2("rabbit", 4)], lesson=P("Lesson 2: Shading and shadows", "บทที่ 2: การแรเงาและเงา"))
+slide(51, "look", P("Flat or 3D?", "แบน หรือ 3 มิติ"),
+      [P("No shading = flat. Shading = 3D!", "ไม่แรเงา = แบน แรเงา = 3 มิติ")],
+      [L2("lion", 2), L2("lion", 4)])
+slide(51, "pencil", P("Line shading", "การแรเงาด้วยเส้น"),
+      [P("Lines far apart = light. Lines close = dark.", "เส้นห่าง = อ่อน เส้นชิด = เข้ม")],
+      [pic("hatch3"), L2("puppy", 3)])
+slide(51, "look", P("Light from the top left", "แสงมาจากซ้ายบน"),
+      [P("Left side: light. Right side: dark.", "ด้านซ้าย: สว่าง ด้านขวา: มืด")],
+      [L2("girl", 4)])
+slide(51, "vote", P("Light from the top left. Which side is dark?", "แสงมาจากซ้ายบน ด้านไหนมืด"),
+      [P("A = 1 finger · B = 2 fingers", "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว")],
+      [L2("puppy", 2)],
+      vote={"options": [P("A. Left", "A. ซ้าย"), P("B. Right", "B. ขวา")], "answer": 1, "img": "img/unit3/l2-puppy-4.jpg",
+            "why": P("The side away from the light is dark.", "ด้านที่ไกลแสงจะมืด")})
+slide(51, "pencil", P("Black pencil: 4 steps", "ดินสอดำ: 4 ขั้นตอน"),
+      [P("1 Outline · 2 Inside lines · 3 Shading · 4 Dark parts and shadow", "1 เส้นรอบนอก · 2 เส้นข้างใน · 3 แรเงา · 4 ส่วนมืดและเงา")],
+      [L2("lion", 1), L2("lion", 2), L2("lion", 3), L2("lion", 4)])
+slide(52, "look", P("Cast shadow", "เงาตกทอด"),
+      [P("Light cannot pass through. A shadow falls on the ground.", "แสงผ่านไม่ได้ จึงเกิดเงาบนพื้น")],
+      [L2("rabbit", 2), L2("rabbit", 3)])
+slide(52, "vote", P("Why do we add a cast shadow?", "ทำไมต้องวาดเงาตกทอด"),
+      [P("A = 1 finger · B = 2 fingers", "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว")],
+      [L2("sheep", 3)],
+      vote={"options": [P("A. It looks real", "A. ดูสมจริง"), P("B. It looks bigger", "B. ดูใหญ่ขึ้น")], "answer": 0, "img": "img/unit3/l2-sheep-4.jpg",
+            "why": P("The cast shadow makes the picture look real.", "เงาตกทอดทำให้ภาพดูสมจริง")})
+slide(52, "colour", P("Shadow first, then colour", "แรเงาก่อน แล้วค่อยลงสี"),
+      [P("Shade with pencil. Then colour. Keep the shadow.", "แรเงาด้วยดินสอ แล้วลงสี เก็บเงาไว้")],
+      [L2("tree", 3), L2("tree", 4)])
+slide(52, "point", P("Your drawing book", "สมุดวาดเขียนของเรา"),
+      [P("Make 3 parts on each page.", "แบ่งแต่ละหน้าเป็น 3 ช่อง"),
+       P("Page 1: lion, girl, puppy (pencil only)", "หน้า 1: สิงโต เด็กผู้หญิง ลูกสุนัข (ดินสออย่างเดียว)"),
+       P("Page 2: rabbit, sheep, tree (with colour)", "หน้า 2: กระต่าย แกะ ต้นไม้ (ลงสี)")],
+      [pic(None, "l2-page1.jpg"), pic(None, "l2-page2.jpg")])
+slide(52, "draw", P("Drawing time!", "ถึงเวลาวาดภาพ"),
+      [P("6 drawings: lion, girl, puppy, rabbit, sheep, tree", "6 ภาพ: สิงโต เด็กผู้หญิง ลูกสุนัข กระต่าย แกะ ต้นไม้"), P("Open ✏️ Draw: Lion", "เปิด ✏️ วาดภาพ: สิงโต")],
+      [pic(None, "l2-page1.jpg"), pic(None, "l2-page2.jpg")], guide="lion")
+
 # ---------------------------------------------------------------- TODAY'S DRAWING: THE BEACH (book p.53), plus help for book activities 3 and 4
 PROJECT = {
     "title": P("Today's drawing: The beach", "ภาพที่เราจะวาดวันนี้: ชายหาด"),
@@ -173,6 +220,10 @@ PROJECT = {
     "goal": pic("scenery", "slide-beach-girl.jpg", P("We draw this!", "เราจะวาดภาพนี้")),
     "check": [P("Light on the left", "ซ้ายสว่าง"), P("Dark on the right", "ขวามืด"), P("Cast shadows on the sand", "เงาทอดบนทราย")],
 }
+PENCIL_NAMES = [P("Outline", "เส้นรอบนอก"), P("Inside lines", "เส้นข้างใน"), P("Line shading", "แรเงาด้วยเส้น"), P("Dark parts and shadow", "ส่วนมืดและเงา")]
+COLOUR_NAMES = [P("Outline and inside lines", "เส้นรอบนอกและเส้นข้างใน"), P("Line shading", "แรเงาด้วยเส้น"), P("Cast shadow", "เงาตกทอด"), P("Colour", "ลงสี")]
+PENCIL_CHECK = [P("Light on the left", "ซ้ายสว่าง"), P("Dark on the right", "ขวามืด"), P("Shadow on the ground", "เงาบนพื้น")]
+COLOUR_CHECK = PENCIL_CHECK + [P("Colour on top, shadow still there", "ลงสีแล้ว เงายังอยู่")]
 GUIDES = [
     {"id": "beach", "page": 53, "title": P("The beach", "ชายหาด"),
      "imgs": ["img/unit3/slide-beach-step1.jpg", "img/unit3/slide-beach-step2.jpg", "img/unit3/slide-beach-step3.jpg", "img/unit3/slide-beach-step4.jpg", "img/unit3/slide-beach-step5.jpg"],
@@ -183,6 +234,42 @@ GUIDES = [
         P("Add coconuts, a face, and a little crab.", "เติมมะพร้าว ใบหน้า และปูตัวเล็ก"),
         P("Colour the sea, sand, tree, and girl.", "ลงสีทะเล ทราย ต้นไม้ และเด็กผู้หญิง"),
         P("Light left. Dark right. Shadows on sand.", "ซ้ายสว่าง ขวามืด เงาทอดบนทราย")]},
+] + [
+    {"id": gid, "page": pg, "title": title, "imgs": [f"img/unit3/l2-{gid}-{k}.jpg" for k in (1, 2, 3, 4)],
+     "goal": pic(None, f"l2-{gid}-4.jpg", P("We draw this!", "เราจะวาดภาพนี้")),
+     "names": names, "steps": steps, "check": check}
+    for gid, pg, title, names, steps, check in [
+        (gid, 51, title, PENCIL_NAMES, [P("Draw the outside shape only.", "วาดเส้นรอบนอกอย่างเดียว"), s2, s3, s4], PENCIL_CHECK)
+        for gid, title, s2, s3, s4 in [
+            ("lion", P("Lion (pencil)", "สิงโต (ดินสอ)"),
+             P("Add the face, mane, paws and tail.", "เติมหน้า แผงคอ อุ้งเท้า และหาง"),
+             P("Draw light lines on the right side.", "ลากเส้นเบา ๆ ที่ด้านขวา"),
+             P("Make the mane and right side darker. Add a shadow.", "ทำแผงคอและด้านขวาให้เข้มขึ้น เติมเงา")),
+            ("girl", P("Girl and chicken (pencil)", "เด็กผู้หญิงกับไก่ (ดินสอ)"),
+             P("Add the face, hair, dress, bowl and feathers.", "เติมหน้า ผม ชุด ชาม และขนไก่"),
+             P("Shade the hair, the dress and the chicken.", "แรเงาผม ชุด และไก่"),
+             P("Make the hair and dress dark. Add shadows.", "ทำผมและชุดให้เข้ม เติมเงา")),
+            ("puppy", P("Puppy (pencil)", "ลูกสุนัข (ดินสอ)"),
+             P("Add the eyes, nose, mouth, ears and spots.", "เติมตา จมูก ปาก หู และจุด"),
+             P("Shade the right side and the ears.", "แรเงาด้านขวาและหู"),
+             P("Fill the ears and spots dark. Add a shadow.", "ระบายหูและจุดให้เข้ม เติมเงา")),
+        ]
+    ] + [
+        (gid, 52, title, COLOUR_NAMES, [s1, P("Shade the right side with pencil.", "แรเงาด้านขวาด้วยดินสอ"),
+                                        P("Add a shadow on the ground, bottom right.", "เติมเงาบนพื้น ทางขวาล่าง"), s4], COLOUR_CHECK)
+        for gid, title, s1, s4 in [
+            ("rabbit", P("Rabbit (colour)", "กระต่าย (ลงสี)"),
+             P("Draw the rabbit and the carrot.", "วาดกระต่ายและแครอท"),
+             P("Colour it: pale blue-grey, orange carrot. Keep the shadow.", "ลงสี: ฟ้าเทาอ่อน แครอทสีส้ม เก็บเงาไว้")),
+            ("sheep", P("Sheep (colour)", "แกะ (ลงสี)"),
+             P("Draw the sheep, the wool curls and the legs.", "วาดแกะ ขนหยิก และขา"),
+             P("Colour it: cream wool, soft brown shade. Keep the shadow.", "ลงสี: ขนสีครีม เงาน้ำตาลอ่อน เก็บเงาไว้")),
+            ("tree", P("Tree (colour)", "ต้นไม้ (ลงสี)"),
+             P("Draw the leaves, the trunk and the roots.", "วาดพุ่มใบ ลำต้น และราก"),
+             P("Colour it: light green left, dark green right. Keep the shadow.", "ลงสี: เขียวอ่อนด้านซ้าย เขียวเข้มด้านขวา เก็บเงาไว้")),
+        ]
+    ]
+] + [
     {"id": "ball", "page": 56, "title": P("Help: a shaded ball (Activity 3)", "ช่วยวาด: ลูกบอลแรเงา (กิจกรรมที่ 3)"), "steps": [
         P("Draw a circle.", "วาดวงกลม"),
         P("Draw a small sun. Mark the bright spot.", "วาดดวงอาทิตย์เล็ก ๆ ทำเครื่องหมายจุดสว่าง"),
@@ -323,7 +410,7 @@ unit = {
     "project": PROJECT,
     "guides": GUIDES,
     "build": SITE_BUILD,
-    "drawTab": {"e": "✏️", "en": "Draw: The beach", "th": "วาดภาพ: ชายหาด"},
+    "drawTab": {"e": "✏️", "en": "Draw", "th": "วาดภาพ"},
     "activities": ACTIVITIES,
     "rubric": RUBRIC,
     "test": {"pages": "p.59 to 61", "questions": TEST},

@@ -203,6 +203,10 @@
      "fig": "scenery",
      "img": "img/unit3/slide-beach-girl.jpg"
     }
+   ],
+   "lesson": [
+    "Lesson 1: The beach",
+    "บทที่ 1: ชายหาด"
    ]
   },
   {
@@ -701,6 +705,335 @@
      "img": "img/unit3/slide-beach-girl.jpg"
     }
    ]
+  },
+  {
+   "page": 51,
+   "routine": [
+    "UNIT 3",
+    "หน่วยที่ 3"
+   ],
+   "title": [
+    "Lesson 2: Shading and shadows",
+    "บทที่ 2: การแรเงาและเงา"
+   ],
+   "lines": [
+    [
+     "Black pencil shading",
+     "การแรเงาด้วยดินสอดำ"
+    ],
+    [
+     "Cast shadows",
+     "เงาตกทอด"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-lion-4.jpg"
+    },
+    {
+     "img": "img/unit3/l2-rabbit-4.jpg"
+    }
+   ],
+   "lesson": [
+    "Lesson 2: Shading and shadows",
+    "บทที่ 2: การแรเงาและเงา"
+   ]
+  },
+  {
+   "page": 51,
+   "routine": [
+    "LOOK AND COMPARE",
+    "ดูและเปรียบเทียบ"
+   ],
+   "title": [
+    "Flat or 3D?",
+    "แบน หรือ 3 มิติ"
+   ],
+   "lines": [
+    [
+     "No shading = flat. Shading = 3D!",
+     "ไม่แรเงา = แบน แรเงา = 3 มิติ"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-lion-2.jpg"
+    },
+    {
+     "img": "img/unit3/l2-lion-4.jpg"
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "routine": [
+    "PENCIL PRACTICE",
+    "ฝึกใช้ดินสอ"
+   ],
+   "title": [
+    "Line shading",
+    "การแรเงาด้วยเส้น"
+   ],
+   "lines": [
+    [
+     "Lines far apart = light. Lines close = dark.",
+     "เส้นห่าง = อ่อน เส้นชิด = เข้ม"
+    ]
+   ],
+   "pics": [
+    {
+     "fig": "hatch3"
+    },
+    {
+     "img": "img/unit3/l2-puppy-3.jpg"
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "routine": [
+    "LOOK AND COMPARE",
+    "ดูและเปรียบเทียบ"
+   ],
+   "title": [
+    "Light from the top left",
+    "แสงมาจากซ้ายบน"
+   ],
+   "lines": [
+    [
+     "Left side: light. Right side: dark.",
+     "ด้านซ้าย: สว่าง ด้านขวา: มืด"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-girl-4.jpg"
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Light from the top left. Which side is dark?",
+    "แสงมาจากซ้ายบน ด้านไหนมืด"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-puppy-2.jpg"
+    }
+   ],
+   "vote": {
+    "options": [
+     [
+      "A. Left",
+      "A. ซ้าย"
+     ],
+     [
+      "B. Right",
+      "B. ขวา"
+     ]
+    ],
+    "answer": 1,
+    "img": "img/unit3/l2-puppy-4.jpg",
+    "why": [
+     "The side away from the light is dark.",
+     "ด้านที่ไกลแสงจะมืด"
+    ]
+   }
+  },
+  {
+   "page": 51,
+   "routine": [
+    "PENCIL PRACTICE",
+    "ฝึกใช้ดินสอ"
+   ],
+   "title": [
+    "Black pencil: 4 steps",
+    "ดินสอดำ: 4 ขั้นตอน"
+   ],
+   "lines": [
+    [
+     "1 Outline · 2 Inside lines · 3 Shading · 4 Dark parts and shadow",
+     "1 เส้นรอบนอก · 2 เส้นข้างใน · 3 แรเงา · 4 ส่วนมืดและเงา"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-lion-1.jpg"
+    },
+    {
+     "img": "img/unit3/l2-lion-2.jpg"
+    },
+    {
+     "img": "img/unit3/l2-lion-3.jpg"
+    },
+    {
+     "img": "img/unit3/l2-lion-4.jpg"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "routine": [
+    "LOOK AND COMPARE",
+    "ดูและเปรียบเทียบ"
+   ],
+   "title": [
+    "Cast shadow",
+    "เงาตกทอด"
+   ],
+   "lines": [
+    [
+     "Light cannot pass through. A shadow falls on the ground.",
+     "แสงผ่านไม่ได้ จึงเกิดเงาบนพื้น"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-rabbit-2.jpg"
+    },
+    {
+     "img": "img/unit3/l2-rabbit-3.jpg"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Why do we add a cast shadow?",
+    "ทำไมต้องวาดเงาตกทอด"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-sheep-3.jpg"
+    }
+   ],
+   "vote": {
+    "options": [
+     [
+      "A. It looks real",
+      "A. ดูสมจริง"
+     ],
+     [
+      "B. It looks bigger",
+      "B. ดูใหญ่ขึ้น"
+     ]
+    ],
+    "answer": 0,
+    "img": "img/unit3/l2-sheep-4.jpg",
+    "why": [
+     "The cast shadow makes the picture look real.",
+     "เงาตกทอดทำให้ภาพดูสมจริง"
+    ]
+   }
+  },
+  {
+   "page": 52,
+   "routine": [
+    "COLOUR SHADING",
+    "การลงสีแสงเงา"
+   ],
+   "title": [
+    "Shadow first, then colour",
+    "แรเงาก่อน แล้วค่อยลงสี"
+   ],
+   "lines": [
+    [
+     "Shade with pencil. Then colour. Keep the shadow.",
+     "แรเงาด้วยดินสอ แล้วลงสี เก็บเงาไว้"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-tree-3.jpg"
+    },
+    {
+     "img": "img/unit3/l2-tree-4.jpg"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "Your drawing book",
+    "สมุดวาดเขียนของเรา"
+   ],
+   "lines": [
+    [
+     "Make 3 parts on each page.",
+     "แบ่งแต่ละหน้าเป็น 3 ช่อง"
+    ],
+    [
+     "Page 1: lion, girl, puppy (pencil only)",
+     "หน้า 1: สิงโต เด็กผู้หญิง ลูกสุนัข (ดินสออย่างเดียว)"
+    ],
+    [
+     "Page 2: rabbit, sheep, tree (with colour)",
+     "หน้า 2: กระต่าย แกะ ต้นไม้ (ลงสี)"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-page1.jpg"
+    },
+    {
+     "img": "img/unit3/l2-page2.jpg"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "routine": [
+    "DRAW ALONG",
+    "วาดตาม"
+   ],
+   "title": [
+    "Drawing time!",
+    "ถึงเวลาวาดภาพ"
+   ],
+   "lines": [
+    [
+     "6 drawings: lion, girl, puppy, rabbit, sheep, tree",
+     "6 ภาพ: สิงโต เด็กผู้หญิง ลูกสุนัข กระต่าย แกะ ต้นไม้"
+    ],
+    [
+     "Open ✏️ Draw: Lion",
+     "เปิด ✏️ วาดภาพ: สิงโต"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit3/l2-page1.jpg"
+    },
+    {
+     "img": "img/unit3/l2-page2.jpg"
+    }
+   ],
+   "guide": "lion"
   }
  ],
  "project": {
@@ -793,6 +1126,444 @@
    ]
   },
   {
+   "id": "lion",
+   "page": 51,
+   "title": [
+    "Lion (pencil)",
+    "สิงโต (ดินสอ)"
+   ],
+   "imgs": [
+    "img/unit3/l2-lion-1.jpg",
+    "img/unit3/l2-lion-2.jpg",
+    "img/unit3/l2-lion-3.jpg",
+    "img/unit3/l2-lion-4.jpg"
+   ],
+   "goal": {
+    "img": "img/unit3/l2-lion-4.jpg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Outline",
+     "เส้นรอบนอก"
+    ],
+    [
+     "Inside lines",
+     "เส้นข้างใน"
+    ],
+    [
+     "Line shading",
+     "แรเงาด้วยเส้น"
+    ],
+    [
+     "Dark parts and shadow",
+     "ส่วนมืดและเงา"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw the outside shape only.",
+     "วาดเส้นรอบนอกอย่างเดียว"
+    ],
+    [
+     "Add the face, mane, paws and tail.",
+     "เติมหน้า แผงคอ อุ้งเท้า และหาง"
+    ],
+    [
+     "Draw light lines on the right side.",
+     "ลากเส้นเบา ๆ ที่ด้านขวา"
+    ],
+    [
+     "Make the mane and right side darker. Add a shadow.",
+     "ทำแผงคอและด้านขวาให้เข้มขึ้น เติมเงา"
+    ]
+   ],
+   "check": [
+    [
+     "Light on the left",
+     "ซ้ายสว่าง"
+    ],
+    [
+     "Dark on the right",
+     "ขวามืด"
+    ],
+    [
+     "Shadow on the ground",
+     "เงาบนพื้น"
+    ]
+   ]
+  },
+  {
+   "id": "girl",
+   "page": 51,
+   "title": [
+    "Girl and chicken (pencil)",
+    "เด็กผู้หญิงกับไก่ (ดินสอ)"
+   ],
+   "imgs": [
+    "img/unit3/l2-girl-1.jpg",
+    "img/unit3/l2-girl-2.jpg",
+    "img/unit3/l2-girl-3.jpg",
+    "img/unit3/l2-girl-4.jpg"
+   ],
+   "goal": {
+    "img": "img/unit3/l2-girl-4.jpg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Outline",
+     "เส้นรอบนอก"
+    ],
+    [
+     "Inside lines",
+     "เส้นข้างใน"
+    ],
+    [
+     "Line shading",
+     "แรเงาด้วยเส้น"
+    ],
+    [
+     "Dark parts and shadow",
+     "ส่วนมืดและเงา"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw the outside shape only.",
+     "วาดเส้นรอบนอกอย่างเดียว"
+    ],
+    [
+     "Add the face, hair, dress, bowl and feathers.",
+     "เติมหน้า ผม ชุด ชาม และขนไก่"
+    ],
+    [
+     "Shade the hair, the dress and the chicken.",
+     "แรเงาผม ชุด และไก่"
+    ],
+    [
+     "Make the hair and dress dark. Add shadows.",
+     "ทำผมและชุดให้เข้ม เติมเงา"
+    ]
+   ],
+   "check": [
+    [
+     "Light on the left",
+     "ซ้ายสว่าง"
+    ],
+    [
+     "Dark on the right",
+     "ขวามืด"
+    ],
+    [
+     "Shadow on the ground",
+     "เงาบนพื้น"
+    ]
+   ]
+  },
+  {
+   "id": "puppy",
+   "page": 51,
+   "title": [
+    "Puppy (pencil)",
+    "ลูกสุนัข (ดินสอ)"
+   ],
+   "imgs": [
+    "img/unit3/l2-puppy-1.jpg",
+    "img/unit3/l2-puppy-2.jpg",
+    "img/unit3/l2-puppy-3.jpg",
+    "img/unit3/l2-puppy-4.jpg"
+   ],
+   "goal": {
+    "img": "img/unit3/l2-puppy-4.jpg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Outline",
+     "เส้นรอบนอก"
+    ],
+    [
+     "Inside lines",
+     "เส้นข้างใน"
+    ],
+    [
+     "Line shading",
+     "แรเงาด้วยเส้น"
+    ],
+    [
+     "Dark parts and shadow",
+     "ส่วนมืดและเงา"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw the outside shape only.",
+     "วาดเส้นรอบนอกอย่างเดียว"
+    ],
+    [
+     "Add the eyes, nose, mouth, ears and spots.",
+     "เติมตา จมูก ปาก หู และจุด"
+    ],
+    [
+     "Shade the right side and the ears.",
+     "แรเงาด้านขวาและหู"
+    ],
+    [
+     "Fill the ears and spots dark. Add a shadow.",
+     "ระบายหูและจุดให้เข้ม เติมเงา"
+    ]
+   ],
+   "check": [
+    [
+     "Light on the left",
+     "ซ้ายสว่าง"
+    ],
+    [
+     "Dark on the right",
+     "ขวามืด"
+    ],
+    [
+     "Shadow on the ground",
+     "เงาบนพื้น"
+    ]
+   ]
+  },
+  {
+   "id": "rabbit",
+   "page": 52,
+   "title": [
+    "Rabbit (colour)",
+    "กระต่าย (ลงสี)"
+   ],
+   "imgs": [
+    "img/unit3/l2-rabbit-1.jpg",
+    "img/unit3/l2-rabbit-2.jpg",
+    "img/unit3/l2-rabbit-3.jpg",
+    "img/unit3/l2-rabbit-4.jpg"
+   ],
+   "goal": {
+    "img": "img/unit3/l2-rabbit-4.jpg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Outline and inside lines",
+     "เส้นรอบนอกและเส้นข้างใน"
+    ],
+    [
+     "Line shading",
+     "แรเงาด้วยเส้น"
+    ],
+    [
+     "Cast shadow",
+     "เงาตกทอด"
+    ],
+    [
+     "Colour",
+     "ลงสี"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw the rabbit and the carrot.",
+     "วาดกระต่ายและแครอท"
+    ],
+    [
+     "Shade the right side with pencil.",
+     "แรเงาด้านขวาด้วยดินสอ"
+    ],
+    [
+     "Add a shadow on the ground, bottom right.",
+     "เติมเงาบนพื้น ทางขวาล่าง"
+    ],
+    [
+     "Colour it: pale blue-grey, orange carrot. Keep the shadow.",
+     "ลงสี: ฟ้าเทาอ่อน แครอทสีส้ม เก็บเงาไว้"
+    ]
+   ],
+   "check": [
+    [
+     "Light on the left",
+     "ซ้ายสว่าง"
+    ],
+    [
+     "Dark on the right",
+     "ขวามืด"
+    ],
+    [
+     "Shadow on the ground",
+     "เงาบนพื้น"
+    ],
+    [
+     "Colour on top, shadow still there",
+     "ลงสีแล้ว เงายังอยู่"
+    ]
+   ]
+  },
+  {
+   "id": "sheep",
+   "page": 52,
+   "title": [
+    "Sheep (colour)",
+    "แกะ (ลงสี)"
+   ],
+   "imgs": [
+    "img/unit3/l2-sheep-1.jpg",
+    "img/unit3/l2-sheep-2.jpg",
+    "img/unit3/l2-sheep-3.jpg",
+    "img/unit3/l2-sheep-4.jpg"
+   ],
+   "goal": {
+    "img": "img/unit3/l2-sheep-4.jpg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Outline and inside lines",
+     "เส้นรอบนอกและเส้นข้างใน"
+    ],
+    [
+     "Line shading",
+     "แรเงาด้วยเส้น"
+    ],
+    [
+     "Cast shadow",
+     "เงาตกทอด"
+    ],
+    [
+     "Colour",
+     "ลงสี"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw the sheep, the wool curls and the legs.",
+     "วาดแกะ ขนหยิก และขา"
+    ],
+    [
+     "Shade the right side with pencil.",
+     "แรเงาด้านขวาด้วยดินสอ"
+    ],
+    [
+     "Add a shadow on the ground, bottom right.",
+     "เติมเงาบนพื้น ทางขวาล่าง"
+    ],
+    [
+     "Colour it: cream wool, soft brown shade. Keep the shadow.",
+     "ลงสี: ขนสีครีม เงาน้ำตาลอ่อน เก็บเงาไว้"
+    ]
+   ],
+   "check": [
+    [
+     "Light on the left",
+     "ซ้ายสว่าง"
+    ],
+    [
+     "Dark on the right",
+     "ขวามืด"
+    ],
+    [
+     "Shadow on the ground",
+     "เงาบนพื้น"
+    ],
+    [
+     "Colour on top, shadow still there",
+     "ลงสีแล้ว เงายังอยู่"
+    ]
+   ]
+  },
+  {
+   "id": "tree",
+   "page": 52,
+   "title": [
+    "Tree (colour)",
+    "ต้นไม้ (ลงสี)"
+   ],
+   "imgs": [
+    "img/unit3/l2-tree-1.jpg",
+    "img/unit3/l2-tree-2.jpg",
+    "img/unit3/l2-tree-3.jpg",
+    "img/unit3/l2-tree-4.jpg"
+   ],
+   "goal": {
+    "img": "img/unit3/l2-tree-4.jpg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Outline and inside lines",
+     "เส้นรอบนอกและเส้นข้างใน"
+    ],
+    [
+     "Line shading",
+     "แรเงาด้วยเส้น"
+    ],
+    [
+     "Cast shadow",
+     "เงาตกทอด"
+    ],
+    [
+     "Colour",
+     "ลงสี"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw the leaves, the trunk and the roots.",
+     "วาดพุ่มใบ ลำต้น และราก"
+    ],
+    [
+     "Shade the right side with pencil.",
+     "แรเงาด้านขวาด้วยดินสอ"
+    ],
+    [
+     "Add a shadow on the ground, bottom right.",
+     "เติมเงาบนพื้น ทางขวาล่าง"
+    ],
+    [
+     "Colour it: light green left, dark green right. Keep the shadow.",
+     "ลงสี: เขียวอ่อนด้านซ้าย เขียวเข้มด้านขวา เก็บเงาไว้"
+    ]
+   ],
+   "check": [
+    [
+     "Light on the left",
+     "ซ้ายสว่าง"
+    ],
+    [
+     "Dark on the right",
+     "ขวามืด"
+    ],
+    [
+     "Shadow on the ground",
+     "เงาบนพื้น"
+    ],
+    [
+     "Colour on top, shadow still there",
+     "ลงสีแล้ว เงายังอยู่"
+    ]
+   ]
+  },
+  {
    "id": "ball",
    "page": 56,
    "title": [
@@ -853,11 +1624,11 @@
    ]
   }
  ],
- "build": 10,
+ "build": 11,
  "drawTab": {
   "e": "✏️",
-  "en": "Draw: The beach",
-  "th": "วาดภาพ: ชายหาด"
+  "en": "Draw",
+  "th": "วาดภาพ"
  },
  "activities": [
   {

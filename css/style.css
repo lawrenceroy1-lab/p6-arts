@@ -283,3 +283,6 @@ body.big .with-side { grid-template-columns: 1fr; }
 .match-book .mb-item svg { width: 100%; height: 220px; display: block; }
 .match-book .no { position: absolute; top: 6px; left: 8px; background: var(--title); color: #fff; width: 32px; height: 32px; border-radius: 50%; font-weight: 900; display: flex; align-items: center; justify-content: center; z-index: 1; }
 .match-book .no.let { background: var(--art1); }
+.lesson-pick { margin: 0 0 12px; border-top: 0; padding-top: 0; }
+.pics.n4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 640px) { .pics.n4 { grid-template-columns: repeat(2, 1fr); } }
