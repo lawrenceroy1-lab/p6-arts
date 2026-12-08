@@ -138,7 +138,7 @@ CHECK = [P("Strong: it does not fall apart", "แข็งแรง: ไม่�
 GUIDES = [
     {"id": "doll", "page": 66, "title": P("Princess doll", "ตุ๊กตาเจ้าหญิง"), "goal": pic("clayFinal:doll", "doll.jpg", P("We make this!", "เราจะปั้นแบบนี้")), "check": CHECK, "steps": [
         P("Make a cone. Spread the bottom out: the skirt.", "ปั้นเป็นกรวย กดขอบล่างให้บาน: กระโปรง"),
-        P("Roll a ball: the head. Add a tiny nose. Pencil: eyes and mouth. Roll 2 thin sausages: arms.", "ปั้นลูกกลม: หัว ติดจมูกเล็ก ดินสอ: ตาและปาก ปั้นไส้กรอกเล็ก 2 เส้น: แขน"),
+        P("Make the head with a face, hair and a crown. Roll 2 thin sausages: arms.", "ปั้นหัว มีหน้า ผม และมงกุฎ ปั้นไส้กรอกเล็ก 2 เส้น: แขน"),
         P("Put the head on top of the cone.", "วางหัวบนยอดกรวย"),
         P("Stick the arms on the sides. Make a nice pose.", "ติดแขนที่ด้านข้าง จัดท่าให้สวย")]},
     {"id": "bun", "page": 67, "title": P("Cutie Bun", "หนูจุก"), "goal": pic("clayFinal:bun", "bun.jpg", P("We make this!", "เราจะปั้นแบบนี้")), "check": CHECK, "steps": [
@@ -155,7 +155,7 @@ GUIDES = [
         P("Make 2 ovals: a big one (body) and a small one (head).", "ปั้นวงรี 2 ก้อน: ก้อนใหญ่ (ลำตัว) ก้อนเล็ก (หัว)"),
         P("Make small parts: 2 ears, 2 eyes, 2 white teeth.", "ปั้นชิ้นเล็ก: หู 2 ข้าง ตา 2 ข้าง ฟันขาว 2 ซี่"),
         P("Stick the parts on the head. Pencil: nose and mouth.", "ติดชิ้นส่วนบนหัว ดินสอ: จมูกและปาก"),
-        P("Use a toothpick to join the head to the body.", "ใช้ไม้จิ้มฟันยึดหัวกับลำตัว")]},
+        P("Use a toothpick to join the head to the body. Add 4 short legs.", "ใช้ไม้จิ้มฟันยึดหัวกับลำตัว ติดขาสั้น 2 คู่")]},
     {"id": "elephant", "page": 70, "title": P("Elephant", "ช้าง"), "goal": pic("clayFinal:elephant", "elephant.jpg", P("We make this!", "เราจะปั้นแบบนี้")), "check": CHECK, "steps": [
         P("Roll a big ball. Squeeze it into an oval: the body.", "ปั้นลูกกลมใหญ่ บีบให้เป็นวงรี: ลำตัว"),
         P("Roll 4 thick sausages: the legs. Stick them under the body.", "ปั้นไส้กรอกอ้วน 4 ชิ้น: ขา ติดใต้ลำตัว"),
@@ -171,8 +171,71 @@ GUIDES = [
     {"id": "relief", "page": 72, "title": P("Clay flowers (high relief)", "ดอกไม้นูนสูง"), "goal": pic("clayFinal:relief", "relief.jpg", P("We make this!", "เราจะปั้นแบบนี้")), "check": CHECK, "steps": [
         P("Flatten clay into a thin sheet. Trim it into a rectangle.", "กดดินเป็นแผ่นบาง ตัดเป็นสี่เหลี่ยม"),
         P("Make the parts: petals, centres, stems and leaves.", "ปั้นชิ้นส่วน: กลีบ เกสร ก้าน และใบ"),
-        P("Arrange the flowers. Pencil: blend the joins and draw the background.", "จัดวางดอกไม้ ดินสอ: เกลี่ยรอยต่อและวาดลายพื้นหลัง")]},
+        P("Arrange the flowers. Blend the joins. Pencil: dots in the background.", "จัดวางดอกไม้ เกลี่ยรอยต่อ ดินสอ: จิ้มจุดที่พื้นหลัง")]},
 ]
+
+# ---------------------------------------------------------------- HOW-TO LINES AND PICTURES FOR EACH STEP
+# Pictures: T. Roy's own clay step sheets (made in ChatGPT, 8 Dec 2026), cut into img/unit4/<id>-<step>.jpg.
+# "how": short extra lines under each step (face, hair, crown, toothpick...). One list per step.
+TP = P("Push half a toothpick in. Leave half sticking out.", "เสียบไม้จิ้มฟันครึ่งหนึ่ง ให้โผล่ออกมาครึ่งหนึ่ง")
+HOW = {
+    "doll": [
+        [P("Roll a big pink ball.", "ปั้นดินสีชมพูเป็นลูกกลมใหญ่"), P("Pull the top up into a point: a cone.", "ดึงด้านบนขึ้นให้แหลม: เป็นกรวย"), P("Press the bottom edge out wide.", "กดขอบล่างให้บานออก")],
+        [P("Head: roll a peach ball.", "หัว: ปั้นลูกกลมสีเนื้อ"),
+         P("Face: 2 tiny black balls for eyes. A tiny ball for the nose. Pencil tip: a smile.", "หน้า: ลูกกลมดำเล็ก 2 ลูกเป็นตา ลูกกลมจิ๋วเป็นจมูก ปลายดินสอ: กดเป็นยิ้ม"),
+         P("Hair: flatten brown clay. Wrap it over the top and back of the head. Pencil: hair lines.", "ผม: กดดินสีน้ำตาลให้แบน ห่อด้านบนและด้านหลังของหัว ดินสอ: ขีดเส้นผม"),
+         P("Crown: flatten a yellow strip. Cut points on top. Bend it into a ring. Press it on the hair.", "มงกุฎ: กดดินสีเหลืองเป็นแถบแบน ตัดยอดแหลม งอเป็นวง กดติดบนผม"),
+         P("Arms: roll 2 thin peach sausages.", "แขน: ปั้นไส้กรอกเล็กสีเนื้อ 2 เส้น")],
+        [P("Push half a toothpick into the top of the cone.", "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ยอดกรวย"), P("Push the head down onto the toothpick.", "กดหัวลงบนไม้จิ้มฟัน"), P("Hold it gently until it stays.", "จับเบา ๆ จนหัวติดแน่น")],
+        [P("Press the top of each arm just under the head.", "กดปลายแขนด้านบนติดใต้หัว"), P("Bend the arms. The hands meet in front.", "งอแขน ให้มือมาจับกันด้านหน้า"), P("Smooth the joins with your finger.", "ใช้นิ้วเกลี่ยรอยต่อให้เรียบ")]],
+    "bun": [
+        [P("Head: roll a peach ball. Ears: 2 tiny flat balls on the sides.", "หัว: ปั้นลูกกลมสีเนื้อ หู: ลูกกลมแบนเล็ก 2 ลูกที่ด้านข้าง"),
+         P("Face: 2 tiny black balls for eyes. A tiny ball for the nose. Pencil tip: a smile.", "หน้า: ลูกกลมดำเล็ก 2 ลูกเป็นตา ลูกกลมจิ๋วเป็นจมูก ปลายดินสอ: กดเป็นยิ้ม"),
+         P("Hair: flatten black clay over the top of the head.", "ผม: กดดินสีดำให้แบน แปะบนหัว"),
+         P("Bun: roll a small black ball. Press it on top.", "จุก: ปั้นลูกกลมดำเล็ก กดติดบนหัว")],
+        [P("Top: a blue oval.", "เสื้อ: วงรีสีฟ้า"), P("Thai pants: a red oval under it. Pencil: fold lines.", "กางเกงไทย: วงรีสีแดงด้านล่าง ดินสอ: ขีดรอยพับ"),
+         P("Arms: 2 peach sausages on the sides.", "แขน: ไส้กรอกสีเนื้อ 2 เส้นที่ด้านข้าง"), P("Legs: 2 short fat sausages under the pants.", "ขา: ไส้กรอกอ้วนสั้น 2 ชิ้นใต้กางเกง")],
+        [P("Push half a toothpick into the top of the body.", "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ด้านบนของลำตัว"), P("Leave half sticking out.", "ให้โผล่ออกมาครึ่งหนึ่ง"), P("Push the head down onto it.", "กดหัวลงบนไม้จิ้มฟัน")],
+        [P("Turn the head a little.", "หมุนหัวเล็กน้อย"), P("Bend the arms or legs.", "งอแขนหรือขา"), P("Smooth any joins.", "เกลี่ยรอยต่อให้เรียบ")]],
+    "tank": [
+        [P("Roll a green ball.", "ปั้นดินสีเขียวเป็นลูกกลม"), P("Press each side flat on the table.", "กดแต่ละด้านกับโต๊ะให้แบน"), P("Make the corners sharp.", "ทำมุมให้คม")],
+        [P("Small green block: press it on top.", "ก้อนสี่เหลี่ยมเล็กสีเขียว: กดติดด้านบน"), P("Wheels: roll 4 grey balls. Press them flat.", "ล้อ: ปั้นลูกกลมสีเทา 4 ลูก กดให้แบน"), P("Stick the wheels on the sides.", "ติดล้อที่ด้านข้าง")],
+        [P("Pencil tip: poke 2 small window holes on the top block.", "ปลายดินสอ: เจาะรูหน้าต่างเล็ก 2 รูบนก้อนบน"), P("Pencil side: press long lines on the body.", "ข้างดินสอ: กดเส้นยาวบนตัวรถ")],
+        [P("Gun: put half a toothpick inside a long thin green sausage.", "ปืน: ใส่ไม้จิ้มฟันครึ่งหนึ่งในไส้กรอกยาวเส้นเล็กสีเขียว"), P("Push the gun into the top block.", "เสียบปืนเข้าที่ก้อนบน"),
+         P("Lights: 2 tiny yellow balls on the front.", "ไฟ: ลูกกลมเหลืองเล็ก 2 ลูกที่ด้านหน้า")]],
+    "hippo": [
+        [P("Big purple ball: squeeze it into an oval (body).", "ลูกกลมม่วงใหญ่: บีบเป็นวงรี (ลำตัว)"), P("Small purple ball: a small oval (head).", "ลูกกลมม่วงเล็ก: บีบเป็นวงรีเล็ก (หัว)")],
+        [P("Ears: 2 small balls. Press a thumb in the middle.", "หู: ลูกกลมเล็ก 2 ลูก ใช้นิ้วโป้งกดตรงกลาง"), P("Eyes: 2 tiny white balls and 2 tinier black balls.", "ตา: ลูกกลมขาวเล็ก 2 ลูก และลูกกลมดำจิ๋ว 2 ลูก"),
+         P("Teeth: 2 small white squares.", "ฟัน: สี่เหลี่ยมเล็กสีขาว 2 ชิ้น")],
+        [P("Ears on top. Eyes above the middle.", "หูด้านบน ตาเหนือกลางหัว"), P("Pencil tip: 2 nose holes and a big smile.", "ปลายดินสอ: จิ้มรูจมูก 2 รู และกดเป็นยิ้มกว้าง"), P("Teeth: press them under the smile.", "ฟัน: กดติดใต้ปาก")],
+        [P("Push half a toothpick into the front of the body.", "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ด้านหน้าของลำตัว"), P("Push the head onto it.", "กดหัวลงบนไม้จิ้มฟัน"),
+         P("Legs: 4 short fat sausages under the body.", "ขา: ไส้กรอกอ้วนสั้น 4 ชิ้นใต้ลำตัว")]],
+    "elephant": [
+        [P("Squeeze the ball with both hands to make it long.", "ใช้สองมือบีบลูกกลมให้ยาวออก")],
+        [P("Make all 4 legs the same length, so it stands.", "ทำขาทั้ง 4 ให้ยาวเท่ากัน ช้างจะได้ยืนได้"), P("Press them on firmly.", "กดให้ติดแน่น")],
+        [P("Push half a toothpick into the front of the body.", "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ด้านหน้าของลำตัว"), P("Push the head onto it.", "กดหัวลงบนไม้จิ้มฟัน")],
+        [P("Trunk: thick at the top, thin at the end. Curl it a little.", "งวง: โคนอ้วน ปลายเล็ก งอเล็กน้อย"), P("Tail: a tiny thin sausage at the back.", "หาง: ไส้กรอกเส้นเล็กจิ๋วที่ด้านหลัง")],
+        [P("Press 2 balls big and flat.", "กดลูกกลม 2 ลูกให้แบนและใหญ่"), P("Stick them on the sides of the head.", "ติดที่ด้านข้างของหัว")],
+        [P("Tusks: 2 small white sausages with pointy ends.", "งา: ไส้กรอกเล็กสีขาว 2 ชิ้น ปลายแหลม"), P("Eyes: 2 tiny black balls.", "ตา: ลูกกลมดำเล็ก 2 ลูก"), P("Pencil: little lines across the trunk.", "ดินสอ: ขีดเส้นเล็ก ๆ ขวางงวง")]],
+    "vase": [
+        [P("Use a small, clean, empty bottle.", "ใช้ขวดเล็กเปล่าที่สะอาด"), P("Flatten clay into a sheet. Wrap it around the bottle from the bottom.", "กดดินเป็นแผ่น ห่อรอบขวดจากด้านล่าง")],
+        [P("Cover the bottle up to the top.", "หุ้มขวดจนถึงด้านบน"), P("Add clay to make it fatter. Scrape clay to make it thinner.", "เพิ่มดินให้อ้วนขึ้น ขูดดินให้บางลง"), P("Smooth it with a wet finger.", "ใช้นิ้วเปียกเกลี่ยให้เรียบ")],
+        [P("Flowers: 5 tiny white balls around a yellow centre.", "ดอกไม้: ลูกกลมขาวจิ๋ว 5 ลูก รอบเกสรสีเหลือง"), P("Leaves: tiny flat blue ovals. Pencil: a line in the middle.", "ใบ: วงรีแบนจิ๋วสีฟ้า ดินสอ: ขีดเส้นตรงกลาง"), P("Dots: tiny yellow balls.", "จุด: ลูกกลมเหลืองจิ๋ว")],
+        [P("Pour in a little water.", "เทน้ำลงไปเล็กน้อย"), P("Put in 2 or 3 small flowers.", "ใส่ดอกไม้เล็ก 2 หรือ 3 ดอก")]],
+    "relief": [
+        [P("Roll the clay flat. A bottle is a good rolling pin.", "คลึงดินให้แบน ใช้ขวดแทนไม้คลึงได้"), P("Cut the edges straight with a ruler or a toothpick.", "ตัดขอบให้ตรงด้วยไม้บรรทัดหรือไม้จิ้มฟัน")],
+        [P("Petals: tiny balls pressed flat (5 for each flower).", "กลีบ: ลูกกลมจิ๋วกดแบน (ดอกละ 5 กลีบ)"), P("Centres: small yellow balls.", "เกสร: ลูกกลมเหลืองเล็ก"),
+         P("Stems: long thin green sausages. Leaves: small flat green ovals.", "ก้าน: ไส้กรอกยาวเส้นเล็กสีเขียว ใบ: วงรีแบนเล็กสีเขียว")],
+        [P("Stems first, then leaves, then petals and centres.", "วางก้านก่อน ตามด้วยใบ แล้วกลีบและเกสร"), P("Press gently so they stick.", "กดเบา ๆ ให้ติด"), P("Pencil tip: dots in the background.", "ปลายดินสอ: จิ้มจุดที่พื้นหลัง")]],
+}
+for g in GUIDES:
+    n = len(g["steps"])
+    assert len(HOW[g["id"]]) == n, g["id"]
+    files = [f"img/unit4/{g['id']}-{k}.jpg" for k in range(1, n + 1)]
+    assert all(os.path.exists(os.path.join(ROOT, f)) for f in files), g["id"]
+    g["imgs"] = files
+    g["how"] = HOW[g["id"]]
+    g["goal"] = {"img": files[-1], "cap": P("We make this!", "เราจะปั้นแบบนี้")}
 
 # ---------------------------------------------------------------- BOOK ACTIVITIES (book p.74 to 77)
 RUBRIC = {

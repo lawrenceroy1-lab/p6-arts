@@ -5,7 +5,7 @@
   "การปั้น การตกแต่ง การเพิ่มและการลด"
  ],
  "pages": "p.63 to 81",
- "build": 11,
+ "build": 12,
  "drawTab": {
   "e": "🗿",
   "en": "Sculpt: step by step",
@@ -594,8 +594,7 @@
     "ตุ๊กตาเจ้าหญิง"
    ],
    "goal": {
-    "fig": "clayFinal:doll",
-    "img": "img/unit4/doll.jpg",
+    "img": "img/unit4/doll-4.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -621,8 +620,8 @@
      "ปั้นเป็นกรวย กดขอบล่างให้บาน: กระโปรง"
     ],
     [
-     "Roll a ball: the head. Add a tiny nose. Pencil: eyes and mouth. Roll 2 thin sausages: arms.",
-     "ปั้นลูกกลม: หัว ติดจมูกเล็ก ดินสอ: ตาและปาก ปั้นไส้กรอกเล็ก 2 เส้น: แขน"
+     "Make the head with a face, hair and a crown. Roll 2 thin sausages: arms.",
+     "ปั้นหัว มีหน้า ผม และมงกุฎ ปั้นไส้กรอกเล็ก 2 เส้น: แขน"
     ],
     [
      "Put the head on top of the cone.",
@@ -631,6 +630,78 @@
     [
      "Stick the arms on the sides. Make a nice pose.",
      "ติดแขนที่ด้านข้าง จัดท่าให้สวย"
+    ]
+   ],
+   "imgs": [
+    "img/unit4/doll-1.jpg",
+    "img/unit4/doll-2.jpg",
+    "img/unit4/doll-3.jpg",
+    "img/unit4/doll-4.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Roll a big pink ball.",
+      "ปั้นดินสีชมพูเป็นลูกกลมใหญ่"
+     ],
+     [
+      "Pull the top up into a point: a cone.",
+      "ดึงด้านบนขึ้นให้แหลม: เป็นกรวย"
+     ],
+     [
+      "Press the bottom edge out wide.",
+      "กดขอบล่างให้บานออก"
+     ]
+    ],
+    [
+     [
+      "Head: roll a peach ball.",
+      "หัว: ปั้นลูกกลมสีเนื้อ"
+     ],
+     [
+      "Face: 2 tiny black balls for eyes. A tiny ball for the nose. Pencil tip: a smile.",
+      "หน้า: ลูกกลมดำเล็ก 2 ลูกเป็นตา ลูกกลมจิ๋วเป็นจมูก ปลายดินสอ: กดเป็นยิ้ม"
+     ],
+     [
+      "Hair: flatten brown clay. Wrap it over the top and back of the head. Pencil: hair lines.",
+      "ผม: กดดินสีน้ำตาลให้แบน ห่อด้านบนและด้านหลังของหัว ดินสอ: ขีดเส้นผม"
+     ],
+     [
+      "Crown: flatten a yellow strip. Cut points on top. Bend it into a ring. Press it on the hair.",
+      "มงกุฎ: กดดินสีเหลืองเป็นแถบแบน ตัดยอดแหลม งอเป็นวง กดติดบนผม"
+     ],
+     [
+      "Arms: roll 2 thin peach sausages.",
+      "แขน: ปั้นไส้กรอกเล็กสีเนื้อ 2 เส้น"
+     ]
+    ],
+    [
+     [
+      "Push half a toothpick into the top of the cone.",
+      "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ยอดกรวย"
+     ],
+     [
+      "Push the head down onto the toothpick.",
+      "กดหัวลงบนไม้จิ้มฟัน"
+     ],
+     [
+      "Hold it gently until it stays.",
+      "จับเบา ๆ จนหัวติดแน่น"
+     ]
+    ],
+    [
+     [
+      "Press the top of each arm just under the head.",
+      "กดปลายแขนด้านบนติดใต้หัว"
+     ],
+     [
+      "Bend the arms. The hands meet in front.",
+      "งอแขน ให้มือมาจับกันด้านหน้า"
+     ],
+     [
+      "Smooth the joins with your finger.",
+      "ใช้นิ้วเกลี่ยรอยต่อให้เรียบ"
+     ]
     ]
    ]
   },
@@ -642,8 +713,7 @@
     "หนูจุก"
    ],
    "goal": {
-    "fig": "clayFinal:bun",
-    "img": "img/unit4/bun.jpg",
+    "img": "img/unit4/bun-4.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -680,6 +750,78 @@
      "Turn the head. Choose a pose you like.",
      "หมุนหัว เลือกท่าที่ชอบ"
     ]
+   ],
+   "imgs": [
+    "img/unit4/bun-1.jpg",
+    "img/unit4/bun-2.jpg",
+    "img/unit4/bun-3.jpg",
+    "img/unit4/bun-4.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Head: roll a peach ball. Ears: 2 tiny flat balls on the sides.",
+      "หัว: ปั้นลูกกลมสีเนื้อ หู: ลูกกลมแบนเล็ก 2 ลูกที่ด้านข้าง"
+     ],
+     [
+      "Face: 2 tiny black balls for eyes. A tiny ball for the nose. Pencil tip: a smile.",
+      "หน้า: ลูกกลมดำเล็ก 2 ลูกเป็นตา ลูกกลมจิ๋วเป็นจมูก ปลายดินสอ: กดเป็นยิ้ม"
+     ],
+     [
+      "Hair: flatten black clay over the top of the head.",
+      "ผม: กดดินสีดำให้แบน แปะบนหัว"
+     ],
+     [
+      "Bun: roll a small black ball. Press it on top.",
+      "จุก: ปั้นลูกกลมดำเล็ก กดติดบนหัว"
+     ]
+    ],
+    [
+     [
+      "Top: a blue oval.",
+      "เสื้อ: วงรีสีฟ้า"
+     ],
+     [
+      "Thai pants: a red oval under it. Pencil: fold lines.",
+      "กางเกงไทย: วงรีสีแดงด้านล่าง ดินสอ: ขีดรอยพับ"
+     ],
+     [
+      "Arms: 2 peach sausages on the sides.",
+      "แขน: ไส้กรอกสีเนื้อ 2 เส้นที่ด้านข้าง"
+     ],
+     [
+      "Legs: 2 short fat sausages under the pants.",
+      "ขา: ไส้กรอกอ้วนสั้น 2 ชิ้นใต้กางเกง"
+     ]
+    ],
+    [
+     [
+      "Push half a toothpick into the top of the body.",
+      "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ด้านบนของลำตัว"
+     ],
+     [
+      "Leave half sticking out.",
+      "ให้โผล่ออกมาครึ่งหนึ่ง"
+     ],
+     [
+      "Push the head down onto it.",
+      "กดหัวลงบนไม้จิ้มฟัน"
+     ]
+    ],
+    [
+     [
+      "Turn the head a little.",
+      "หมุนหัวเล็กน้อย"
+     ],
+     [
+      "Bend the arms or legs.",
+      "งอแขนหรือขา"
+     ],
+     [
+      "Smooth any joins.",
+      "เกลี่ยรอยต่อให้เรียบ"
+     ]
+    ]
    ]
   },
   {
@@ -690,8 +832,7 @@
     "รถถัง"
    ],
    "goal": {
-    "fig": "clayFinal:tank",
-    "img": "img/unit4/tank.jpg",
+    "img": "img/unit4/tank-4.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -728,6 +869,66 @@
      "Add a sausage gun and small ball lights.",
      "ติดปืนรูปไส้กรอกและไฟลูกกลมเล็ก"
     ]
+   ],
+   "imgs": [
+    "img/unit4/tank-1.jpg",
+    "img/unit4/tank-2.jpg",
+    "img/unit4/tank-3.jpg",
+    "img/unit4/tank-4.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Roll a green ball.",
+      "ปั้นดินสีเขียวเป็นลูกกลม"
+     ],
+     [
+      "Press each side flat on the table.",
+      "กดแต่ละด้านกับโต๊ะให้แบน"
+     ],
+     [
+      "Make the corners sharp.",
+      "ทำมุมให้คม"
+     ]
+    ],
+    [
+     [
+      "Small green block: press it on top.",
+      "ก้อนสี่เหลี่ยมเล็กสีเขียว: กดติดด้านบน"
+     ],
+     [
+      "Wheels: roll 4 grey balls. Press them flat.",
+      "ล้อ: ปั้นลูกกลมสีเทา 4 ลูก กดให้แบน"
+     ],
+     [
+      "Stick the wheels on the sides.",
+      "ติดล้อที่ด้านข้าง"
+     ]
+    ],
+    [
+     [
+      "Pencil tip: poke 2 small window holes on the top block.",
+      "ปลายดินสอ: เจาะรูหน้าต่างเล็ก 2 รูบนก้อนบน"
+     ],
+     [
+      "Pencil side: press long lines on the body.",
+      "ข้างดินสอ: กดเส้นยาวบนตัวรถ"
+     ]
+    ],
+    [
+     [
+      "Gun: put half a toothpick inside a long thin green sausage.",
+      "ปืน: ใส่ไม้จิ้มฟันครึ่งหนึ่งในไส้กรอกยาวเส้นเล็กสีเขียว"
+     ],
+     [
+      "Push the gun into the top block.",
+      "เสียบปืนเข้าที่ก้อนบน"
+     ],
+     [
+      "Lights: 2 tiny yellow balls on the front.",
+      "ไฟ: ลูกกลมเหลืองเล็ก 2 ลูกที่ด้านหน้า"
+     ]
+    ]
    ]
   },
   {
@@ -738,8 +939,7 @@
     "ฮิปโปโปเตมัส"
    ],
    "goal": {
-    "fig": "clayFinal:hippo",
-    "img": "img/unit4/hippo.jpg",
+    "img": "img/unit4/hippo-4.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -773,8 +973,68 @@
      "ติดชิ้นส่วนบนหัว ดินสอ: จมูกและปาก"
     ],
     [
-     "Use a toothpick to join the head to the body.",
-     "ใช้ไม้จิ้มฟันยึดหัวกับลำตัว"
+     "Use a toothpick to join the head to the body. Add 4 short legs.",
+     "ใช้ไม้จิ้มฟันยึดหัวกับลำตัว ติดขาสั้น 2 คู่"
+    ]
+   ],
+   "imgs": [
+    "img/unit4/hippo-1.jpg",
+    "img/unit4/hippo-2.jpg",
+    "img/unit4/hippo-3.jpg",
+    "img/unit4/hippo-4.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Big purple ball: squeeze it into an oval (body).",
+      "ลูกกลมม่วงใหญ่: บีบเป็นวงรี (ลำตัว)"
+     ],
+     [
+      "Small purple ball: a small oval (head).",
+      "ลูกกลมม่วงเล็ก: บีบเป็นวงรีเล็ก (หัว)"
+     ]
+    ],
+    [
+     [
+      "Ears: 2 small balls. Press a thumb in the middle.",
+      "หู: ลูกกลมเล็ก 2 ลูก ใช้นิ้วโป้งกดตรงกลาง"
+     ],
+     [
+      "Eyes: 2 tiny white balls and 2 tinier black balls.",
+      "ตา: ลูกกลมขาวเล็ก 2 ลูก และลูกกลมดำจิ๋ว 2 ลูก"
+     ],
+     [
+      "Teeth: 2 small white squares.",
+      "ฟัน: สี่เหลี่ยมเล็กสีขาว 2 ชิ้น"
+     ]
+    ],
+    [
+     [
+      "Ears on top. Eyes above the middle.",
+      "หูด้านบน ตาเหนือกลางหัว"
+     ],
+     [
+      "Pencil tip: 2 nose holes and a big smile.",
+      "ปลายดินสอ: จิ้มรูจมูก 2 รู และกดเป็นยิ้มกว้าง"
+     ],
+     [
+      "Teeth: press them under the smile.",
+      "ฟัน: กดติดใต้ปาก"
+     ]
+    ],
+    [
+     [
+      "Push half a toothpick into the front of the body.",
+      "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ด้านหน้าของลำตัว"
+     ],
+     [
+      "Push the head onto it.",
+      "กดหัวลงบนไม้จิ้มฟัน"
+     ],
+     [
+      "Legs: 4 short fat sausages under the body.",
+      "ขา: ไส้กรอกอ้วนสั้น 4 ชิ้นใต้ลำตัว"
+     ]
     ]
    ]
   },
@@ -786,8 +1046,7 @@
     "ช้าง"
    ],
    "goal": {
-    "fig": "clayFinal:elephant",
-    "img": "img/unit4/elephant.jpg",
+    "img": "img/unit4/elephant-6.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -832,6 +1091,76 @@
      "Add 2 white tusks. Pencil: eyes and lines on the trunk.",
      "ติดงาสีขาว 2 ข้าง ดินสอ: ตาและเส้นที่งวง"
     ]
+   ],
+   "imgs": [
+    "img/unit4/elephant-1.jpg",
+    "img/unit4/elephant-2.jpg",
+    "img/unit4/elephant-3.jpg",
+    "img/unit4/elephant-4.jpg",
+    "img/unit4/elephant-5.jpg",
+    "img/unit4/elephant-6.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Squeeze the ball with both hands to make it long.",
+      "ใช้สองมือบีบลูกกลมให้ยาวออก"
+     ]
+    ],
+    [
+     [
+      "Make all 4 legs the same length, so it stands.",
+      "ทำขาทั้ง 4 ให้ยาวเท่ากัน ช้างจะได้ยืนได้"
+     ],
+     [
+      "Press them on firmly.",
+      "กดให้ติดแน่น"
+     ]
+    ],
+    [
+     [
+      "Push half a toothpick into the front of the body.",
+      "เสียบไม้จิ้มฟันครึ่งหนึ่งที่ด้านหน้าของลำตัว"
+     ],
+     [
+      "Push the head onto it.",
+      "กดหัวลงบนไม้จิ้มฟัน"
+     ]
+    ],
+    [
+     [
+      "Trunk: thick at the top, thin at the end. Curl it a little.",
+      "งวง: โคนอ้วน ปลายเล็ก งอเล็กน้อย"
+     ],
+     [
+      "Tail: a tiny thin sausage at the back.",
+      "หาง: ไส้กรอกเส้นเล็กจิ๋วที่ด้านหลัง"
+     ]
+    ],
+    [
+     [
+      "Press 2 balls big and flat.",
+      "กดลูกกลม 2 ลูกให้แบนและใหญ่"
+     ],
+     [
+      "Stick them on the sides of the head.",
+      "ติดที่ด้านข้างของหัว"
+     ]
+    ],
+    [
+     [
+      "Tusks: 2 small white sausages with pointy ends.",
+      "งา: ไส้กรอกเล็กสีขาว 2 ชิ้น ปลายแหลม"
+     ],
+     [
+      "Eyes: 2 tiny black balls.",
+      "ตา: ลูกกลมดำเล็ก 2 ลูก"
+     ],
+     [
+      "Pencil: little lines across the trunk.",
+      "ดินสอ: ขีดเส้นเล็ก ๆ ขวางงวง"
+     ]
+    ]
    ]
   },
   {
@@ -842,8 +1171,7 @@
     "แจกัน"
    ],
    "goal": {
-    "fig": "clayFinal:vase",
-    "img": "img/unit4/vase.jpg",
+    "img": "img/unit4/vase-4.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -880,6 +1208,62 @@
      "Add water and flowers.",
      "ใส่น้ำและดอกไม้"
     ]
+   ],
+   "imgs": [
+    "img/unit4/vase-1.jpg",
+    "img/unit4/vase-2.jpg",
+    "img/unit4/vase-3.jpg",
+    "img/unit4/vase-4.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Use a small, clean, empty bottle.",
+      "ใช้ขวดเล็กเปล่าที่สะอาด"
+     ],
+     [
+      "Flatten clay into a sheet. Wrap it around the bottle from the bottom.",
+      "กดดินเป็นแผ่น ห่อรอบขวดจากด้านล่าง"
+     ]
+    ],
+    [
+     [
+      "Cover the bottle up to the top.",
+      "หุ้มขวดจนถึงด้านบน"
+     ],
+     [
+      "Add clay to make it fatter. Scrape clay to make it thinner.",
+      "เพิ่มดินให้อ้วนขึ้น ขูดดินให้บางลง"
+     ],
+     [
+      "Smooth it with a wet finger.",
+      "ใช้นิ้วเปียกเกลี่ยให้เรียบ"
+     ]
+    ],
+    [
+     [
+      "Flowers: 5 tiny white balls around a yellow centre.",
+      "ดอกไม้: ลูกกลมขาวจิ๋ว 5 ลูก รอบเกสรสีเหลือง"
+     ],
+     [
+      "Leaves: tiny flat blue ovals. Pencil: a line in the middle.",
+      "ใบ: วงรีแบนจิ๋วสีฟ้า ดินสอ: ขีดเส้นตรงกลาง"
+     ],
+     [
+      "Dots: tiny yellow balls.",
+      "จุด: ลูกกลมเหลืองจิ๋ว"
+     ]
+    ],
+    [
+     [
+      "Pour in a little water.",
+      "เทน้ำลงไปเล็กน้อย"
+     ],
+     [
+      "Put in 2 or 3 small flowers.",
+      "ใส่ดอกไม้เล็ก 2 หรือ 3 ดอก"
+     ]
+    ]
    ]
   },
   {
@@ -890,8 +1274,7 @@
     "ดอกไม้นูนสูง"
    ],
    "goal": {
-    "fig": "clayFinal:relief",
-    "img": "img/unit4/relief.jpg",
+    "img": "img/unit4/relief-3.jpg",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
@@ -921,8 +1304,53 @@
      "ปั้นชิ้นส่วน: กลีบ เกสร ก้าน และใบ"
     ],
     [
-     "Arrange the flowers. Pencil: blend the joins and draw the background.",
-     "จัดวางดอกไม้ ดินสอ: เกลี่ยรอยต่อและวาดลายพื้นหลัง"
+     "Arrange the flowers. Blend the joins. Pencil: dots in the background.",
+     "จัดวางดอกไม้ เกลี่ยรอยต่อ ดินสอ: จิ้มจุดที่พื้นหลัง"
+    ]
+   ],
+   "imgs": [
+    "img/unit4/relief-1.jpg",
+    "img/unit4/relief-2.jpg",
+    "img/unit4/relief-3.jpg"
+   ],
+   "how": [
+    [
+     [
+      "Roll the clay flat. A bottle is a good rolling pin.",
+      "คลึงดินให้แบน ใช้ขวดแทนไม้คลึงได้"
+     ],
+     [
+      "Cut the edges straight with a ruler or a toothpick.",
+      "ตัดขอบให้ตรงด้วยไม้บรรทัดหรือไม้จิ้มฟัน"
+     ]
+    ],
+    [
+     [
+      "Petals: tiny balls pressed flat (5 for each flower).",
+      "กลีบ: ลูกกลมจิ๋วกดแบน (ดอกละ 5 กลีบ)"
+     ],
+     [
+      "Centres: small yellow balls.",
+      "เกสร: ลูกกลมเหลืองเล็ก"
+     ],
+     [
+      "Stems: long thin green sausages. Leaves: small flat green ovals.",
+      "ก้าน: ไส้กรอกยาวเส้นเล็กสีเขียว ใบ: วงรีแบนเล็กสีเขียว"
+     ]
+    ],
+    [
+     [
+      "Stems first, then leaves, then petals and centres.",
+      "วางก้านก่อน ตามด้วยใบ แล้วกลีบและเกสร"
+     ],
+     [
+      "Press gently so they stick.",
+      "กดเบา ๆ ให้ติด"
+     ],
+     [
+      "Pencil tip: dots in the background.",
+      "ปลายดินสอ: จิ้มจุดที่พื้นหลัง"
+     ]
     ]
    ]
   }

@@ -2,7 +2,7 @@
 // No logins and no scores: T. Roy teaches, students work on paper.
 
 const UNIT_ID = new URLSearchParams(location.search).get("u") || "03";
-const BUILD = 11;               // must match "build" in content/unitXX.json (made by tools/build_unitXX.py)
+const BUILD = 12;               // must match "build" in content/unitXX.json (made by tools/build_unitXX.py)
 let D = null;
 let tab = "need";
 let cleanup = null;
@@ -191,6 +191,7 @@ function DrawAlong(start) {
         <span class="stepno">Step ${k} of ${n} · ขั้นที่ ${k}${guide.names ? ` · ${esc(guide.names[k - 1][0])}` : ""}</span>
         ${guide.names ? `<div class="small" style="font-weight:800;color:var(--th)">${esc(guide.names[k - 1][1])}</div>` : ""}
         <div class="steptext">${B(guide.steps[k - 1])}</div>
+        ${guide.how && guide.how[k - 1] ? `<ul class="how">${guide.how[k - 1].map(h => `<li>${B(h)}</li>`).join("")}</ul>` : ""}
         ${stepPic(guide, k)}
       </div>
       <div class="step-strip">${guide.steps.map((_, j) => `<button class="${j + 1 === k ? "on" : ""}" data-k="${j + 1}">${stepPic(guide, j + 1)}<div class="sn">${j + 1}</div></button>`).join("")}</div>
