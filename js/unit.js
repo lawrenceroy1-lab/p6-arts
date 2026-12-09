@@ -5,6 +5,7 @@ const UNIT_ID = new URLSearchParams(location.search).get("u") || "03";
 const BUILD = 12;               // must match "build" in content/unitXX.json (made by tools/build_unitXX.py)
 let D = null;
 let tab = "need";
+const pagePicker = matchMedia("(min-width: 1100px)");
 let cleanup = null;
 let keyNav = null;           // left / right arrow keys for the current view
 
@@ -24,7 +25,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const B = p => p ? `${esc(p[0])}<span class="th">${esc(p[1])}</span>` : "";      // English + Thai under it
+const B = p => p ? `${esc(p[0])}<span class="th" lang="th">${esc(p[1])}</span>` : "";      // English + Thai under it
 const view = () => document.getElementById("view");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const plain = p => p ? p[0] : "";
@@ -37,14 +38,25 @@ function say(text) {
   try { const u = new SpeechSynthesisUtterance(text); u.lang = "en-GB"; u.rate = .8; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) { }
 }
 function sideList(title, names, cur) {
-  return `<nav class="sidelist"><h3>${title}</h3>${names.map((n, k) => `<button class="${k === cur ? "on" : ""}" data-j="${k}"><span class="n">${k + 1}</span><span>${n}</span></button>`).join("")}</nav>`;
+  const desktop = pagePicker.matches && !document.body.classList.contains("big");
+  return `<details class="sidelist" ${desktop ? "open" : ""}><summary>${title}<span class="jump-count">${cur + 1} / ${names.length}</span></summary><div class="jump-options">${names.map((n, k) => `<button class="${k === cur ? "on" : ""}" ${k === cur ? 'aria-current="step"' : ""} data-j="${k}"><span class="n">${k + 1}</span><span>${n}</span></button>`).join("")}</div></details>`;
 }
 const withSide = (main, side) => `<div class="with-side"><div class="side-main">${main}</div>${side}</div>`;
 function onJump(f) {
-  view().querySelectorAll(".sidelist button").forEach(b => b.onclick = () => f(+b.dataset.j));
-  const on = view().querySelector(".sidelist button.on");
-  if (on && on.parentElement.scrollHeight > on.parentElement.clientHeight) on.parentElement.scrollTop = on.offsetTop - 80;
+  const list = view().querySelector(".jump-options");
+  if (!list) return;
+  list.querySelectorAll("button").forEach(b => b.onclick = () => {
+    f(+b.dataset.j);
+    view().querySelector(".side-main h2, .side-main .q-text, .side-main .flash-area")?.scrollIntoView({block:"nearest"});
+  });
+  const active = list.querySelector(".on");
+  if (active && list.clientHeight && list.scrollHeight > list.clientHeight) list.scrollTop = active.offsetTop - 32;
 }
+function syncPicker() {
+  const picker = view().querySelector(".sidelist");
+  if (picker) picker.open = pagePicker.matches && !document.body.classList.contains("big");
+}
+pagePicker.addEventListener("change", syncPicker);
 const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
 function navBtns(i, n, prevId, nextId, last) {
   return `<div class="nav"><button class="bigbtn grey" id="${prevId}" ${i === 0 ? "disabled" : ""}>⬅ Back<span class="th">ย้อนกลับ</span></button>
@@ -57,18 +69,21 @@ function topButtons() {
   const thOn = store.get("thai", true);
   document.body.classList.toggle("no-th", !thOn);
   document.getElementById("topBtns").innerHTML = `
-    <button class="tbtn ${thOn ? "on" : ""}" id="thSw">🇹🇭 ไทย ${thOn ? "✓" : "✗"}</button>
-    <button class="tbtn" id="bigSw">${document.body.classList.contains("big") ? "↩ Normal" : "📺 Projector"}</button>`;
+    <button class="tbtn ${thOn ? "on" : ""}" id="thSw" aria-pressed="${thOn}" aria-label="Show Thai translations">🇹🇭 ไทย ${thOn ? "✓" : "✗"}</button>
+    <button class="tbtn" id="bigSw" aria-pressed="${document.body.classList.contains("big")}">${document.body.classList.contains("big") ? "↩ Exit projector" : "📺 Projector"}</button>`;
   on("thSw", () => { store.set("thai", !store.get("thai", true)); topButtons(); });
   on("bigSw", () => {
     const big = !document.body.classList.contains("big");
     document.body.classList.toggle("big", big);
-    try { big ? document.documentElement.requestFullscreen() : document.exitFullscreen(); } catch (e) { }
+    if (big) document.documentElement.requestFullscreen?.()?.catch(() => {});
+    else if (document.fullscreenElement) document.exitFullscreen?.()?.catch(() => {});
+    syncPicker();
     topButtons();
   });
 }
-document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) { document.body.classList.remove("big"); topButtons(); } });
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) { document.body.classList.remove("big"); syncPicker(); topButtons(); } });
 document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && document.body.classList.contains("big") && !document.fullscreenElement) document.getElementById("bigSw")?.click();
   if (!keyNav || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
   if (e.key === "ArrowRight" || e.key === "PageDown") { keyNav(1); e.preventDefault(); }
   if (e.key === "ArrowLeft" || e.key === "PageUp") { keyNav(-1); e.preventDefault(); }
@@ -85,17 +100,23 @@ fetch(`content/unit${UNIT_ID}.json`, { cache: "no-cache" })
     }
     D = d;
     document.title = `Unit ${Number(d.unit)}: ${d.title[0]} | T. Roy`;
-    document.getElementById("unitTitle").innerHTML = `<span class="uchip">Unit ${Number(d.unit)}</span><span>${B(d.title)}</span><span class="badge">📖 ${esc(d.pages)}</span>`;
-    const h = new URLSearchParams(location.hash.slice(1));
-    if (TABS.some(t => t.id === h.get("t"))) tab = h.get("t");
-    topButtons(); renderTabs(); go(+h.get("i") || 0);
+    document.getElementById("unitTitle").innerHTML = `<span class="uchip">Unit ${Number(d.unit)}</span><h1>${B(d.title)}</h1><span class="badge">📖 ${esc(d.pages)}</span>`;
+    topButtons(); openRoute();
   })
   .catch(() => { document.getElementById("unitTitle").textContent = "This unit is coming soon 🙂"; });
 
+function openRoute() {
+  if (!D) return;
+  const h = new URLSearchParams(location.hash.slice(1));
+  tab = TABS.some(t => t.id === h.get("t")) ? h.get("t") : "need";
+  renderTabs();
+  go(Math.max(0, Math.trunc(+h.get("i")) || 0));
+}
+window.addEventListener("hashchange", openRoute);
 function renderTabs() {
   const dt = D.drawTab; if (dt) Object.assign(TABS.find(t => t.id === "draw"), dt);
-  document.getElementById("tabs").innerHTML = TABS.map(t => `<button class="tab ${t.id === tab ? "on" : ""}" style="--c:${t.c}" data-t="${t.id}"><span class="e">${t.e}</span>${t.en}<span class="th">${t.th}</span></button>`).join("");
-  document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.t; renderTabs(); go(0); });
+  document.getElementById("tabs").innerHTML = TABS.map(t => `<button class="tab ${t.id === tab ? "on" : ""}" style="--c:${t.c}" data-t="${t.id}" aria-current="${t.id === tab ? "page" : "false"}"><span class="e">${t.e}</span>${t.en}<span class="th">${t.th}</span></button>`).join("");
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { tab = b.dataset.t; renderTabs(); go(0); document.querySelector("#tabs .on")?.focus(); });
 }
 function setHash(i) { history.replaceState(null, "", `#t=${tab}${i ? `&i=${i}` : ""}`); }
 function go(i) {
@@ -132,7 +153,7 @@ function Words() {
   view().innerHTML = `<div class="panel">${header(`🔤 Words<span class="th">คำศัพท์</span>`, `<span class="badge">📖 p.${D.vocabPage}</span>`)}
     <p class="small">The most important words. All words are in your book on p.${D.vocabPage}. · คำศัพท์ทั้งหมดอยู่ในหนังสือหน้า ${D.vocabPage}</p>
     <p class="small">Tap 🔊 to hear the word. · แตะ 🔊 เพื่อฟังเสียง</p>
-    <div class="word-grid">${D.vocab.map((v, k) => `<div class="word"><button class="say" data-k="${k}" title="Listen">🔊</button>
+    <div class="word-grid">${D.vocab.map((v, k) => `<div class="word"><button class="say" data-k="${k}" title="Listen" aria-label="Listen to ${esc(v[0])}">🔊</button>
       <div class="em">${v[4]}</div><h3>${esc(v[0])} <span class="pos">${esc(v[1])}</span></h3>
       <div class="thm">${esc(v[2])}</div><div class="ex">${B(v[3])}</div></div>`).join("")}</div>
     <div class="btnrow"><button class="bigbtn green" id="toLessons">Next: Lessons ➡<span class="th">ต่อไป: บทเรียน</span></button></div></div>`;
@@ -177,7 +198,7 @@ function Lessons(start) {
 }
 
 // =============== ✏️ TODAY'S DRAWING (the beach) + help for book activities ===============
-const stepPic = (guide, k) => guide.imgs ? `<img class="step-img" src="${guide.imgs[k - 1]}" alt="Step ${k}" loading="lazy">` : (typeof Clay !== "undefined" && Clay.has(guide.id) ? Clay.draw(guide.id, k) : Steps.draw(guide.id, k));
+const stepPic = (guide, k) => guide.imgs ? `<img class="step-img" src="${guide.imgs[k - 1]}" alt="${esc(guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0])}" decoding="async">` : (typeof Clay !== "undefined" && Clay.has(guide.id) ? Clay.draw(guide.id, k) : Steps.draw(guide.id, k));
 function DrawAlong(start) {
   const G = D.guides, P = D.project;
   let g = Math.min(start, G.length - 1), k = 1;
@@ -185,25 +206,42 @@ function DrawAlong(start) {
     setHash(g);
     const guide = G[g], n = guide.steps.length, last = k === n;
     const goal = guide.goal || (g === 0 && P ? P.goal : null), check = guide.check || (g === 0 && P ? P.check : null);
-    view().innerHTML = `<div class="panel">${header(g === 0 && P && P.title ? `✏️ ${B(P.title)}` : `✏️ ${B(guide.title)}`, `<span class="badge">📖 p.${guide.page}</span>`)}
-      ${goal && k === 1 ? `<div class="goal">${pic(goal)}</div>` : ""}
-      <div class="step-card">
-        <span class="stepno">Step ${k} of ${n} · ขั้นที่ ${k}${guide.names ? ` · ${esc(guide.names[k - 1][0])}` : ""}</span>
-        ${guide.names ? `<div class="small" style="font-weight:800;color:var(--th)">${esc(guide.names[k - 1][1])}</div>` : ""}
-        <div class="steptext">${B(guide.steps[k - 1])}</div>
-        ${guide.how && guide.how[k - 1] ? `<ul class="how">${guide.how[k - 1].map(h => `<li>${B(h)}</li>`).join("")}</ul>` : ""}
-        ${stepPic(guide, k)}
+    const m = D.materials;
+    const materials = [...m.must.filter(x => x.fig !== "matBook").map(x => x.name), m.recommend.name];
+    const open = view().querySelector(".project-picker")?.open || false;
+    view().innerHTML = `<div class="panel studio">${header(D.unit === "03" ? "✏️ Drawing studio<span class='th' lang='th'>ฝึกวาดภาพ</span>" : "🏺 Clay studio<span class='th' lang='th'>ฝึกปั้นดินน้ำมัน</span>")}
+      <details class="project-picker" ${open ? "open" : ""}>
+        <summary><span>Choose a project<span class="th" lang="th">เลือกชิ้นงาน</span></span><span class="jump-count">${G.length}</span></summary>
+        <div class="project-grid">${G.map((x, j) => {
+          const preview = x.goal?.img || (j === 0 ? P?.goal?.img : "");
+          return `<button class="project ${j === g ? "on" : ""}" data-g="${j}" aria-pressed="${j === g}">${preview ? `<img src="${preview}" alt="" loading="lazy" decoding="async">` : ""}<span>${B(x.title)}</span></button>`;
+        }).join("")}</div>
+      </details>
+      <div class="panel-title project-title"><h3>${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
+      ${k === 1 ? `<section class="project-brief">
+        ${goal ? pic(goal) : ""}
+        <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
+        <ul class="material-list">${materials.map(x => `<li>${B(x)}</li>`).join("")}</ul>
+        ${m.extra && guide.id === "vase" ? `<p>${B(m.extra)}</p>` : ""}
+        </div></section>` : ""}
+      <div class="step-card" id="studio-step" tabindex="-1">
+        <span class="stepno">Step ${k} of ${n}<span class="th" lang="th">ขั้นที่ ${k} จาก ${n}</span></span>
+        ${guide.names ? `<h3 class="step-name">${B(guide.names[k - 1])}</h3>` : ""}
+        <div class="step-layout"><div class="step-visual">${stepPic(guide, k)}</div><div class="step-copy">
+          <p class="steptext">${B(guide.steps[k - 1])}</p>
+          ${guide.how && guide.how[k - 1] ? `<ol class="how">${guide.how[k - 1].map(h => `<li>${B(h)}</li>`).join("")}</ol>` : ""}
+        </div></div>
       </div>
-      <div class="step-strip">${guide.steps.map((_, j) => `<button class="${j + 1 === k ? "on" : ""}" data-k="${j + 1}">${stepPic(guide, j + 1)}<div class="sn">${j + 1}</div></button>`).join("")}</div>
-      ${check && last ? `<div class="check"><h3>👫 Partner check<span class="th">ให้เพื่อนตรวจ</span></h3><ol>${check.map(c => `<li>☐ ${B(c)}</li>`).join("")}</ol></div>` : ""}
       ${navBtns(k - 1, n, "dp", "dn")}
-      <div class="guide-pick small-pick">${G.map((x, j) => `<button class="chip ${j === g ? "on" : ""}" data-g="${j}">${B(x.title)}</button>`).join("")}</div></div>`;
-    view().querySelectorAll("[data-g]").forEach(b => b.onclick = () => { g = +b.dataset.g; k = 1; draw(); });
-    view().querySelectorAll("[data-k]").forEach(b => b.onclick = () => { k = +b.dataset.k; draw(); });
+      <div class="step-strip" aria-label="Go to step">${guide.steps.map((_, j) => `<button class="${j + 1 === k ? "on" : ""}" aria-label="Step ${j + 1}" aria-current="${j + 1 === k ? "step" : "false"}" data-k="${j + 1}"><span class="step-thumb" aria-hidden="true">${stepPic(guide, j + 1)}</span><span class="sn">${j + 1}</span></button>`).join("")}</div>
+      ${check && last ? `<div class="check"><h3>👫 Partner check<span class="th">ให้เพื่อนตรวจ</span></h3><ol>${check.map(c => `<li>☐ ${B(c)}</li>`).join("")}</ol></div>` : ""}</div>`;
+    view().querySelectorAll("[data-g]").forEach(b => b.onclick = () => { g = +b.dataset.g; k = 1; view().querySelector(".project-picker").open = false; draw(); view().querySelector(".project-title").scrollIntoView({block:"start"}); });
+    view().querySelectorAll("[data-k]").forEach(b => b.onclick = () => step(+b.dataset.k));
     on("dp", () => move(-1));
     on("dn", () => move(1));
   }
-  function move(d) { const n = G[g].steps.length; if (k + d < 1 || k + d > n) return; k += d; if (window.DrawPad) DrawPad.clear(); draw(); }
+  function step(n) { if (n < 1 || n > G[g].steps.length) return; k = n; if (window.DrawPad) DrawPad.clear(); draw(); const card = document.getElementById("studio-step"); card.focus({preventScroll:true}); card.scrollIntoView({block:"start"}); }
+  function move(d) { step(k + d); }
   keyNav = move;
   draw();
 }
@@ -325,7 +363,7 @@ function Flash(box) {
     on("card", () => { flipped = !flipped; document.getElementById("card").classList.toggle("flipped", flipped); });
     on("fs", () => say(v[0]));
     on("fp", () => move(-1)); on("fn", () => move(1));
-    box.querySelectorAll(".sidelist button").forEach(b => b.onclick = () => { i = +b.dataset.j; flipped = false; draw(); });
+    onJump(k => { i = k; flipped = false; draw(); });
   }
   function move(d) { const n = i + d; if (n < 0 || n >= V.length) return; i = n; flipped = false; draw(); }
   keyNav = move;

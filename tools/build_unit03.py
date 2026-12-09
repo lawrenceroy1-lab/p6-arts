@@ -115,15 +115,15 @@ slide(45, "look", P("Flat shape or solid form?", "รูปร่างแบน
 slide(45, "look", P("What is depth?", "ความลึกคืออะไร"),
       [P("2D: width and length. 3D: also depth.", "2 มิติ: กว้างและยาว 3 มิติ: มีความลึกด้วย")],
       [pic("dims")])
-slide(45, "book", P("Lines make it 3D", "เส้นทำให้เป็น 3 มิติ"),
-      [P("Flat → 3D", "แบน → 3 มิติ")],
+slide(45, "book", P("Lines can make a drawing look 3D", "เส้นช่วยให้ภาพวาดดูมีมิติ"),
+      [P("The paper stays flat. Curved lines make the fruit look round.", "กระดาษยังแบนอยู่ เส้นโค้งทำให้ผลไม้ดูโค้งมน")],
       [pic("t1b", "banana.jpg"), pic("sort6", "mangosteen.jpg")])
 slide(46, "point", P("Four solid forms", "รูปทรงสามมิติสี่แบบ"),
       [P("1 Sphere · 2 Cube · 3 Cylinder · 4 Pyramid", "1 ทรงกลม · 2 ลูกบาศก์ · 3 ทรงกระบอก · 4 พีระมิด")],
       [pic("forms", "slide-four-forms.jpg")])
-slide(47, "look", P("Flat is light. Solid is heavy!", "ของแบนเบา ของตันหนัก"),
-      [P("3D things have thickness.", "ของ 3 มิติมีความหนา")],
-      [pic("shapesForms", "boy-2d-3d.jpg")])
+slide(47, "look", P("A square is flat. A cube has depth.", "สี่เหลี่ยมจัตุรัสเป็นรูปแบน ลูกบาศก์มีความลึก"),
+      [P("Both have width and height. Only the cube has depth, from front to back.", "ทั้งคู่มีความกว้างและความสูง แต่ลูกบาศก์มีความลึกจากด้านหน้าถึงด้านหลังด้วย")],
+      [pic("shapesForms", "shape-and-depth.svg", P("Left: flat square. Right: follow the green arrow to see the cube’s depth.", "ซ้าย: รูปสี่เหลี่ยมแบน ขวา: ดูลูกศรสีเขียวที่แสดงความลึกของลูกบาศก์"))])
 slide(48, "look", P("The side facing the light", "ด้านที่หันเข้าหาแสง"),
       [P("Near the light = bright. Far = dark.", "ใกล้แสง = สว่าง ไกลแสง = มืด")],
       [pic("sphere:left", "slide-light-left.jpg"), pic("sphere:left", "oranges-candle.jpg")])

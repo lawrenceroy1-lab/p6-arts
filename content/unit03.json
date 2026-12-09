@@ -260,13 +260,13 @@
     "ภาพในหนังสือ"
    ],
    "title": [
-    "Lines make it 3D",
-    "เส้นทำให้เป็น 3 มิติ"
+    "Lines can make a drawing look 3D",
+    "เส้นช่วยให้ภาพวาดดูมีมิติ"
    ],
    "lines": [
     [
-     "Flat → 3D",
-     "แบน → 3 มิติ"
+     "The paper stays flat. Curved lines make the fruit look round.",
+     "กระดาษยังแบนอยู่ เส้นโค้งทำให้ผลไม้ดูโค้งมน"
     ]
    ],
    "pics": [
@@ -310,19 +310,23 @@
     "ดูและเปรียบเทียบ"
    ],
    "title": [
-    "Flat is light. Solid is heavy!",
-    "ของแบนเบา ของตันหนัก"
+    "A square is flat. A cube has depth.",
+    "สี่เหลี่ยมจัตุรัสเป็นรูปแบน ลูกบาศก์มีความลึก"
    ],
    "lines": [
     [
-     "3D things have thickness.",
-     "ของ 3 มิติมีความหนา"
+     "Both have width and height. Only the cube has depth, from front to back.",
+     "ทั้งคู่มีความกว้างและความสูง แต่ลูกบาศก์มีความลึกจากด้านหน้าถึงด้านหลังด้วย"
     ]
    ],
    "pics": [
     {
      "fig": "shapesForms",
-     "img": "img/unit3/boy-2d-3d.jpg"
+     "img": "img/unit3/shape-and-depth.svg",
+     "cap": [
+      "Left: flat square. Right: follow the green arrow to see the cube’s depth.",
+      "ซ้าย: รูปสี่เหลี่ยมแบน ขวา: ดูลูกศรสีเขียวที่แสดงความลึกของลูกบาศก์"
+     ]
     }
    ]
   },

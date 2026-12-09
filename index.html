@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>P.6 Arts with T. Roy</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
-<link rel="stylesheet" href="css/style.css?v=17">
+<link rel="stylesheet" href="css/style.css?v=18">
 </head>
 <body>
 <header class="topbar">
@@ -18,20 +18,27 @@
     <p>Pick a unit. · เลือกหน่วยการเรียนรู้</p>
     <div class="paint-strip"></div>
   </section>
+  <section class="studio-home" aria-labelledby="studio-home-title">
+    <h2 id="studio-home-title">Start making<span class="th" lang="th">เริ่มลงมือทำ</span></h2>
+    <div class="studio-home-grid">
+      <a href="unit.html?u=03#t=draw"><img src="img/unit3/slide-beach-step5.jpg" alt="" width="300" height="150" decoding="async"><span><small>UNIT 3 · 5 STEPS</small><strong>Draw the beach<span class="th" lang="th">วาดภาพชายหาด</span></strong><span>Open the drawing guide →<span class="th" lang="th">เปิดคู่มือวาดภาพ</span></span></span></a>
+      <a href="unit.html?u=04#t=draw&amp;i=4"><img src="img/unit4/elephant.jpg" alt="" width="300" height="150" decoding="async"><span><small>UNIT 4 · 6 STEPS</small><strong>Make a clay elephant<span class="th" lang="th">ปั้นช้างด้วยดินน้ำมัน</span></strong><span>Open the sculpting guide →<span class="th" lang="th">เปิดคู่มือปั้น</span></span></span></a>
+    </div>
+  </section>
   <div class="unit-grid" id="units"></div>
   <p class="footer">Made by T. Roy for classes 6/1, 6/2 and 6/3 · Book: Think Big Visual Arts Grade 6 (IAD)</p>
 </main>
-<script src="js/config.js?v=17"></script>
+<script src="js/config.js?v=18"></script>
 <script>
   const STATE = { done: "✅ Done in Semester 1 · เรียนแล้ว", ready: "▶ Open · เปิดเรียน", soon: "Coming soon · เร็ว ๆ นี้" };
   document.getElementById("units").innerHTML = UNITS.map(u => `
-    <a class="unit-card ${u.state}" style="--c:${u.c}" href="unit.html?u=${u.id}">
+    ${u.state === "ready" ? `<a class="unit-card ready" style="--c:${u.c}" href="unit.html?u=${u.id}">` : `<article class="unit-card ${u.state}" style="--c:${u.c}">`}
       <div class="icon">${u.icon}</div>
       <div class="num">UNIT ${Number(u.id)}</div>
       <h2>${u.title[0]}<span class="th">${u.title[1]}</span></h2>
       <div class="pg">📖 ${u.pages}</div>
       <span class="state">${STATE[u.state]}</span>
-    </a>`).join("");
+    ${u.state === "ready" ? "</a>" : "</article>"}`).join("");
 </script>
 </body>
 </html>

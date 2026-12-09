@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="A flat square beside a cube. Teal marks show the extra direction from the front to the back of the cube.">
+  <defs>
+    <marker id="depth-arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0,0 6,3 0,6Z" fill="#0b715e"/></marker>
+  </defs>
+  <rect x="8" y="8" width="340" height="324" rx="24" fill="#f1edfc"/>
+  <rect x="372" y="8" width="340" height="324" rx="24" fill="#e5f7f2"/>
+  <g stroke="#243451" stroke-width="6" stroke-linejoin="round">
+    <path d="M102 94h151v151H102z" fill="#cabcfa"/>
+    <path d="M445 120l67-59h140l-67 59z" fill="#d4edff"/>
+    <path d="M585 120l67-59v140l-67 59z" fill="#7ab5e3"/>
+    <path d="M445 120h140v140H445z" fill="#a7d9ff"/>
+  </g>
+  <g stroke="#55408a" stroke-width="4" stroke-linecap="round">
+    <path d="M102 269h151m-151-8v16m151-16v16M78 94v151m-8-151h16m-16 151h16"/>
+    <path d="M445 284h140m-140-8v16m140-16v16M421 120v140m-8-140h16m-16 140h16"/>
+  </g>
+  <g fill="none" stroke="#0b715e" stroke-width="4" stroke-linecap="round">
+    <path d="M610 267l58-51" marker-start="url(#depth-arrow)" marker-end="url(#depth-arrow)"/>
+    <path d="M586 260l20 22m45-81l20 22" stroke-dasharray="4 5"/>
+  </g>
+</svg>

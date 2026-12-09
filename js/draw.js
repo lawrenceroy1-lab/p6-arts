@@ -1,7 +1,7 @@
 // Draw on the page (for the smart board): pen, colours, eraser, clear. Works with mouse, finger and pen.
 (() => {
   const css = `
-  .dp-btn { position: fixed; right: 14px; bottom: 14px; z-index: 80; background: #0D2B6B; color: #fff; border: 0; border-radius: 999px; padding: 12px 18px; font: inherit; font-weight: 900; font-size: 18px; box-shadow: 0 4px 12px rgba(0,0,0,.25); cursor: pointer; }
+  .dp-btn { background: #0D2B6B; color: #fff; border: 2px solid rgba(255,255,255,.55); border-radius: 999px; padding: 4px 14px; min-height: 42px; font: inherit; font-weight: 850; font-size: .7em; cursor: pointer; }
   .dp-canvas { position: fixed; inset: 0; z-index: 70; touch-action: none; cursor: crosshair; display: none; }
   .dp-bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: 12px; z-index: 81; display: none; gap: 6px; background: #fff; border: 3px solid #0D2B6B; border-radius: 16px; padding: 6px 8px; box-shadow: 0 4px 14px rgba(0,0,0,.25); flex-wrap: wrap; justify-content: center; max-width: calc(100vw - 24px); }
   .dp-bar button { border: 2px solid #dfe5ef; background: #fff; border-radius: 10px; min-width: 40px; height: 40px; font: inherit; font-weight: 900; font-size: 16px; cursor: pointer; }
@@ -15,14 +15,15 @@
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   const btn = document.createElement("button");
-  btn.className = "dp-btn no-print"; btn.textContent = "✏️ Draw"; btn.title = "Write on the page";
+  btn.className = "dp-btn no-print"; btn.textContent = "✏️ Annotate"; btn.title = "Write on the page"; btn.setAttribute("aria-label", "Annotate this page");
   const cv = document.createElement("canvas"); cv.className = "dp-canvas";
   const bar = document.createElement("div"); bar.className = "dp-bar";
   const COLORS = ["#E53935", "#1E88E5", "#1f2a44", "#2E7D32", "#FB8C00"];
   bar.innerHTML = COLORS.map((c, i) => `<button data-c="${c}" class="${i === 0 ? "on" : ""}" title="Pen"><span class="dp-dot" style="background:${c}"></span></button>`).join("")
     + `<button data-w="4" title="Thin">✒️</button><button data-w="9" class="on" title="Thick">🖍️</button>`
     + `<button data-e="1" title="Eraser">🧽</button><button data-pass="1" title="Click buttons on the page, keep the writing">👆 Click page</button><button data-clear="1" title="Clear all">🧹 Clear</button><button data-close="1" title="Stop drawing">✖ Close</button>`;
-  document.body.append(cv, bar, btn);
+  document.body.append(cv, bar);
+  document.getElementById("drawLauncher")?.append(btn);
 
   const ctx = cv.getContext("2d");
   let color = COLORS[0], width = 9, erase = false, down = false, last = null;
@@ -47,7 +48,8 @@
   function dot(p) { style(); ctx.beginPath(); ctx.arc(p[0], p[1], (erase ? 34 : width) / 2, 0, Math.PI * 2); ctx.fill(); }
   function clear() { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.restore(); }
 
-  btn.onclick = () => document.body.classList.add("dp-on");
+  btn.onclick = () => { document.body.classList.add("dp-on"); bar.querySelector("[data-close]").focus(); };
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && document.body.classList.contains("dp-on")) { e.stopImmediatePropagation(); bar.querySelector("[data-close]").click(); } }, true);
   bar.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
     if (b.dataset.c || b.dataset.w || b.dataset.e) { document.body.classList.remove("dp-pass"); const pb = bar.querySelector("[data-pass]"); pb.classList.remove("on"); pb.textContent = "👆 Click page"; }
@@ -56,7 +58,7 @@
     if (b.dataset.e) { erase = true; bar.querySelectorAll("[data-c],[data-e]").forEach(x => x.classList.toggle("on", x === b)); }
     if (b.dataset.pass) { const p = document.body.classList.toggle("dp-pass"); b.classList.toggle("on", p); b.textContent = p ? "✏️ Write again" : "👆 Click page"; }
     if (b.dataset.clear) clear();
-    if (b.dataset.close) { document.body.classList.remove("dp-on", "dp-pass"); const pb = bar.querySelector("[data-pass]"); pb.classList.remove("on"); pb.textContent = "👆 Click page"; clear(); }
+    if (b.dataset.close) { document.body.classList.remove("dp-on", "dp-pass"); const pb = bar.querySelector("[data-pass]"); pb.classList.remove("on"); pb.textContent = "👆 Click page"; clear(); btn.focus(); }
   });
   window.DrawPad = { clear };
 })();
