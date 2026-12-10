@@ -88,7 +88,10 @@ for a in d["activities"]:
     for pr in a.get("pairs", []):
         fig_ok(pr[0], f"activity {a['num']}"); fig_ok(pr[1], f"activity {a['num']}")
     for p in a.get("example", []):
-        fig_ok(p["fig"], f"activity {a['num']} example")
+        if "fig" in p:
+            fig_ok(p["fig"], f"activity {a['num']} example")
+        if "img" in p and not os.path.exists(os.path.join(ROOT, p["img"])):
+            errors.append(f"activity {a['num']}: missing {p['img']}")
 
 tp = [q["page"] for q in d["test"]["questions"]]
 if tp != sorted(tp):
@@ -101,6 +104,8 @@ for k, q in enumerate(d["test"]["questions"]):
             fig_ok(o[4:], f"test Q{k + 1}")
     if q.get("fig"):
         fig_ok(q["fig"], f"test Q{k + 1}")
+    if q.get("img") and not os.path.exists(os.path.join(ROOT, q["img"])):
+        errors.append(f"test Q{k + 1}: missing {q['img']}")
 
 for q in d["quiz"]:
     if q.get("fig"):

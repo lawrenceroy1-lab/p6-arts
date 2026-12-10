@@ -1,0 +1,1607 @@
+{
+ "unit": "06",
+ "title": [
+  "Visual Arts Reflect Lives",
+  "ทัศนศิลป์สะท้อนชีวิต"
+ ],
+ "pages": "p.103 to 119",
+ "build": 13,
+ "drawTab": {
+  "e": "✏️",
+  "en": "Draw",
+  "th": "วาดภาพ"
+ },
+ "studio": [
+  "✏️ Drawing studio",
+  "ฝึกวาดภาพ"
+ ],
+ "materials": {
+  "intro": [
+   "Get these things ready before the lesson.",
+   "เตรียมของเหล่านี้ก่อนเริ่มเรียน"
+  ],
+  "must": [
+   {
+    "fig": "matBook",
+    "name": [
+     "Arts book",
+     "หนังสือศิลปะ"
+    ],
+    "note": [
+     "We work in the book on p.112 to 115.",
+     "เราจะทำงานในหนังสือหน้า 112 ถึง 115"
+    ]
+   },
+   {
+    "fig": "matPencil",
+    "name": [
+     "Pencil",
+     "ดินสอ"
+    ],
+    "note": [
+     "Draw light lines first.",
+     "วาดเส้นเบา ๆ ก่อน"
+    ]
+   },
+   {
+    "fig": "matEraser",
+    "name": [
+     "Eraser",
+     "ยางลบ"
+    ],
+    "note": [
+     "Rub out lines you do not need.",
+     "ลบเส้นที่ไม่ต้องการ"
+    ]
+   },
+   {
+    "fig": "matSharpener",
+    "name": [
+     "Sharpener",
+     "กบเหลาดินสอ"
+    ],
+    "note": [
+     "A sharp pencil makes neat patterns.",
+     "ดินสอแหลมช่วยให้วาดลวดลายได้เรียบร้อย"
+    ]
+   }
+  ],
+  "recTitle": [
+   "🎨 Colours: we use",
+   "สีที่เราใช้"
+  ],
+  "recommend": {
+   "fig": "matColourPencils",
+   "name": [
+    "Colour pencils",
+    "สีไม้"
+   ],
+   "why": [
+    [
+     "Good for small Thai patterns.",
+     "เหมาะกับลวดลายไทยเล็ก ๆ"
+    ],
+    [
+     "Press softly for light, harder for dark.",
+     "กดเบาได้สีอ่อน กดแรงได้สีเข้ม"
+    ],
+    [
+     "Quick and clean in class.",
+     "ใช้เร็วและสะอาดในห้องเรียน"
+    ]
+   ],
+   "example": {
+    "img": "img/unit6/lotus-4.svg",
+    "cap": [
+     "A lotus pattern in gold colours",
+     "ลายบัวสีทอง"
+    ]
+   }
+  }
+ },
+ "vocabPage": 103,
+ "vocab": [
+  [
+   "Ancient",
+   "(adj.)",
+   "แก่ เก่าแก่ โบราณ",
+   [
+    "Thai art is ancient.",
+    "ศิลปะไทยเก่าแก่มาก"
+   ],
+   "🏺"
+  ],
+  [
+   "Craftsman",
+   "(n.)",
+   "ช่างฝีมือ",
+   [
+    "The craftsman paints umbrellas.",
+    "ช่างฝีมือวาดลายร่ม"
+   ],
+   "🧑‍🎨"
+  ],
+  [
+   "Inspiration",
+   "(n.)",
+   "แรงบันดาลใจ การกระตุ้น",
+   [
+    "Religion was an inspiration for artists.",
+    "ศาสนาเป็นแรงบันดาลใจของศิลปิน"
+   ],
+   "💡"
+  ],
+  [
+   "Intricate",
+   "(adj.)",
+   "ที่ซับซ้อน ประณีต",
+   [
+    "Lai Thai patterns are intricate.",
+    "ลายไทยประณีตมาก"
+   ],
+   "🌀"
+  ],
+  [
+   "Stucco",
+   "(n.)",
+   "ปูนปั้น",
+   [
+    "The chedi base has stucco lotus petals.",
+    "ฐานเจดีย์มีกลีบบัวปูนปั้น"
+   ],
+   "🏛️"
+  ],
+  [
+   "Pottery",
+   "(n.)",
+   "เครื่องปั้นดินเผา ภาชนะดินเผา",
+   [
+    "Grandma cooks in a clay pot.",
+    "คุณยายทำอาหารในหม้อดิน"
+   ],
+   "🍯"
+  ],
+  [
+   "Earthenware",
+   "(n.)",
+   "เครื่องใช้ที่ทำด้วยดินเผา",
+   [
+    "We eat from earthenware bowls.",
+    "เรากินข้าวจากชามดินเผา"
+   ],
+   "🥣"
+  ],
+  [
+   "Elevate",
+   "(v.)",
+   "ยกระดับ ปรับให้สูงขึ้น",
+   [
+    "Houses by the river are elevated on stilts.",
+    "บ้านริมแม่น้ำยกสูงบนเสา"
+   ],
+   "⬆️"
+  ],
+  [
+   "Preserve",
+   "(v.)",
+   "ทำให้คงอยู่ สงวน อนุรักษ์",
+   [
+    "We preserve old art for the future.",
+    "เราอนุรักษ์ศิลปะเก่าไว้ให้อนาคต"
+   ],
+   "🛡️"
+  ],
+  [
+   "Unique",
+   "(adj.), (n.)",
+   "ที่เป็นหนึ่ง ที่พิเศษ เอกลักษณ์",
+   [
+    "Each region has unique cloth.",
+    "แต่ละภาคมีผ้าที่เป็นเอกลักษณ์"
+   ],
+   "⭐"
+  ]
+ ],
+ "slides": [
+  {
+   "page": 104,
+   "routine": [
+    "UNIT 6",
+    "หน่วยที่ 6"
+   ],
+   "title": [
+    "Visual arts reflect lives",
+    "ทัศนศิลป์สะท้อนชีวิต"
+   ],
+   "lines": [
+    [
+     "Art shows how people live.",
+     "ศิลปะแสดงวิถีชีวิตของผู้คน"
+    ],
+    [
+     "Work · Beliefs · Festivals",
+     "การทำงาน · ความเชื่อ · เทศกาล"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/lantern-4.svg"
+    }
+   ],
+   "lesson": [
+    "Lesson 1: Art in our lives",
+    "บทที่ 1: ศิลปะในชีวิต"
+   ]
+  },
+  {
+   "page": 104,
+   "routine": [
+    "THINK",
+    "คิด"
+   ],
+   "title": [
+    "Art near you",
+    "ศิลปะใกล้ตัว"
+   ],
+   "lines": [
+    [
+     "What art can you find in your home or town?",
+     "เราพบศิลปะอะไรบ้างในบ้านหรือในเมือง"
+    ],
+    [
+     "Tell a friend.",
+     "บอกเพื่อน"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 105,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Old art, passed down",
+    "ศิลปะเก่าแก่ที่สืบทอดกันมา"
+   ],
+   "lines": [
+    [
+     "Thai art is ancient.",
+     "ศิลปะไทยเก่าแก่มาก"
+    ],
+    [
+     "It comes from beliefs, religion and the land.",
+     "มาจากความเชื่อ ศาสนา และสภาพพื้นที่"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 105,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "Art in everyday things",
+    "ศิลปะในของใช้ทุกวัน"
+   ],
+   "lines": [
+    [
+     "Fishing tools · Bowls · Wicker baskets · Houses · Temples",
+     "เครื่องมือจับปลา · ชาม · ตะกร้าสาน · บ้าน · วัด"
+    ]
+   ],
+   "pics": [],
+   "tip": [
+    "Look at the pictures in your book on p.105 and 106.",
+    "ดูภาพในหนังสือหน้า 105 และ 106"
+   ]
+  },
+  {
+   "page": 106,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Useful AND beautiful",
+    "มีประโยชน์และสวยงาม"
+   ],
+   "lines": [
+    [
+     "Painted umbrellas and woven cloth help people earn a living.",
+     "ร่มทาสีและผ้าทอช่วยให้คนหาเลี้ยงชีพ"
+    ],
+    [
+     "Fishing tools catch fish for food or to sell.",
+     "เครื่องมือจับปลาใช้จับปลาไว้กินหรือขาย"
+    ],
+    [
+     "This know-how is folk wisdom (ภูมิปัญญาท้องถิ่น).",
+     "ความรู้นี้คือภูมิปัญญาท้องถิ่น"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 106,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Folk wisdom art uses...",
+    "งานศิลปะภูมิปัญญาท้องถิ่นใช้..."
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [],
+   "vote": {
+    "options": [
+     [
+      "A. Local materials and tools",
+      "A. วัสดุและเครื่องมือในท้องถิ่น"
+     ],
+     [
+      "B. Only new machines",
+      "B. เครื่องจักรใหม่เท่านั้น"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Folk wisdom uses local materials and tools.",
+     "ภูมิปัญญาท้องถิ่นใช้วัสดุและเครื่องมือในท้องถิ่น"
+    ]
+   }
+  },
+  {
+   "page": 107,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Religion inspires art",
+    "ศาสนาเป็นแรงบันดาลใจของศิลปะ"
+   ],
+   "lines": [
+    [
+     "In the past, religion was a big inspiration.",
+     "ในอดีต ศาสนาเป็นแรงบันดาลใจสำคัญ"
+    ],
+    [
+     "Lai Thai patterns are intricate and unique to Thailand.",
+     "ลายไทยประณีตและเป็นเอกลักษณ์ของไทย"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/lotus-4.svg"
+    }
+   ],
+   "lesson": [
+    "Lesson 2: Art and religion",
+    "บทที่ 2: ศิลปะกับศาสนา"
+   ]
+  },
+  {
+   "page": 108,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "The lotus pattern",
+    "ลายบัว"
+   ],
+   "lines": [
+    [
+     "Stucco petals around the base of a chedi or a Buddha statue.",
+     "กลีบบัวปูนปั้นรอบฐานเจดีย์หรือฐานพระพุทธรูป"
+    ],
+    [
+     "The shape comes from lotus petals.",
+     "รูปทรงมาจากกลีบดอกบัว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/lotus-4.svg"
+    }
+   ]
+  },
+  {
+   "page": 108,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "More religious art",
+    "ศิลปะทางศาสนาอื่น ๆ"
+   ],
+   "lines": [
+    [
+     "Wood carving · Monks' alms bowls · Candle carving for Khao Phansa · Murals",
+     "งานแกะสลักไม้ · บาตรพระ · การแกะสลักเทียนเข้าพรรษา · จิตรกรรมฝาผนัง"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 108,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Candle carving for Khao Phansa comes from...",
+    "การแกะสลักเทียนเข้าพรรษามาจาก..."
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [],
+   "vote": {
+    "options": [
+     [
+      "A. Religious belief",
+      "A. ความเชื่อทางศาสนา"
+     ],
+     [
+      "B. Dining culture",
+      "B. วัฒนธรรมการกิน"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "It is made for a Buddhist day.",
+     "ทำเพื่อวันสำคัญทางพุทธศาสนา"
+    ]
+   }
+  },
+  {
+   "page": 109,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Temples keep art",
+    "วัดช่วยเก็บรักษาศิลปะ"
+   ],
+   "lines": [
+    [
+     "Each region's religious art looks different.",
+     "ศิลปะทางศาสนาแต่ละภาคดูต่างกัน"
+    ],
+    [
+     "People visit temples to rest and calm their minds.",
+     "ผู้คนไปวัดเพื่อพักผ่อนและทำจิตใจให้สงบ"
+    ],
+    [
+     "We help: keep the temple clean.",
+     "เราช่วยได้: รักษาความสะอาดวัด"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 110,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Each region is special",
+    "แต่ละภาคมีเอกลักษณ์"
+   ],
+   "lines": [
+    [
+     "Phi Ta Khon masks (Loei)",
+     "หน้ากากผีตาโขน (เลย)"
+    ],
+    [
+     "Wrist-binding (north-east)",
+     "การผูกข้อมือ (ภาคอีสาน)"
+    ],
+    [
+     "Yi Peng lanterns (Chiang Mai, north)",
+     "โคมยี่เป็ง (เชียงใหม่ ภาคเหนือ)"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/lantern-4.svg"
+    }
+   ],
+   "lesson": [
+    "Lesson 3: Art and local culture",
+    "บทที่ 3: ศิลปะกับวัฒนธรรมท้องถิ่น"
+   ]
+  },
+  {
+   "page": 111,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Houses fit the land",
+    "บ้านเหมาะกับพื้นที่"
+   ],
+   "lines": [
+    [
+     "Near a river: a house on stilts.",
+     "ริมแม่น้ำ: บ้านใต้ถุนสูง"
+    ],
+    [
+     "In the hills: a house with a basement.",
+     "บนเนินเขา: บ้านมีห้องใต้ดิน"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/houses.svg"
+    }
+   ]
+  },
+  {
+   "page": 111,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "What decides the style of houses?",
+    "อะไรเป็นตัวกำหนดแบบบ้าน"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/houses.svg"
+    }
+   ],
+   "vote": {
+    "options": [
+     [
+      "A. Clothing",
+      "A. การแต่งกาย"
+     ],
+     [
+      "B. Geography (the land)",
+      "B. ภูมิศาสตร์ (สภาพพื้นที่)"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Houses are built to fit the land.",
+     "บ้านสร้างให้เหมาะกับสภาพพื้นที่"
+    ]
+   }
+  },
+  {
+   "page": 111,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "Food and clothes",
+    "อาหารและเสื้อผ้า"
+   ],
+   "lines": [
+    [
+     "Food: earthenware and pottery.",
+     "อาหาร: เครื่องปั้นดินเผา"
+    ],
+    [
+     "Clothes: hand-woven cloth. Each area has its own design.",
+     "เสื้อผ้า: ผ้าทอมือ แต่ละพื้นที่มีลายของตัวเอง"
+    ],
+    [
+     "Let's preserve this art for the future!",
+     "มาอนุรักษ์ศิลปะเหล่านี้ไว้ให้อนาคต"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 114,
+   "routine": [
+    "DRAW ALONG",
+    "วาดตาม"
+   ],
+   "title": [
+    "Drawing time!",
+    "ถึงเวลาวาดภาพ"
+   ],
+   "lines": [
+    [
+     "Draw a lotus pattern or a Yi Peng lantern.",
+     "วาดลายบัวหรือโคมยี่เป็ง"
+    ],
+    [
+     "Open ✏️ Draw",
+     "เปิด ✏️ วาดภาพ"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit6/lotus-4.svg"
+    },
+    {
+     "img": "img/unit6/lantern-4.svg"
+    }
+   ],
+   "guide": "lotus"
+  }
+ ],
+ "guides": [
+  {
+   "id": "lotus",
+   "page": 114,
+   "title": [
+    "Lotus pattern",
+    "ลายบัว"
+   ],
+   "imgs": [
+    "img/unit6/lotus-1.svg",
+    "img/unit6/lotus-2.svg",
+    "img/unit6/lotus-3.svg",
+    "img/unit6/lotus-4.svg"
+   ],
+   "goal": {
+    "img": "img/unit6/lotus-4.svg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Guide lines",
+     "เส้นนำ"
+    ],
+    [
+     "Big petals",
+     "กลีบใหญ่"
+    ],
+    [
+     "Inside petals",
+     "กลีบใน"
+    ],
+    [
+     "Colour",
+     "ลงสี"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw 3 long lines: one at the top, two at the bottom.",
+     "ลากเส้นยาว 3 เส้น: ด้านบน 1 เส้น ด้านล่าง 2 เส้น"
+    ],
+    [
+     "Draw a row of tall petals with pointed tips.",
+     "วาดกลีบสูงปลายแหลมเรียงเป็นแถว"
+    ],
+    [
+     "Draw a smaller petal inside each big petal.",
+     "วาดกลีบเล็กข้างในกลีบใหญ่ทุกกลีบ"
+    ],
+    [
+     "Colour the petals gold and yellow.",
+     "ระบายกลีบเป็นสีทองและสีเหลือง"
+    ]
+   ],
+   "check": [
+    [
+     "Petals the same size",
+     "กลีบขนาดเท่ากัน"
+    ],
+    [
+     "Pointed tips",
+     "ปลายแหลม"
+    ],
+    [
+     "Neat colour",
+     "ลงสีเรียบร้อย"
+    ]
+   ]
+  },
+  {
+   "id": "lantern",
+   "page": 115,
+   "title": [
+    "Yi Peng lantern",
+    "โคมยี่เป็ง"
+   ],
+   "imgs": [
+    "img/unit6/lantern-1.svg",
+    "img/unit6/lantern-2.svg",
+    "img/unit6/lantern-3.svg",
+    "img/unit6/lantern-4.svg"
+   ],
+   "goal": {
+    "img": "img/unit6/lantern-4.svg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "Lantern shape",
+     "รูปโคม"
+    ],
+    [
+     "Ring and flame",
+     "วงและเปลวไฟ"
+    ],
+    [
+     "Pattern",
+     "ลวดลาย"
+    ],
+    [
+     "Night sky",
+     "ท้องฟ้ายามค่ำคืน"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw a tall, round lantern shape.",
+     "วาดรูปโคมสูงมน"
+    ],
+    [
+     "Add a ring at the bottom and a small flame under it.",
+     "เติมวงที่ด้านล่าง และเปลวไฟเล็ก ๆ ข้างใต้"
+    ],
+    [
+     "Draw lines and a simple Thai pattern on the lantern.",
+     "ลากเส้นและวาดลายไทยง่าย ๆ บนโคม"
+    ],
+    [
+     "Colour a dark night sky, stars and a warm glow.",
+     "ระบายท้องฟ้ามืด ดาว และแสงอุ่น ๆ"
+    ]
+   ],
+   "check": [
+    [
+     "Lantern is big",
+     "โคมใหญ่ชัดเจน"
+    ],
+    [
+     "A pattern on it",
+     "มีลวดลาย"
+    ],
+    [
+     "Night colours",
+     "ใช้สีกลางคืน"
+    ]
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "num": 1,
+   "page": 112,
+   "marks": 20,
+   "kind": "text",
+   "title": [
+    "Look and answer",
+    "ดูภาพและตอบคำถาม"
+   ],
+   "task": [
+    "Look at the 2 pictures in your book (woven cloth and a fishing trap). Answer 2 questions for each.",
+    "ดูภาพ 2 ภาพในหนังสือ (ผ้าทอและลอบจับปลา) ตอบคำถามภาพละ 2 ข้อ"
+   ],
+   "steps": [
+    [
+     "What folk wisdom does it show?",
+     "แสดงภูมิปัญญาด้านใด"
+    ],
+    [
+     "How is it useful?",
+     "มีประโยชน์อย่างไร"
+    ]
+   ],
+   "answer": [
+    "1.1 Cloth making: we weave cloth to wear in daily life. 1.2 Career work: to catch fish for food or to sell.",
+    "1.1 การทอผ้า: ทอผ้าเพื่อสวมใส่ในชีวิตประจำวัน 1.2 การประกอบอาชีพ: จับปลาไว้กินหรือขาย"
+   ],
+   "scoring": [
+    "20 marks: 10 marks for each picture.",
+    "20 คะแนน: ภาพละ 10 คะแนน"
+   ]
+  },
+  {
+   "num": 2,
+   "page": 113,
+   "marks": 20,
+   "kind": "text",
+   "title": [
+    "Art from religion",
+    "ศิลปะจากศาสนา"
+   ],
+   "task": [
+    "Circle the pictures in your book that show art from religion.",
+    "วงกลมภาพในหนังสือที่แสดงศิลปะจากศาสนา"
+   ],
+   "steps": [
+    [
+     "Look at each picture.",
+     "ดูภาพทีละภาพ"
+    ],
+    [
+     "Is it used for religion? (temple, monk, Buddha statue, festival)",
+     "ใช้ในทางศาสนาไหม (วัด พระ พระพุทธรูป ประเพณี)"
+    ],
+    [
+     "Circle it.",
+     "วงกลม"
+    ]
+   ],
+   "answer": [
+    "Circle the art used for religion, like candle carving, alms bowls, murals and lotus bases. Check with T. Roy.",
+    "วงกลมงานศิลปะที่ใช้ในทางศาสนา เช่น การแกะสลักเทียน บาตรพระ จิตรกรรมฝาผนัง ฐานบัว ตรวจกับครูรอย"
+   ],
+   "scoring": [
+    "20 marks: 5 marks for each picture.",
+    "20 คะแนน: ภาพละ 5 คะแนน"
+   ]
+  },
+  {
+   "num": 3,
+   "page": 114,
+   "marks": 20,
+   "kind": "draw",
+   "guide": "lotus",
+   "title": [
+    "Art of faith",
+    "ศิลปะแห่งศรัทธา"
+   ],
+   "task": [
+    "Look at a temple or religious place near you. Draw art that shows faith. Write a caption.",
+    "สังเกตวัดหรือศาสนสถานใกล้บ้าน วาดงานศิลปะที่แสดงความศรัทธา เขียนคำบรรยายภาพ"
+   ],
+   "steps": [
+    [
+     "What art did you see? (stairs, patterns, statues)",
+     "เห็นศิลปะอะไรบ้าง (บันได ลวดลาย รูปปั้น)"
+    ],
+    [
+     "Draw it.",
+     "วาด"
+    ],
+    [
+     "Write a caption under it.",
+     "เขียนคำบรรยายใต้ภาพ"
+    ]
+   ],
+   "example": [
+    {
+     "img": "img/unit6/lotus-4.svg",
+     "cap": [
+      "Idea: a lotus pattern",
+      "ไอเดีย: ลายบัว"
+     ]
+    }
+   ],
+   "answer": [
+    "Book example: Naga stairs in front of a temple, decorated with colourful glass.",
+    "ตัวอย่างในหนังสือ: บันไดนาคหน้าวัด ประดับด้วยกระจกสี"
+   ],
+   "scoring": [
+    "20 marks: drawing 10 marks, caption 10 marks.",
+    "20 คะแนน: ภาพ 10 คะแนน คำบรรยาย 10 คะแนน"
+   ]
+  },
+  {
+   "num": 4,
+   "page": 115,
+   "marks": 30,
+   "kind": "draw",
+   "guide": "lantern",
+   "title": [
+    "Art from local culture",
+    "ศิลปะจากวัฒนธรรมท้องถิ่น"
+   ],
+   "task": [
+    "Draw art from a local culture or tradition. Then answer the 3 questions.",
+    "วาดงานศิลปะจากวัฒนธรรมหรือประเพณีท้องถิ่น แล้วตอบคำถาม 3 ข้อ"
+   ],
+   "steps": [
+    [
+     "What is the art in your picture?",
+     "งานศิลปะในภาพคืออะไร"
+    ],
+    [
+     "Which culture or tradition is it from?",
+     "มาจากวัฒนธรรมหรือประเพณีใด"
+    ],
+    [
+     "How do you feel about it?",
+     "รู้สึกอย่างไรกับงานนี้"
+    ]
+   ],
+   "example": [
+    {
+     "img": "img/unit6/lantern-4.svg",
+     "cap": [
+      "Idea: a Yi Peng lantern",
+      "ไอเดีย: โคมยี่เป็ง"
+     ]
+    }
+   ],
+   "answer": [
+    "Book example: a basket made from natural materials for a merit-making ceremony. \"I feel proud that people use natural materials to make it.\"",
+    "ตัวอย่างในหนังสือ: ภาชนะจากวัสดุธรรมชาติสำหรับพิธีทำบุญ \"ฉันภูมิใจที่คนนำวัสดุธรรมชาติมาทำ\""
+   ],
+   "scoring": [
+    "30 marks: drawing 15 marks, the 3 answers 15 marks (5 each).",
+    "30 คะแนน: ภาพ 15 คะแนน คำตอบ 3 ข้อ 15 คะแนน (ข้อละ 5)"
+   ]
+  }
+ ],
+ "test": {
+  "pages": "p.116 to 118",
+  "questions": [
+   {
+    "page": 116,
+    "q": [
+     "Which piece of visual art is a fishing tool?",
+     "งานทัศนศิลป์ใดเป็นเครื่องมือจับปลา"
+    ],
+    "options": [
+     [
+      "A fishing trap woven from bamboo",
+      "ลอบจับปลาที่สานจากไม้ไผ่"
+     ],
+     [
+      "A painted umbrella",
+      "ร่มทาสี"
+     ],
+     [
+      "A clay water jar",
+      "โอ่งดินเผา"
+     ],
+     [
+      "A sticky rice basket",
+      "กระติบข้าวเหนียว"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "A fishing trap catches fish.",
+     "ลอบใช้จับปลา"
+    ]
+   },
+   {
+    "page": 116,
+    "q": [
+     "What visual artwork is influenced by religious belief?",
+     "งานทัศนศิลป์ใดได้รับอิทธิพลจากความเชื่อทางศาสนา"
+    ],
+    "options": [
+     [
+      "The high basement of a Thai house",
+      "ใต้ถุนสูงของบ้านไทย"
+     ],
+     [
+      "The Phansa candle carving",
+      "การแกะสลักเทียนพรรษา"
+     ],
+     [
+      "Earthenware dining plates",
+      "ภาชนะดินเผาสำหรับกินอาหาร"
+     ],
+     [
+      "Making clothes and blankets",
+      "การทำเสื้อผ้าและผ้าห่ม"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Candle carving is for a Buddhist day.",
+     "การแกะสลักเทียนทำเพื่อวันสำคัญทางพุทธศาสนา"
+    ]
+   },
+   {
+    "page": 116,
+    "q": [
+     "What decides the style of houses in each local area?",
+     "อะไรเป็นตัวกำหนดรูปแบบบ้านในแต่ละท้องถิ่น"
+    ],
+    "options": [
+     [
+      "Belief and religious faith",
+      "ความเชื่อและศรัทธาทางศาสนา"
+     ],
+     [
+      "Clothing culture",
+      "วัฒนธรรมการแต่งกาย"
+     ],
+     [
+      "Dining culture",
+      "วัฒนธรรมการกิน"
+     ],
+     [
+      "Geographical features",
+      "ลักษณะทางภูมิศาสตร์"
+     ]
+    ],
+    "answer": 3,
+    "why": [
+     "Stilts near rivers, basements in the hills: the land decides.",
+     "ใต้ถุนสูงริมน้ำ ห้องใต้ดินบนเนินเขา: สภาพพื้นที่เป็นตัวกำหนด"
+    ]
+   },
+   {
+    "page": 117,
+    "q": [
+     "Which artwork reflects local culture?",
+     "งานศิลปะใดสะท้อนวัฒนธรรมท้องถิ่น"
+    ],
+    "options": [
+     [
+      "A plastic water bottle",
+      "ขวดน้ำพลาสติก"
+     ],
+     [
+      "A phone case from a shop",
+      "เคสโทรศัพท์จากร้าน"
+     ],
+     [
+      "Phi Ta Khon masks at a festival in Loei",
+      "หน้ากากผีตาโขนในเทศกาลที่จังหวัดเลย"
+     ],
+     [
+      "A school bag",
+      "กระเป๋านักเรียน"
+     ]
+    ],
+    "answer": 2,
+    "why": [
+     "Phi Ta Khon is a local festival.",
+     "ผีตาโขนเป็นประเพณีท้องถิ่น"
+    ]
+   },
+   {
+    "page": 117,
+    "q": [
+     "What influences the visual art in each local area?",
+     "อะไรมีอิทธิพลต่องานทัศนศิลป์ในแต่ละท้องถิ่น"
+    ],
+    "options": [
+     [
+      "The language used there",
+      "ภาษาที่ใช้"
+     ],
+     [
+      "How many people live there",
+      "จำนวนประชากร"
+     ],
+     [
+      "The way of life of the people",
+      "วิถีชีวิตของผู้คน"
+     ],
+     [
+      "How the people look",
+      "รูปร่างหน้าตาของผู้คน"
+     ]
+    ],
+    "answer": 2,
+    "why": [
+     "Art reflects the way people live.",
+     "ศิลปะสะท้อนวิถีชีวิตของผู้คน"
+    ]
+   },
+   {
+    "page": 117,
+    "q": [
+     "A picture shows people painting paper umbrellas to sell. What way of life does it show?",
+     "ภาพแสดงคนวาดลายร่มกระดาษเพื่อขาย แสดงวิถีชีวิตด้านใด"
+    ],
+    "options": [
+     [
+      "Religious belief",
+      "ความเชื่อทางศาสนา"
+     ],
+     [
+      "Pursuing a career",
+      "การประกอบอาชีพ"
+     ],
+     [
+      "Housing",
+      "ที่อยู่อาศัย"
+     ],
+     [
+      "Making clothes and blankets",
+      "การทำเสื้อผ้าและผ้าห่ม"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Making umbrellas to sell is their job.",
+     "การทำร่มขายคืออาชีพของพวกเขา"
+    ]
+   },
+   {
+    "page": 117,
+    "q": [
+     "What is important when making folk wisdom art?",
+     "สิ่งใดสำคัญในการสร้างงานศิลปะภูมิปัญญาท้องถิ่น"
+    ],
+    "options": [
+     [
+      "Using local materials and tools",
+      "ใช้วัสดุและเครื่องมือในท้องถิ่น"
+     ],
+     [
+      "Making it modern and unique",
+      "ทำให้ทันสมัยและแปลกใหม่"
+     ],
+     [
+      "Selling it at a market",
+      "ขายที่ตลาด"
+     ],
+     [
+      "Mixing Thai and foreign culture",
+      "ผสมวัฒนธรรมไทยและต่างชาติ"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Folk wisdom uses what we have locally.",
+     "ภูมิปัญญาท้องถิ่นใช้สิ่งที่มีในท้องถิ่น"
+    ]
+   },
+   {
+    "page": 118,
+    "q": [
+     "How can you help keep Thai art in your local area?",
+     "เราช่วยรักษาศิลปะไทยในท้องถิ่นได้อย่างไร"
+    ],
+    "options": [
+     [
+      "Build houses in a western style",
+      "สร้างบ้านแบบตะวันตก"
+     ],
+     [
+      "Keep the temple clean",
+      "รักษาความสะอาดวัด"
+     ],
+     [
+      "Wear modern, fashionable clothes",
+      "สวมเสื้อผ้าทันสมัย"
+     ],
+     [
+      "Make a law to stop people buying and selling art",
+      "ออกกฎหมายห้ามซื้อขายงานศิลปะ"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "A clean temple keeps its art safe.",
+     "วัดที่สะอาดช่วยรักษางานศิลปะ"
+    ]
+   },
+   {
+    "page": 118,
+    "q": [
+     "Which shows the beliefs and traditions of the North?",
+     "ข้อใดแสดงความเชื่อและประเพณีของภาคเหนือ"
+    ],
+    "options": [
+     [
+      "Yi Peng lanterns in the night sky",
+      "โคมยี่เป็งบนท้องฟ้ายามค่ำคืน"
+     ],
+     [
+      "Phi Ta Khon masks",
+      "หน้ากากผีตาโขน"
+     ],
+     [
+      "The Chak Phra festival",
+      "ประเพณีชักพระ"
+     ],
+     [
+      "The fireball festival",
+      "ประเพณีบั้งไฟ"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Yi Peng is a tradition of the North (Chiang Mai).",
+     "ยี่เป็งเป็นประเพณีของภาคเหนือ (เชียงใหม่)"
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": [
+    "Thai art comes from beliefs, religion and the...",
+    "ศิลปะไทยมาจากความเชื่อ ศาสนา และ..."
+   ],
+   "options": [
+    [
+     "land",
+     "สภาพพื้นที่"
+    ],
+    [
+     "internet",
+     "อินเทอร์เน็ต"
+    ],
+    [
+     "moon",
+     "ดวงจันทร์"
+    ],
+    [
+     "shops",
+     "ร้านค้า"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A fishing trap is used to...",
+    "ลอบใช้..."
+   ],
+   "options": [
+    [
+     "catch fish",
+     "จับปลา"
+    ],
+    [
+     "cook rice",
+     "หุงข้าว"
+    ],
+    [
+     "carry water",
+     "ใส่น้ำ"
+    ],
+    [
+     "make music",
+     "เล่นดนตรี"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Woven cloth is for...",
+    "ผ้าทอใช้สำหรับ..."
+   ],
+   "options": [
+    [
+     "wearing",
+     "สวมใส่"
+    ],
+    [
+     "eating",
+     "กิน"
+    ],
+    [
+     "fishing",
+     "จับปลา"
+    ],
+    [
+     "lighting",
+     "ให้แสงสว่าง"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "The lotus pattern comes from lotus...",
+    "ลายบัวมาจาก...ของดอกบัว"
+   ],
+   "options": [
+    [
+     "petals",
+     "กลีบ"
+    ],
+    [
+     "roots",
+     "ราก"
+    ],
+    [
+     "seeds",
+     "เมล็ด"
+    ],
+    [
+     "water",
+     "น้ำ"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Yi Peng lanterns are from the...",
+    "โคมยี่เป็งมาจาก..."
+   ],
+   "options": [
+    [
+     "North",
+     "ภาคเหนือ"
+    ],
+    [
+     "South",
+     "ภาคใต้"
+    ],
+    [
+     "East",
+     "ภาคตะวันออก"
+    ],
+    [
+     "West",
+     "ภาคตะวันตก"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Phi Ta Khon masks are from...",
+    "หน้ากากผีตาโขนมาจาก..."
+   ],
+   "options": [
+    [
+     "Loei",
+     "เลย"
+    ],
+    [
+     "the sea",
+     "ทะเล"
+    ],
+    [
+     "a shop",
+     "ร้านค้า"
+    ],
+    [
+     "a phone",
+     "โทรศัพท์"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Near a river, houses stand on...",
+    "ริมแม่น้ำ บ้านตั้งอยู่บน..."
+   ],
+   "options": [
+    [
+     "stilts",
+     "เสาสูง"
+    ],
+    [
+     "wheels",
+     "ล้อ"
+    ],
+    [
+     "boats",
+     "เรือ"
+    ],
+    [
+     "clouds",
+     "เมฆ"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Pots made of baked clay are...",
+    "หม้อที่ทำจากดินเผาคือ..."
+   ],
+   "options": [
+    [
+     "earthenware",
+     "เครื่องปั้นดินเผา"
+    ],
+    [
+     "stucco",
+     "ปูนปั้น"
+    ],
+    [
+     "glass",
+     "แก้ว"
+    ],
+    [
+     "plastic",
+     "พลาสติก"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Candle carving for Khao Phansa comes from...",
+    "การแกะสลักเทียนเข้าพรรษามาจาก..."
+   ],
+   "options": [
+    [
+     "religion",
+     "ศาสนา"
+    ],
+    [
+     "sport",
+     "กีฬา"
+    ],
+    [
+     "cooking",
+     "การทำอาหาร"
+    ],
+    [
+     "shopping",
+     "การซื้อของ"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "To keep temple art safe, we...",
+    "เพื่อรักษาศิลปะในวัด เรา..."
+   ],
+   "options": [
+    [
+     "keep it clean",
+     "รักษาความสะอาด"
+    ],
+    [
+     "draw on walls",
+     "ขีดเขียนผนัง"
+    ],
+    [
+     "take it home",
+     "เอากลับบ้าน"
+    ],
+    [
+     "break it",
+     "ทำให้แตก"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A big painting on a temple wall is a...",
+    "ภาพวาดใหญ่บนผนังวัดคือ..."
+   ],
+   "options": [
+    [
+     "mural",
+     "จิตรกรรมฝาผนัง"
+    ],
+    [
+     "map",
+     "แผนที่"
+    ],
+    [
+     "basket",
+     "ตะกร้า"
+    ],
+    [
+     "lantern",
+     "โคม"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Folk wisdom art uses...",
+    "ศิลปะภูมิปัญญาท้องถิ่นใช้..."
+   ],
+   "options": [
+    [
+     "local materials",
+     "วัสดุในท้องถิ่น"
+    ],
+    [
+     "only plastic",
+     "พลาสติกเท่านั้น"
+    ],
+    [
+     "only robots",
+     "หุ่นยนต์เท่านั้น"
+    ],
+    [
+     "nothing",
+     "ไม่ใช้อะไรเลย"
+    ]
+   ]
+  }
+ ],
+ "match": [
+  [
+   [
+    "Ancient",
+    "เก่าแก่"
+   ],
+   [
+    "very, very old",
+    "เก่ามาก ๆ"
+   ]
+  ],
+  [
+   [
+    "Folk wisdom",
+    "ภูมิปัญญาท้องถิ่น"
+   ],
+   [
+    "know-how passed down",
+    "ความรู้ที่สืบทอดกันมา"
+   ]
+  ],
+  [
+   [
+    "Lotus pattern",
+    "ลายบัว"
+   ],
+   [
+    "shaped like petals",
+    "เหมือนกลีบดอกบัว"
+   ]
+  ],
+  [
+   [
+    "Stucco",
+    "ปูนปั้น"
+   ],
+   [
+    "plaster patterns",
+    "ลวดลายปูน"
+   ]
+  ],
+  [
+   [
+    "Yi Peng",
+    "ยี่เป็ง"
+   ],
+   [
+    "lanterns in the North",
+    "โคมภาคเหนือ"
+   ]
+  ],
+  [
+   [
+    "Stilts",
+    "เสาสูง"
+   ],
+   [
+    "houses near a river",
+    "บ้านริมแม่น้ำ"
+   ]
+  ],
+  [
+   [
+    "Earthenware",
+    "เครื่องปั้นดินเผา"
+   ],
+   [
+    "baked clay pots",
+    "หม้อดินเผา"
+   ]
+  ],
+  [
+   [
+    "Preserve",
+    "อนุรักษ์"
+   ],
+   [
+    "keep for the future",
+    "เก็บไว้ให้อนาคต"
+   ]
+  ]
+ ]
+}

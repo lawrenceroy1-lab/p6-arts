@@ -1,0 +1,1786 @@
+{
+ "unit": "05",
+ "title": [
+  "Meaning in Pictures",
+  "ความหมายในภาพ"
+ ],
+ "pages": "p.81 to 102",
+ "indicator": [
+  "Create visual art works in the form of diagrams, plans and illustrations to convey thoughts or various incidents. (AR1.1)",
+  "สร้างงานทัศนศิลป์เป็นแผนภาพ แผนผัง และภาพประกอบ เพื่อถ่ายทอดความคิดหรือเรื่องราวต่าง ๆ (ศ 1.1)"
+ ],
+ "build": 13,
+ "drawTab": {
+  "e": "✏️",
+  "en": "Draw",
+  "th": "วาดภาพ"
+ },
+ "studio": [
+  "✏️ Drawing studio",
+  "ฝึกวาดภาพ"
+ ],
+ "materials": {
+  "intro": [
+   "Get these things ready before the lesson.",
+   "เตรียมของเหล่านี้ก่อนเริ่มเรียน"
+  ],
+  "must": [
+   {
+    "fig": "matBook",
+    "name": [
+     "Arts book",
+     "หนังสือศิลปะ"
+    ],
+    "note": [
+     "We draw in the book on p.94 to 97.",
+     "เราจะวาดในหนังสือหน้า 94 ถึง 97"
+    ]
+   },
+   {
+    "fig": "matPencil",
+    "name": [
+     "Pencil",
+     "ดินสอ"
+    ],
+    "note": [
+     "Draw light lines first.",
+     "วาดเส้นเบา ๆ ก่อน"
+    ]
+   },
+   {
+    "fig": "matEraser",
+    "name": [
+     "Eraser",
+     "ยางลบ"
+    ],
+    "note": [
+     "Rub out lines you do not need.",
+     "ลบเส้นที่ไม่ต้องการ"
+    ]
+   },
+   {
+    "fig": "matSharpener",
+    "name": [
+     "Sharpener",
+     "กบเหลาดินสอ"
+    ],
+    "note": [
+     "A sharp pencil makes neat labels.",
+     "ดินสอแหลมช่วยให้เขียนป้ายชื่อได้เรียบร้อย"
+    ]
+   }
+  ],
+  "recTitle": [
+   "🎨 Colours: we use",
+   "สีที่เราใช้"
+  ],
+  "recommend": {
+   "fig": "matColourPencils",
+   "name": [
+    "Colour pencils",
+    "สีไม้"
+   ],
+   "why": [
+    [
+     "The book says: simple lines, then colour pencil or watercolour.",
+     "หนังสือบอกว่า: วาดเส้นง่าย ๆ แล้วลงสีไม้หรือสีน้ำ"
+    ],
+    [
+     "Colour pencils are easy and quick in class.",
+     "สีไม้ใช้ง่ายและเร็วในห้องเรียน"
+    ],
+    [
+     "Bright colours make a diagram easy to read.",
+     "สีสดใสทำให้แผนผังอ่านง่าย"
+    ]
+   ],
+   "example": {
+    "img": "img/unit5/house-4.svg",
+    "cap": [
+     "A diagram with bright colours",
+     "แผนผังที่ลงสีสดใส"
+    ]
+   }
+  }
+ },
+ "vocabPage": 81,
+ "vocab": [
+  [
+   "Diagram",
+   "(n.)",
+   "แผนภาพ แผนผัง",
+   [
+    "Draw a diagram of your classroom.",
+    "วาดแผนผังห้องเรียนของเรา"
+   ],
+   "🗺️"
+  ],
+  [
+   "Illustration",
+   "(n.)",
+   "ภาพประกอบ การแสดงตัวอย่าง",
+   [
+    "The story has lovely illustrations.",
+    "นิทานเรื่องนี้มีภาพประกอบที่น่ารัก"
+   ],
+   "📖"
+  ],
+  [
+   "Layout",
+   "(n.)",
+   "โครงงาน แผนงาน การวางผัง",
+   [
+    "The map shows the layout of the park.",
+    "แผนที่แสดงการวางผังของสวน"
+   ],
+   "📐"
+  ],
+  [
+   "Simplify",
+   "(v.)",
+   "ทำให้ง่ายขึ้น เข้าใจง่าย ทำให้กระจ่าง",
+   [
+    "Simplify the house: use squares.",
+    "ทำบ้านให้ง่ายขึ้น: ใช้สี่เหลี่ยม"
+   ],
+   "🔹"
+  ],
+  [
+   "Complicated",
+   "(adj.)",
+   "ยากที่จะเข้าใจ ซับซ้อน",
+   [
+    "Too many lines look complicated.",
+    "เส้นเยอะเกินไปดูซับซ้อน"
+   ],
+   "🧶"
+  ],
+  [
+   "Display",
+   "(n.), (v.)",
+   "การแสดง นำเสนอ สาธิต",
+   [
+    "The picture displays the cake ingredients.",
+    "ภาพแสดงส่วนผสมของเค้ก"
+   ],
+   "🖼️"
+  ],
+  [
+   "Pantry",
+   "(n.)",
+   "ห้องหรือตู้สำหรับเก็บอาหารหรือเครื่องครัว",
+   [
+    "The rabbit keeps carrots in the pantry.",
+    "กระต่ายเก็บแครอทไว้ในห้องเก็บอาหาร"
+   ],
+   "🥫"
+  ],
+  [
+   "Shelter",
+   "(n.), (v.)",
+   "ที่กำบัง ที่พักอาศัย ให้ที่กำบัง ปกป้อง",
+   [
+    "We rest in the shelter.",
+    "เราพักในที่พัก"
+   ],
+   "🛖"
+  ],
+  [
+   "Fertiliser",
+   "(n.)",
+   "ปุ๋ย",
+   [
+    "Give the tree some fertiliser.",
+    "ใส่ปุ๋ยให้ต้นไม้"
+   ],
+   "🌱"
+  ],
+  [
+   "Breezy",
+   "(adj.)",
+   "มีลมอ่อน ๆ ที่พัดอย่างเบา ๆ",
+   [
+    "It is breezy at the beach.",
+    "ที่ชายหาดมีลมพัดเบา ๆ"
+   ],
+   "🍃"
+  ]
+ ],
+ "slides": [
+  {
+   "page": 82,
+   "routine": [
+    "UNIT 5",
+    "หน่วยที่ 5"
+   ],
+   "title": [
+    "Meaning in pictures",
+    "ความหมายในภาพ"
+   ],
+   "lines": [
+    [
+     "Pictures can tell stories and share ideas.",
+     "ภาพเล่าเรื่องและสื่อความคิดได้"
+    ],
+    [
+     "Picture diagrams · Diagrams · Illustrations",
+     "ภาพแผนภาพ · แผนผัง · ภาพประกอบ"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/storyboard.svg"
+    }
+   ],
+   "lesson": [
+    "Lesson 1: Draw simply",
+    "บทที่ 1: วาดง่าย ๆ"
+   ]
+  },
+  {
+   "page": 82,
+   "routine": [
+    "THINK",
+    "คิด"
+   ],
+   "title": [
+    "Which do you like best?",
+    "ชอบอะไรมากที่สุด"
+   ],
+   "lines": [
+    [
+     "Picture diagrams, diagrams or illustrations?",
+     "ภาพแผนภาพ แผนผัง หรือภาพประกอบ"
+    ],
+    [
+     "Tell a friend why.",
+     "บอกเพื่อนว่าเพราะอะไร"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 83,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Keep it simple",
+    "วาดให้ง่าย"
+   ],
+   "lines": [
+    [
+     "Practise drawing things.",
+     "ฝึกวาดสิ่งต่าง ๆ"
+    ],
+    [
+     "Not many details. Simple lines.",
+     "รายละเอียดไม่ต้องเยอะ ใช้เส้นง่าย ๆ"
+    ],
+    [
+     "Then colour pencil or watercolour.",
+     "แล้วลงสีไม้หรือสีน้ำ"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 84,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "The bird's eye view",
+    "มุมมองแบบตานก"
+   ],
+   "lines": [
+    [
+     "A map looks DOWN from high up.",
+     "แผนที่มองลงมาจากที่สูง"
+    ],
+    [
+     "Like a bird flying over!",
+     "เหมือนนกบินอยู่ข้างบน"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/birds-eye.svg"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Looking down from above. What is it called?",
+    "มองลงมาจากด้านบน เรียกว่าอะไร"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/birds-eye.svg"
+    }
+   ],
+   "vote": {
+    "options": [
+     [
+      "A. Bird's eye view",
+      "A. มุมมองแบบตานก"
+     ],
+     [
+      "B. Side view",
+      "B. มุมด้านข้าง"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "A top view is a bird's eye view.",
+     "มุมมองจากด้านบนคือมุมมองแบบตานก"
+    ]
+   }
+  },
+  {
+   "page": 85,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Draw with confidence",
+    "วาดอย่างมั่นใจ"
+   ],
+   "lines": [
+    [
+     "Practise people from different angles.",
+     "ฝึกวาดคนจากหลายมุม"
+    ],
+    [
+     "Practise animals too.",
+     "ฝึกวาดสัตว์ด้วย"
+    ],
+    [
+     "Be brave. Keep it simple.",
+     "กล้าวาด วาดให้ง่าย"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 86,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Picture diagram",
+    "ภาพแผนภาพ"
+   ],
+   "lines": [
+    [
+     "A picture that tells a story or shows information.",
+     "ภาพที่เล่าเรื่องหรือแสดงข้อมูล"
+    ],
+    [
+     "Clear pictures need no words!",
+     "ถ้าภาพชัดเจน ไม่ต้องใช้คำเลย"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/storyboard.svg"
+    }
+   ],
+   "lesson": [
+    "Lesson 2: Picture diagrams and diagrams",
+    "บทที่ 2: ภาพแผนภาพและแผนผัง"
+   ]
+  },
+  {
+   "page": 87,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "The rabbit's happy house",
+    "บ้านแสนสุขของกระต่าย"
+   ],
+   "lines": [
+    [
+     "Bedroom · Pantry · Dining room · Living room · Toilet",
+     "ห้องนอน · ห้องเก็บอาหาร · ห้องรับประทานอาหาร · ห้องนั่งเล่น · ห้องน้ำ"
+    ],
+    [
+     "A key (a list of names) makes it less complicated.",
+     "คำอธิบายสัญลักษณ์ (รายชื่อ) ช่วยให้ดูไม่ซับซ้อน"
+    ]
+   ],
+   "pics": [],
+   "tip": [
+    "Look at the rabbit's house in your book on p.87.",
+    "ดูบ้านกระต่ายในหนังสือหน้า 87"
+   ]
+  },
+  {
+   "page": 88,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Show the parts",
+    "แสดงส่วนประกอบ"
+   ],
+   "lines": [
+    [
+     "This picture diagram shows what we need for a cake.",
+     "ภาพแผนภาพนี้แสดงสิ่งที่ต้องใช้ทำเค้ก"
+    ],
+    [
+     "Easy to understand!",
+     "เข้าใจง่าย"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/cake.svg"
+    }
+   ]
+  },
+  {
+   "page": 88,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Show each part of a food. Which one?",
+    "แสดงแต่ละส่วนของอาหาร ใช้อะไร"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/cake.svg"
+    }
+   ],
+   "vote": {
+    "options": [
+     [
+      "A. A map",
+      "A. แผนที่"
+     ],
+     [
+      "B. A picture diagram",
+      "B. ภาพแผนภาพ"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "A picture diagram shows each part clearly.",
+     "ภาพแผนภาพแสดงแต่ละส่วนได้ชัดเจน"
+    ]
+   }
+  },
+  {
+   "page": 89,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Diagram",
+    "แผนผัง"
+   ],
+   "lines": [
+    [
+     "A diagram shows WHERE things are.",
+     "แผนผังแสดงว่าสิ่งต่าง ๆ อยู่ที่ไหน"
+    ],
+    [
+     "Simple, clear, easy to understand.",
+     "ง่าย ชัดเจน เข้าใจง่าย"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/map.svg"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "A map of a national park",
+    "แผนที่อุทยานแห่งชาติ"
+   ],
+   "lines": [
+    [
+     "Waterfall · Shelter · Bird watching point · Flower garden",
+     "น้ำตก · ที่พัก · จุดดูนก · สวนดอกไม้"
+    ],
+    [
+     "A bird's eye view with a simple layout.",
+     "มุมมองแบบตานก วางผังง่าย ๆ"
+    ]
+   ],
+   "pics": [],
+   "tip": [
+    "Try it: draw the way from your home to school.",
+    "ลองดู: วาดทางจากบ้านไปโรงเรียน"
+   ]
+  },
+  {
+   "page": 90,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Why do we draw a diagram?",
+    "เราวาดแผนผังเพื่ออะไร"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/map.svg"
+    }
+   ],
+   "vote": {
+    "options": [
+     [
+      "A. To show the layout of a place",
+      "A. แสดงผังของสถานที่"
+     ],
+     [
+      "B. To show our feelings",
+      "B. แสดงความรู้สึก"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "A diagram shows the overall layout of a place.",
+     "แผนผังแสดงผังโดยรวมของสถานที่"
+    ]
+   }
+  },
+  {
+   "page": 91,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "Illustration",
+    "ภาพประกอบ"
+   ],
+   "lines": [
+    [
+     "A picture that tells a story.",
+     "ภาพที่เล่าเรื่อง"
+    ],
+    [
+     "It helps readers understand.",
+     "ช่วยให้ผู้อ่านเข้าใจ"
+    ],
+    [
+     "It makes the story more interesting.",
+     "ทำให้เรื่องน่าสนใจขึ้น"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/story-4.svg"
+    }
+   ],
+   "lesson": [
+    "Lesson 3: Illustrations",
+    "บทที่ 3: ภาพประกอบ"
+   ]
+  },
+  {
+   "page": 91,
+   "routine": [
+    "POINT AND NAME",
+    "ชี้และบอกชื่อ"
+   ],
+   "title": [
+    "Steps in pictures",
+    "ขั้นตอนเป็นภาพ"
+   ],
+   "lines": [
+    [
+     "Plant a tree to fight global warming:",
+     "ปลูกต้นไม้ลดโลกร้อน:"
+    ],
+    [
+     "1 Dig · 2 Plant · 3 Water · 4 Care and fertiliser",
+     "1 ขุด · 2 ปลูก · 3 รดน้ำ · 4 ดูแลและใส่ปุ๋ย"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/q-storyboards.svg"
+    }
+   ],
+   "tip": [
+    "Picture A shows a tree growing in the right order.",
+    "ภาพ A แสดงต้นไม้เติบโตตามลำดับที่ถูกต้อง"
+   ]
+  },
+  {
+   "page": 92,
+   "routine": [
+    "THINK",
+    "คิด"
+   ],
+   "title": [
+    "Everyone thinks differently",
+    "ทุกคนคิดไม่เหมือนกัน"
+   ],
+   "lines": [
+    [
+     "Draw your ideas.",
+     "วาดความคิดของเรา"
+    ],
+    [
+     "Then others understand them easily.",
+     "แล้วคนอื่นจะเข้าใจได้ง่าย"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 93,
+   "routine": [
+    "LOOK AND LEARN",
+    "ดูและเรียนรู้"
+   ],
+   "title": [
+    "An illustrated story",
+    "เรื่องเล่าที่มีภาพประกอบ"
+   ],
+   "lines": [
+    [
+     "A family trip to the beach: lunch, swimming, playing.",
+     "ครอบครัวไปเที่ยวทะเล: กินข้าว ว่ายน้ำ เล่นด้วยกัน"
+    ],
+    [
+     "Illustrations make a story clearer and livelier.",
+     "ภาพประกอบทำให้เรื่องชัดเจนและมีชีวิตชีวาขึ้น"
+    ]
+   ],
+   "pics": []
+  },
+  {
+   "page": 93,
+   "routine": [
+    "FINGER VOTE",
+    "ชูนิ้วเลือกคำตอบ"
+   ],
+   "title": [
+    "Explain the details of a scene. Which one?",
+    "อธิบายรายละเอียดของฉาก ใช้อะไร"
+   ],
+   "lines": [
+    [
+     "A = 1 finger · B = 2 fingers",
+     "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
+    ]
+   ],
+   "pics": [],
+   "vote": {
+    "options": [
+     [
+      "A. A map",
+      "A. แผนที่"
+     ],
+     [
+      "B. Illustrations",
+      "B. ภาพประกอบ"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Illustrations show the details of a scene.",
+     "ภาพประกอบแสดงรายละเอียดของฉาก"
+    ]
+   }
+  },
+  {
+   "page": 97,
+   "routine": [
+    "DRAW ALONG",
+    "วาดตาม"
+   ],
+   "title": [
+    "Drawing time!",
+    "ถึงเวลาวาดภาพ"
+   ],
+   "lines": [
+    [
+     "Draw a diagram of your dream house.",
+     "วาดแผนผังบ้านในฝัน"
+    ],
+    [
+     "Open ✏️ Draw: My dream house",
+     "เปิด ✏️ วาดภาพ: บ้านในฝัน"
+    ]
+   ],
+   "pics": [
+    {
+     "img": "img/unit5/house-4.svg"
+    }
+   ],
+   "guide": "house"
+  }
+ ],
+ "guides": [
+  {
+   "id": "house",
+   "page": 97,
+   "title": [
+    "My dream house (diagram)",
+    "บ้านในฝัน (แผนผัง)"
+   ],
+   "imgs": [
+    "img/unit5/house-1.svg",
+    "img/unit5/house-2.svg",
+    "img/unit5/house-3.svg",
+    "img/unit5/house-4.svg"
+   ],
+   "goal": {
+    "img": "img/unit5/house-4.svg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "The outside",
+     "ขอบนอก"
+    ],
+    [
+     "The rooms",
+     "ห้องต่าง ๆ"
+    ],
+    [
+     "Things from above",
+     "ของมองจากด้านบน"
+    ],
+    [
+     "Names and colour",
+     "ชื่อห้องและสี"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw a big rectangle: the house from above. Leave a gap for the door.",
+     "วาดสี่เหลี่ยมใหญ่: บ้านมองจากด้านบน เว้นช่องไว้เป็นประตู"
+    ],
+    [
+     "Draw lines to make the rooms. Leave gaps for doors.",
+     "ลากเส้นแบ่งห้อง เว้นช่องไว้เป็นประตู"
+    ],
+    [
+     "Draw things from above: a bed is a rectangle, a table is a circle.",
+     "วาดของมองจากด้านบน: เตียงเป็นสี่เหลี่ยม โต๊ะเป็นวงกลม"
+    ],
+    [
+     "Write the room names. Colour each room. Give your house a name.",
+     "เขียนชื่อห้อง ระบายสีแต่ละห้อง ตั้งชื่อบ้าน"
+    ]
+   ],
+   "check": [
+    [
+     "Seen from above (bird's eye view)",
+     "มองจากด้านบน (มุมมองแบบตานก)"
+    ],
+    [
+     "Every room has a name",
+     "ทุกห้องมีชื่อ"
+    ],
+    [
+     "Bright colours",
+     "สีสดใส"
+    ]
+   ]
+  },
+  {
+   "id": "story",
+   "page": 95,
+   "title": [
+    "The little worm (story pictures)",
+    "หนอนน้อยย้ายบ้าน (ภาพประกอบเรื่อง)"
+   ],
+   "imgs": [
+    "img/unit5/story-1.svg",
+    "img/unit5/story-2.svg",
+    "img/unit5/story-3.svg",
+    "img/unit5/story-4.svg"
+   ],
+   "goal": {
+    "img": "img/unit5/story-4.svg",
+    "cap": [
+     "We draw this!",
+     "เราจะวาดภาพนี้"
+    ]
+   },
+   "names": [
+    [
+     "4 boxes",
+     "4 ช่อง"
+    ],
+    [
+     "The start",
+     "ตอนต้น"
+    ],
+    [
+     "The middle and the end",
+     "ตอนกลางและตอนจบ"
+    ],
+    [
+     "Colour",
+     "ลงสี"
+    ]
+   ],
+   "steps": [
+    [
+     "Draw 4 boxes. Number them 1 to 4.",
+     "วาดกรอบ 4 ช่อง ใส่เลข 1 ถึง 4"
+    ],
+    [
+     "Box 1: the little worm and his mother are hot. Box 2: the rabbit's warren.",
+     "ช่อง 1: หนอนน้อยกับแม่ร้อนมาก ช่อง 2: โพรงกระต่าย"
+    ],
+    [
+     "Box 3: the worm shouts to Uncle Sun. Box 4: smoke from cars and burning forests.",
+     "ช่อง 3: หนอนตะโกนถามลุงดวงอาทิตย์ ช่อง 4: ควันรถและไฟไหม้ป่า"
+    ],
+    [
+     "Colour all 4 boxes.",
+     "ระบายสีทั้ง 4 ช่อง"
+    ]
+   ],
+   "check": [
+    [
+     "The story is in order",
+     "เรื่องเรียงตามลำดับ"
+    ],
+    [
+     "Simple, clear pictures",
+     "ภาพง่ายและชัดเจน"
+    ],
+    [
+     "Colour in every box",
+     "ลงสีทุกช่อง"
+    ]
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "num": 1,
+   "page": 94,
+   "marks": 30,
+   "kind": "text",
+   "title": [
+    "Once upon a time...",
+    "กาลครั้งหนึ่ง..."
+   ],
+   "task": [
+    "Tell the story \"Once upon a time, I used to ..., so I never forgot.\" Give it a title and draw a picture.",
+    "เล่าเรื่อง \"กาลครั้งหนึ่ง ฉันเคย... จึงไม่เคยลืม\" ตั้งชื่อเรื่องและวาดภาพ"
+   ],
+   "steps": [
+    [
+     "Think of a day you never forgot.",
+     "นึกถึงวันที่ไม่เคยลืม"
+    ],
+    [
+     "Write a title and a few sentences.",
+     "เขียนชื่อเรื่องและประโยคสั้น ๆ"
+    ],
+    [
+     "Draw one picture of the best part.",
+     "วาดภาพตอนที่ดีที่สุด 1 ภาพ"
+    ]
+   ],
+   "answer": [
+    "Book example: \"Going to the zoo\". A child gives grass to a giraffe at the fence. It is so cute.",
+    "ตัวอย่างในหนังสือ: \"ไปสวนสัตว์\" เด็กให้หญ้ายีราฟที่รั้ว น่ารักมาก"
+   ],
+   "scoring": [
+    "30 marks. The teacher uses the Artwork Evaluation Form (p.98).",
+    "30 คะแนน ครูใช้แบบประเมินผลงานศิลปะ (หน้า 98)"
+   ]
+  },
+  {
+   "num": 2,
+   "page": 95,
+   "marks": 30,
+   "kind": "draw",
+   "guide": "story",
+   "title": [
+    "The little worm moving his house",
+    "หนอนน้อยย้ายบ้าน"
+   ],
+   "task": [
+    "Read the story in your book. Draw pictures to tell the story in order.",
+    "อ่านเรื่องในหนังสือ วาดภาพเล่าเรื่องตามลำดับ"
+   ],
+   "steps": [
+    [
+     "Read the story (p.95).",
+     "อ่านเรื่อง (หน้า 95)"
+    ],
+    [
+     "What happens first, next, last?",
+     "อะไรเกิดก่อน ต่อมา และสุดท้าย"
+    ],
+    [
+     "Draw one picture for each part.",
+     "วาดภาพ 1 ภาพต่อ 1 ตอน"
+    ]
+   ],
+   "answer": [
+    "Book example: 1 the worm is hot in the vineyard with his mother · 2 in the rabbit's warren · 3 he shouts to Uncle Sun · 4 on a grape leaf he sees car smoke and burning forests · 5 he will help stop global warming.",
+    "ตัวอย่างในหนังสือ: 1 หนอนร้อนในไร่องุ่นกับแม่ · 2 ในโพรงกระต่าย · 3 ตะโกนถามลุงดวงอาทิตย์ · 4 บนใบองุ่นเห็นควันรถและไฟไหม้ป่า · 5 ตั้งใจช่วยหยุดภาวะโลกร้อน"
+   ],
+   "scoring": [
+    "30 marks. The teacher uses the Artwork Evaluation Form (p.98).",
+    "30 คะแนน ครูใช้แบบประเมินผลงานศิลปะ (หน้า 98)"
+   ]
+  },
+  {
+   "num": 3,
+   "page": 97,
+   "marks": 30,
+   "kind": "draw",
+   "guide": "house",
+   "rubric": true,
+   "title": [
+    "My dream house",
+    "บ้านในฝัน"
+   ],
+   "task": [
+    "Draw a diagram of your dream house with all the rooms and things you want. Use bright colours. Give it a name.",
+    "วาดแผนผังบ้านในฝันพร้อมห้องและของที่อยากได้ ใช้สีสดใส ตั้งชื่อบ้าน"
+   ],
+   "steps": [
+    [
+     "Draw it from above (bird's eye view).",
+     "วาดมองจากด้านบน (มุมมองแบบตานก)"
+    ],
+    [
+     "Name every room.",
+     "เขียนชื่อทุกห้อง"
+    ],
+    [
+     "Colour it and give it a name.",
+     "ระบายสีและตั้งชื่อ"
+    ]
+   ],
+   "example": [
+    {
+     "img": "img/unit5/house-4.svg",
+     "cap": [
+      "A dream house diagram",
+      "แผนผังบ้านในฝัน"
+     ]
+    }
+   ],
+   "answer": [
+    "Book example: \"Flower Garden House\", a one-storey house with flowers all around, a summer pavilion and a vegetable and herb garden.",
+    "ตัวอย่างในหนังสือ: \"บ้านสวนดอกไม้\" บ้านชั้นเดียวมีดอกไม้รอบบ้าน ศาลาพักร้อน และสวนผักสมุนไพร"
+   ],
+   "scoring": [
+    "30 marks. The teacher uses the Artwork Evaluation Form (p.98).",
+    "30 คะแนน ครูใช้แบบประเมินผลงานศิลปะ (หน้า 98)"
+   ]
+  }
+ ],
+ "rubric": {
+  "title": [
+   "Artwork Evaluation Form",
+   "แบบประเมินผลงานศิลปะ"
+  ],
+  "cols": [
+   [
+    "Very good (6 marks)",
+    "ดีมาก (6 คะแนน)"
+   ],
+   [
+    "Good (4-5 marks)",
+    "ดี (4-5 คะแนน)"
+   ],
+   [
+    "Fair (2-3 marks)",
+    "พอใช้ (2-3 คะแนน)"
+   ],
+   [
+    "Need to be improved (1 mark)",
+    "ควรปรับปรุง (1 คะแนน)"
+   ]
+  ],
+  "rows": [
+   [
+    "Creativity",
+    "ความคิดสร้างสรรค์"
+   ],
+   [
+    "Willingness to work",
+    "ความตั้งใจในการทำงาน"
+   ],
+   [
+    "Beauty of artwork",
+    "ความสวยงามของผลงาน"
+   ],
+   [
+    "Using correct materials and equipment",
+    "การใช้วัสดุอุปกรณ์ถูกต้อง"
+   ],
+   [
+    "Neatness of the work",
+    "ความเรียบร้อยของผลงาน"
+   ]
+  ],
+  "levels": [
+   [
+    "21 - 30",
+    [
+     "Very good",
+     "ดีมาก"
+    ],
+    "4"
+   ],
+   [
+    "18 - 24",
+    [
+     "Good",
+     "ดี"
+    ],
+    "3"
+   ],
+   [
+    "10 - 17",
+    [
+     "Fair",
+     "พอใช้"
+    ],
+    "2"
+   ],
+   [
+    "1 - 9",
+    [
+     "Need to be improved",
+     "ควรปรับปรุง"
+    ],
+    "1"
+   ]
+  ]
+ },
+ "test": {
+  "pages": "p.99 to 101",
+  "questions": [
+   {
+    "page": 99,
+    "q": [
+     "Which illustration uses a bird's eye view?",
+     "ภาพประกอบใดใช้มุมมองแบบตานก"
+    ],
+    "options": [
+     [
+      "The family diagram",
+      "แผนภาพครอบครัว"
+     ],
+     [
+      "The Frog Prince illustration",
+      "ภาพประกอบเจ้าชายกบ"
+     ],
+     [
+      "The diagram of the school building",
+      "แผนผังอาคารเรียน"
+     ],
+     [
+      "The illustration for a global warming essay",
+      "ภาพประกอบเรียงความเรื่องโลกร้อน"
+     ]
+    ],
+    "answer": 2,
+    "why": [
+     "A diagram of a building is drawn from above.",
+     "แผนผังอาคารวาดจากด้านบน"
+    ]
+   },
+   {
+    "page": 99,
+    "q": [
+     "Which picture suggests night-time?",
+     "ภาพใดบอกว่าเป็นเวลากลางคืน"
+    ],
+    "options": [
+     [
+      "An owl",
+      "นกฮูก"
+     ],
+     [
+      "A tree",
+      "ต้นไม้"
+     ],
+     [
+      "An elephant",
+      "ช้าง"
+     ],
+     [
+      "A stork",
+      "นกกระสา"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Owls come out at night.",
+     "นกฮูกออกหากินตอนกลางคืน"
+    ]
+   },
+   {
+    "page": 99,
+    "q": [
+     "Which picture shows the ending of \"The Tortoise and the Hare\"?",
+     "ภาพใดแสดงตอนจบของ \"กระต่ายกับเต่า\""
+    ],
+    "options": [
+     [
+      "The two animals talk before the race",
+      "สัตว์สองตัวคุยกันก่อนแข่ง"
+     ],
+     [
+      "The hare runs fast at the start",
+      "กระต่ายวิ่งเร็วตอนเริ่ม"
+     ],
+     [
+      "The hare sleeps under a tree",
+      "กระต่ายนอนหลับใต้ต้นไม้"
+     ],
+     [
+      "The tortoise crosses the finish line first",
+      "เต่าเข้าเส้นชัยก่อน"
+     ]
+    ],
+    "answer": 3,
+    "why": [
+     "At the end, the tortoise wins.",
+     "ตอนจบ เต่าชนะ"
+    ]
+   },
+   {
+    "page": 100,
+    "q": [
+     "What is the benefit of drawing a diagram?",
+     "การวาดแผนผังมีประโยชน์อย่างไร"
+    ],
+    "options": [
+     [
+      "To express the feelings of the picture",
+      "แสดงความรู้สึกของภาพ"
+     ],
+     [
+      "To show the overall layout of a place",
+      "แสดงผังโดยรวมของสถานที่"
+     ],
+     [
+      "To help understand the story",
+      "ช่วยให้เข้าใจเรื่อง"
+     ],
+     [
+      "To explain the important parts of the story",
+      "อธิบายส่วนสำคัญของเรื่อง"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "A diagram shows where things are in a place.",
+     "แผนผังแสดงว่าสิ่งต่าง ๆ อยู่ที่ไหนในสถานที่"
+    ]
+   },
+   {
+    "page": 100,
+    "q": [
+     "To show each part of a food, which one should you use?",
+     "ถ้าต้องการแสดงแต่ละส่วนของอาหาร ควรใช้อะไร"
+    ],
+    "options": [
+     [
+      "A map",
+      "แผนที่"
+     ],
+     [
+      "A diagram",
+      "แผนผัง"
+     ],
+     [
+      "A picture diagram",
+      "ภาพแผนภาพ"
+     ],
+     [
+      "A chart",
+      "แผนภูมิ"
+     ]
+    ],
+    "answer": 2,
+    "why": [
+     "Like the cake on p.88: a picture diagram shows each part.",
+     "เหมือนเค้กในหน้า 88: ภาพแผนภาพแสดงแต่ละส่วน"
+    ]
+   },
+   {
+    "page": 100,
+    "q": [
+     "What is the best way to explain the details of a scene?",
+     "วิธีใดดีที่สุดในการอธิบายรายละเอียดของฉาก"
+    ],
+    "options": [
+     [
+      "Drawing pictures",
+      "วาดรูป"
+     ],
+     [
+      "Drawing illustrations",
+      "วาดภาพประกอบ"
+     ],
+     [
+      "Drawing a map",
+      "วาดแผนที่"
+     ],
+     [
+      "Drawing a diagram of the situation",
+      "วาดแผนผังของสถานการณ์"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Illustrations give the details of a scene in a story.",
+     "ภาพประกอบให้รายละเอียดของฉากในเรื่อง"
+    ]
+   },
+   {
+    "page": 100,
+    "q": [
+     "The rabbit's house is under the ground. It has a bedroom, a pantry, a dining room, a living room and a toilet. What does this picture tell us?",
+     "บ้านกระต่ายอยู่ใต้ดิน มีห้องนอน ห้องเก็บอาหาร ห้องรับประทานอาหาร ห้องนั่งเล่น และห้องน้ำ ภาพนี้บอกอะไรเรา"
+    ],
+    "options": [
+     [
+      "The rabbit house has two rooms.",
+      "บ้านกระต่ายมีสองห้อง"
+     ],
+     [
+      "The rabbit relaxes by listening to music.",
+      "กระต่ายพักผ่อนด้วยการฟังเพลง"
+     ],
+     [
+      "The rabbit likes to eat strawberries.",
+      "กระต่ายชอบกินสตรอว์เบอร์รี"
+     ],
+     [
+      "The rabbit lives in the ground.",
+      "กระต่ายอาศัยอยู่ใต้ดิน"
+     ]
+    ],
+    "answer": 3,
+    "why": [
+     "The whole house is under the ground.",
+     "บ้านทั้งหลังอยู่ใต้ดิน"
+    ]
+   },
+   {
+    "page": 101,
+    "q": [
+     "Which storyboard shows the story in the right order?",
+     "สตอรีบอร์ดใดเรียงเรื่องตามลำดับที่ถูกต้อง"
+    ],
+    "img": "img/unit5/q-storyboards.svg",
+    "options": [
+     [
+      "Picture A",
+      "ภาพ A"
+     ],
+     [
+      "Picture B",
+      "ภาพ B"
+     ],
+     [
+      "Picture C",
+      "ภาพ C"
+     ],
+     [
+      "Picture D",
+      "ภาพ D"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Seed, small plant, bigger plant, big tree.",
+     "เมล็ด ต้นอ่อน ต้นที่โตขึ้น ต้นไม้ใหญ่"
+    ]
+   },
+   {
+    "page": 101,
+    "q": [
+     "Which one shows a view from above?",
+     "ข้อใดแสดงมุมมองจากด้านบน"
+    ],
+    "options": [
+     [
+      "A tortoise seen from the side",
+      "เต่าที่มองจากด้านข้าง"
+     ],
+     [
+      "A boy seen from the front",
+      "เด็กผู้ชายที่มองจากด้านหน้า"
+     ],
+     [
+      "A rabbit seen from the top: head, ears and back",
+      "กระต่ายที่มองจากด้านบน: หัว หู และหลัง"
+     ],
+     [
+      "A carrot lying on its side",
+      "แครอทที่วางตะแคง"
+     ]
+    ],
+    "answer": 2,
+    "why": [
+     "From the top you see the head, ears and back.",
+     "มองจากด้านบนจะเห็นหัว หู และหลัง"
+    ]
+   },
+   {
+    "page": 101,
+    "q": [
+     "What is the benefit of drawing to express ideas?",
+     "การวาดภาพเพื่อสื่อความคิดมีประโยชน์อย่างไร"
+    ],
+    "options": [
+     [
+      "To win the praise of others",
+      "เพื่อให้ได้คำชม"
+     ],
+     [
+      "To know where everything is",
+      "เพื่อรู้ว่าทุกอย่างอยู่ที่ไหน"
+     ],
+     [
+      "To make the artist famous",
+      "เพื่อให้ศิลปินมีชื่อเสียง"
+     ],
+     [
+      "To make others clearly understand the ideas",
+      "ทำให้คนอื่นเข้าใจความคิดได้ชัดเจน"
+     ]
+    ],
+    "answer": 3,
+    "why": [
+     "Pictures help others understand our ideas.",
+     "ภาพช่วยให้คนอื่นเข้าใจความคิดของเรา"
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": [
+    "A map is drawn from a...",
+    "แผนที่วาดจาก..."
+   ],
+   "options": [
+    [
+     "bird's eye view",
+     "มุมมองแบบตานก"
+    ],
+    [
+     "side view",
+     "มุมด้านข้าง"
+    ],
+    [
+     "worm's view",
+     "มุมของหนอน"
+    ],
+    [
+     "close-up",
+     "ภาพระยะใกล้"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "From above, a round table looks like a...",
+    "มองจากด้านบน โต๊ะกลมดูเป็น..."
+   ],
+   "options": [
+    [
+     "circle",
+     "วงกลม"
+    ],
+    [
+     "triangle",
+     "สามเหลี่ยม"
+    ],
+    [
+     "line",
+     "เส้น"
+    ],
+    [
+     "star",
+     "ดาว"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A picture that tells a story is an...",
+    "ภาพที่เล่าเรื่องเรียกว่า..."
+   ],
+   "options": [
+    [
+     "illustration",
+     "ภาพประกอบ"
+    ],
+    [
+     "eraser",
+     "ยางลบ"
+    ],
+    [
+     "outline",
+     "เส้นรอบนอก"
+    ],
+    [
+     "shadow",
+     "เงา"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A diagram shows...",
+    "แผนผังแสดง..."
+   ],
+   "options": [
+    [
+     "where things are",
+     "ตำแหน่งของสิ่งต่าง ๆ"
+    ],
+    [
+     "feelings",
+     "ความรู้สึก"
+    ],
+    [
+     "sounds",
+     "เสียง"
+    ],
+    [
+     "smells",
+     "กลิ่น"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Show the parts of a cake. Use a...",
+    "แสดงส่วนผสมของเค้ก ใช้..."
+   ],
+   "options": [
+    [
+     "picture diagram",
+     "ภาพแผนภาพ"
+    ],
+    [
+     "map",
+     "แผนที่"
+    ],
+    [
+     "sculpture",
+     "งานปั้น"
+    ],
+    [
+     "shadow",
+     "เงา"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A list of names next to a picture is a...",
+    "รายชื่อข้างภาพเรียกว่า..."
+   ],
+   "options": [
+    [
+     "key",
+     "คำอธิบายสัญลักษณ์"
+    ],
+    [
+     "door",
+     "ประตู"
+    ],
+    [
+     "frame",
+     "กรอบ"
+    ],
+    [
+     "brush",
+     "พู่กัน"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Practice drawings should be...",
+    "ภาพที่ฝึกวาดควร..."
+   ],
+   "options": [
+    [
+     "simple",
+     "ง่าย"
+    ],
+    [
+     "very detailed",
+     "ละเอียดมาก"
+    ],
+    [
+     "all black",
+     "ดำทั้งหมด"
+    ],
+    [
+     "tiny",
+     "เล็กจิ๋ว"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A good diagram is...",
+    "แผนผังที่ดี..."
+   ],
+   "options": [
+    [
+     "clear",
+     "ชัดเจน"
+    ],
+    [
+     "messy",
+     "ยุ่งเหยิง"
+    ],
+    [
+     "complicated",
+     "ซับซ้อน"
+    ],
+    [
+     "dark",
+     "มืด"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Dig, plant, water, care. These pictures show a...",
+    "ขุด ปลูก รดน้ำ ดูแล ภาพเหล่านี้แสดง..."
+   ],
+   "options": [
+    [
+     "process",
+     "ขั้นตอน"
+    ],
+    [
+     "map",
+     "แผนที่"
+    ],
+    [
+     "key",
+     "คำอธิบายสัญลักษณ์"
+    ],
+    [
+     "shadow",
+     "เงา"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Illustrations make a story...",
+    "ภาพประกอบทำให้เรื่อง..."
+   ],
+   "options": [
+    [
+     "livelier",
+     "มีชีวิตชีวาขึ้น"
+    ],
+    [
+     "shorter",
+     "สั้นลง"
+    ],
+    [
+     "harder",
+     "ยากขึ้น"
+    ],
+    [
+     "quieter",
+     "เงียบลง"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "A room to keep food in is a...",
+    "ห้องเก็บอาหารเรียกว่า..."
+   ],
+   "options": [
+    [
+     "pantry",
+     "ห้องเก็บอาหาร"
+    ],
+    [
+     "toilet",
+     "ห้องน้ำ"
+    ],
+    [
+     "bedroom",
+     "ห้องนอน"
+    ],
+    [
+     "shelter",
+     "ที่พัก"
+    ]
+   ]
+  },
+  {
+   "q": [
+    "Which animal suggests night-time?",
+    "สัตว์ใดบอกว่าเป็นกลางคืน"
+   ],
+   "options": [
+    [
+     "owl",
+     "นกฮูก"
+    ],
+    [
+     "elephant",
+     "ช้าง"
+    ],
+    [
+     "stork",
+     "นกกระสา"
+    ],
+    [
+     "hen",
+     "ไก่"
+    ]
+   ]
+  }
+ ],
+ "match": [
+  [
+   [
+    "Diagram",
+    "แผนผัง"
+   ],
+   [
+    "where things are",
+    "ตำแหน่งของสิ่งต่าง ๆ"
+   ]
+  ],
+  [
+   [
+    "Illustration",
+    "ภาพประกอบ"
+   ],
+   [
+    "tells a story",
+    "เล่าเรื่อง"
+   ]
+  ],
+  [
+   [
+    "Picture diagram",
+    "ภาพแผนภาพ"
+   ],
+   [
+    "shows the parts",
+    "แสดงส่วนประกอบ"
+   ]
+  ],
+  [
+   [
+    "Bird's eye view",
+    "มุมมองแบบตานก"
+   ],
+   [
+    "looking down",
+    "มองลงมา"
+   ]
+  ],
+  [
+   [
+    "Key",
+    "คำอธิบายสัญลักษณ์"
+   ],
+   [
+    "list of names",
+    "รายชื่อ"
+   ]
+  ],
+  [
+   [
+    "Layout",
+    "การวางผัง"
+   ],
+   [
+    "how a place is arranged",
+    "การจัดวางสถานที่"
+   ]
+  ],
+  [
+   [
+    "Pantry",
+    "ห้องเก็บอาหาร"
+   ],
+   [
+    "keeps food",
+    "เก็บอาหาร"
+   ]
+  ],
+  [
+   [
+    "Simplify",
+    "ทำให้ง่ายขึ้น"
+   ],
+   [
+    "make it easier",
+    "ทำให้ง่าย"
+   ]
+  ]
+ ]
+}
