@@ -40,7 +40,7 @@ function getStudent() {
 function isTeacher() { const s = getStudent(); return !!(s && s.teacher); }
 function teacherPin() { try { return sessionStorage.getItem("tpin") || ""; } catch (e) { return ""; } }
 function teacherWho() { try { return sessionStorage.getItem("twho") || ""; } catch (e) { return ""; } }
-// Staff (Jaa, Aor, Kong, Lookpat, Yo) use the Teacher login button: their name + the staff password.
+// Staff (Jaa, Aor, Paew, Kong, Lookpat, Yo) use the Teacher login button: their name + the staff password.
 // The password is checked by Google (Code.gs v7), never stored in this file.
 
 async function loadClassLists() {
@@ -206,7 +206,7 @@ function askName(force) {
     screen = "teacher";
     wrap.innerHTML = `<div class="modal-box">
       <h2>👩‍🏫 Teacher login</h2><p>Type your name and password.</p>
-      <input id="tWho" maxlength="20" placeholder="Your name (Kong, Lookpat, Yo…)" autocomplete="off" autocapitalize="words">
+      <input id="tWho" maxlength="20" placeholder="Your name (Paew, Kong, Lookpat, Yo…)" autocomplete="off" autocapitalize="words">
       <input id="tPin" type="password" maxlength="20" placeholder="Password" autocomplete="off">
       <div class="btnrow"><button class="bigbtn dark" id="tGo">Log in</button></div>
       <p class="err" id="tErr"></p>
@@ -274,6 +274,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const page = (location.pathname.split("/").pop() || "index.html").replace(".html", "");
   const names = { index: "Home", leaderboard: "Leaderboard", teacher: "Teacher page", unit: "", lesson: "Lesson", lesson7: "Lesson", lesson8: "Lesson", activity: "" };
   if (names[page]) trackUse(names[page]);
+});
+
+// ---------- Back buttons ----------
+document.addEventListener("DOMContentLoaded", () => {
+  if (!/activity\.html$/.test(location.pathname)) return;
+  const bar = b => `<div class="backbar${b ? " bottom" : ""}"><a class="backbtn" href="index.html">⬅ All units<span class="th" lang="th">ทุกหน่วย</span></a></div>`;
+  const head = document.querySelector(".unit-head"), foot = document.querySelector(".footer");
+  if (head) head.insertAdjacentHTML("beforebegin", bar(false));
+  if (foot) foot.insertAdjacentHTML("beforebegin", bar(true));
 });
 
 // ---------- Scores ----------

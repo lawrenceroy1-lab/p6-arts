@@ -111,6 +111,16 @@ function renderTabs() {
   const dt = D.drawTab; if (dt) Object.assign(TABS.find(t => t.id === "draw"), dt);
   document.getElementById("tabs").innerHTML = TABS.map(t => `<button class="tab ${t.id === tab ? "on" : ""}" style="--c:${t.c}" data-t="${t.id}" aria-current="${t.id === tab ? "page" : "false"}"><span class="e">${t.e}</span>${t.en}<span class="th">${t.th}</span></button>`).join("");
   document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { tab = b.dataset.t; renderTabs(); go(0); document.querySelector("#tabs .on")?.focus(); });
+  renderBackBars();
+}
+// Back to main page (always) and Back to unit (when you are past the first tab, What you need)
+function renderBackBars() {
+  const inside = tab !== TABS[0].id;
+  const bar = bottom => `<div class="backbar${bottom ? " bottom" : ""}"><a class="backbtn" href="index.html">⬅ ${B(["All units", "ทุกหน่วย"])}</a>${inside ? `<button class="backbtn unit" data-unit>⬅ ${B(["Back to unit", "กลับหน้าบทเรียน"])}</button>` : ""}${tab === "games" ? `<button class="backbtn try" data-try hidden>🔁 ${B(["Try again", "ลองอีกครั้ง"])}</button>` : ""}</div>`;
+  document.getElementById("backTop").innerHTML = bar(false);
+  document.getElementById("backBottom").innerHTML = bar(true);
+  document.querySelectorAll("[data-try]").forEach(b => { b.hidden = !window.gameRestart; b.onclick = () => window.gameRestart && window.gameRestart(); });
+  document.querySelectorAll("[data-unit]").forEach(b => b.onclick = () => { tab = TABS[0].id; renderTabs(); go(0); window.scrollTo({ top: 0, behavior: "smooth" }); });
 }
 function setHash(i) { history.replaceState(null, "", `#t=${tab}${i ? `&i=${i}` : ""}`); }
 function go(i) {
@@ -329,7 +339,9 @@ function TestReview(start) {
 
 // =============== 🎮 CLASS GAMES (projector) ===============
 let game = "flash";
+window.syncTry = () => document.querySelectorAll("[data-try]").forEach(b => { b.hidden = !window.gameRestart; });
 function Games() {
+  window.gameRestart = null; window.syncTry();
   setHash(0);
   const G = [
     { id: "flash", e: "🃏", en: "Flashcards", th: "บัตรคำ" },
@@ -362,6 +374,7 @@ function Flash(box) {
   }
   function move(d) { const n = i + d; if (n < 0 || n >= V.length) return; i = n; flipped = false; draw(); }
   keyNav = move;
+  window.gameRestart = () => { i = 0; flipped = false; draw(); }; window.syncTry();
   draw();
 }
 
@@ -369,6 +382,7 @@ function Match(box) {
   let timer = null;
   cleanup = () => clearInterval(timer);
   function start() {
+    window.gameRestart = start; window.syncTry();
     const pairs = shuffle(D.match).slice(0, 6);
     const tiles = shuffle(pairs.flatMap((p, k) => [{ k, s: p[0] }, { k, s: p[1] }]));
     let sel = null, left = pairs.length, t0 = Date.now(), pen = 0;
@@ -397,7 +411,7 @@ function Quiz(box) {
   const LIMIT = 20, SH = ["▲", "◆", "●", "■"];
   let timer = null, qs, i, right;
   cleanup = () => clearInterval(timer);
-  function start() { qs = shuffle(D.quiz).slice(0, 10).map(q => ({ ...q, opts: shuffle(q.options.map((o, k) => ({ o, ok: k === 0 }))) })); i = 0; right = 0; ask(); }
+  function start() { window.gameRestart = start; window.syncTry(); qs = shuffle(D.quiz).slice(0, 10).map(q => ({ ...q, opts: shuffle(q.options.map((o, k) => ({ o, ok: k === 0 }))) })); i = 0; right = 0; ask(); }
   function ask() {
     const q = qs[i], t0 = Date.now();
     let done = false;
