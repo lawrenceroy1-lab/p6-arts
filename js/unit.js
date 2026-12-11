@@ -103,7 +103,7 @@ fetch(`content/unit${UNIT_ID}.json`, { cache: "no-cache" })
     document.getElementById("unitTitle").innerHTML = `<span class="uchip">Unit ${Number(d.unit)}</span><h1>${B(d.title)}</h1><span class="badge">📖 ${esc(d.pages)}</span>`;
     topButtons(); openRoute();
   })
-  .catch(() => { document.getElementById("unitTitle").textContent = "This unit is coming soon 🙂"; });
+  .catch(() => { document.getElementById("unitTitle").textContent = "Could not load this unit. Please check your internet and refresh the page 🙂"; });
 
 function openRoute() {
   if (!D) return;
