@@ -1,0 +1,30 @@
+/* People and logins (same look as the Maths site) */
+.linkbtn { background: none; border: 0; color: #FFE082; text-decoration: underline; padding: 0 4px; font-size: 1em; }
+.modal { position: fixed; inset: 0; background: rgba(13,43,107,.6); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+.modal-box { background: #fff; border-radius: var(--radius); padding: 24px; width: 100%; max-width: 440px; text-align: center; }
+.modal-box input { font: inherit; width: 100%; padding: 10px 14px; border: 3px solid var(--line); border-radius: 12px; text-align: center; font-weight: 800; }
+.cls-row { display: flex; gap: 8px; justify-content: center; margin: 12px 0 4px; }
+.clsbtn { border: 3px solid var(--line); background: #fff; border-radius: 12px; padding: 8px 18px; font-weight: 900; color: var(--title); }
+.clsbtn.on { background: var(--title); color: #fff; border-color: var(--title); }
+.small { font-size: .7em; color: var(--muted); }
+.err { color: #c62828; font-weight: 800; min-height: 1em; margin: 4px 0 0; }
+table.lb { width: 100%; border-collapse: collapse; font-size: .85em; }
+table.lb th { text-align: left; color: var(--muted); font-size: .8em; padding: 6px; border-bottom: 3px solid var(--line); }
+table.lb td { padding: 8px 6px; border-bottom: 2px solid var(--line); font-weight: 700; }
+table.lb tr.me td { background: #FFF8D6; }
+.medal { font-size: 1.3em; }
+.sug { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 10px 0; }
+.namebtn { border: 3px solid var(--teach); background: var(--teach-bg); color: var(--title); border-radius: 12px; padding: 6px 14px; font-weight: 900; font-size: .9em; }
+.namebtn:hover { background: var(--teach); color: #fff; }
+.clsbtn.big { font-size: 1.2em; padding: 14px 22px; }
+.linkbtn.dark { color: var(--teach); }
+.modal-box { max-height: 92vh; overflow-y: auto; }
+.statrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.stat { background: var(--teach-bg); border-radius: 14px; padding: 10px; text-align: center; }
+.stat b { display: block; font-size: 1.6em; color: var(--title); }
+.stat span { font-size: .7em; color: var(--muted); font-weight: 700; }
+.lb-tabs select { font: inherit; font-size: .75em; padding: 6px 10px; border-radius: 10px; border: 2px solid var(--line); }
+.modal .linkbtn { color: var(--teach); }
+.card-table { max-width: 100%; overflow-x: auto; }
+.topbar #studentBar { font-size: .8em; color: #fff; }
+.topbar .linkbtn { color: #FFE082; }

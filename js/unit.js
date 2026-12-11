@@ -20,14 +20,8 @@ const TABS = [
 ];
 
 // ---------- helpers ----------
-const store = {
-  get(k, f) { try { const v = localStorage.getItem(k); return v === null ? f : JSON.parse(v); } catch (e) { return f; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
-};
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const B = p => p ? `${esc(p[0])}<span class="th" lang="th">${esc(p[1])}</span>` : "";      // English + Thai under it
 const view = () => document.getElementById("view");
-const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const plain = p => p ? p[0] : "";
 function pic(p, cls) {
   if (!p) return "";
@@ -121,6 +115,7 @@ function renderTabs() {
 function setHash(i) { history.replaceState(null, "", `#t=${tab}${i ? `&i=${i}` : ""}`); }
 function go(i) {
   if (cleanup) { cleanup(); cleanup = null; }
+  { const t = TABS.find(x => x.id === tab); trackUse(`U${Number(D.unit)} ${t ? t.en : tab}`); }
   keyNav = null;
   if (window.DrawPad) DrawPad.clear();
   ({ need: Need, words: Words, lessons: Lessons, draw: DrawAlong, acts: Activities, test: TestReview, games: Games })[tab](i || 0);
@@ -427,7 +422,7 @@ function Quiz(box) {
       on("qn", () => { i++; i < qs.length ? ask() : end(); });
     }
   }
-  function end() { box.innerHTML = `<div class="panel"><div class="bigscore">${right} / ${qs.length}</div><p class="feedback good">🎉 Great work, class!<span class="th">ทั้งห้องเก่งมาก</span></p><div class="btnrow"><button class="bigbtn green" id="qa">Play again<span class="th">เล่นอีกครั้ง</span></button></div></div>`; on("qa", start); }
+  function end() { if (isStaffNotRoy()) saveScore({ unit: Number(D.unit), section: "Class games", activity: "Speed quiz", score: right, total: qs.length, time: 0 }); box.innerHTML = `<div class="panel"><div class="bigscore">${right} / ${qs.length}</div><p class="feedback good">🎉 Great work, class!<span class="th">ทั้งห้องเก่งมาก</span></p><div class="btnrow"><button class="bigbtn green" id="qa">Play again<span class="th">เล่นอีกครั้ง</span></button></div></div>`; on("qa", start); }
   box.innerHTML = `<div class="panel"><p style="text-align:center;font-weight:800">10 questions · 20 seconds each. The whole class answers together!<span class="th">10 ข้อ ข้อละ 20 วินาที ตอบพร้อมกันทั้งห้อง</span></p><div class="btnrow"><button class="bigbtn green" id="qs">Start ▶<span class="th">เริ่ม</span></button></div></div>`;
   on("qs", start);
 }
