@@ -222,7 +222,7 @@ function DrawAlong(start) {
           return `<button class="project ${j === g ? "on" : ""}" data-g="${j}" aria-pressed="${j === g}">${preview ? `<img src="${preview}" alt="" loading="lazy" decoding="async">` : ""}<span>${B(x.title)}</span></button>`;
         }).join("")}</div>
       </details>
-      <div class="panel-title project-title"><h3>${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
+      <div class="panel-title project-title"><h3 tabindex="-1">${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
       ${k === 1 ? `<section class="project-brief">
         ${goal ? pic(goal) : ""}
         <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
@@ -239,8 +239,27 @@ function DrawAlong(start) {
       </div>
       ${navBtns(k - 1, n, "dp", "dn")}
       <div class="step-strip" aria-label="Go to step">${guide.steps.map((_, j) => `<button class="${j + 1 === k ? "on" : ""}" aria-label="Step ${j + 1}" aria-current="${j + 1 === k ? "step" : "false"}" data-k="${j + 1}"><span class="step-thumb" aria-hidden="true">${stepPic(guide, j + 1)}</span><span class="sn">${j + 1}</span></button>`).join("")}</div>
-      ${check && last ? `<div class="check"><h3>👫 Partner check<span class="th">ให้เพื่อนตรวจ</span></h3><ol>${check.map(c => `<li>☐ ${B(c)}</li>`).join("")}</ol></div>` : ""}</div>`;
-    view().querySelectorAll("[data-g]").forEach(b => b.onclick = () => { g = +b.dataset.g; k = 1; view().querySelector(".project-picker").open = false; draw(); view().querySelector(".project-title").scrollIntoView({block:"start"}); });
+      ${check && last ? `<div class="check"><h3>👫 Partner check<span class="th">ให้เพื่อนตรวจ</span></h3><ol>${check.map(c => `<li>☐ ${B(c)}</li>`).join("")}</ol></div>` : ""}
+      <div class="backbar bottom"><button class="backbtn unit" type="button" id="toProjects">⬅ ${B(["Back to projects", "กลับไปเลือกชิ้นงาน"])}</button></div></div>`;
+    on("toProjects", () => {
+      const picker = view().querySelector(".project-picker");
+      picker.open = true;
+      picker.querySelector("summary").focus({ preventScroll: true });
+      picker.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+    view().querySelectorAll("[data-g]").forEach(b => b.onclick = () => {
+      const next = +b.dataset.g;
+      view().querySelector(".project-picker").open = false;
+      if (next !== g) {
+        g = next;
+        k = 1;
+        if (window.DrawPad) DrawPad.clear();
+        draw();
+      }
+      const name = view().querySelector(".project-title h3");
+      name.focus({ preventScroll: true });
+      name.scrollIntoView({ block: "start", behavior: "instant" });
+    });
     view().querySelectorAll("[data-k]").forEach(b => b.onclick = () => step(+b.dataset.k));
     on("dp", () => move(-1));
     on("dn", () => move(1));
