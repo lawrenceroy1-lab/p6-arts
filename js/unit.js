@@ -1,4 +1,4 @@
-// Unit page: loads content/unitXX.json and shows it for teaching on the projector.
+// Unit page: loads content/unitXX.json and shows it for teaching on the smart board.
 // No logins and no scores: T. Roy teaches, students work on paper.
 
 const UNIT_ID = new URLSearchParams(location.search).get("u") || "03";
@@ -58,13 +58,13 @@ function navBtns(i, n, prevId, nextId, last) {
     <button class="bigbtn" id="${nextId}" ${i === n - 1 && !last ? "disabled" : ""}>${i === n - 1 && last ? last : `Next ➡<span class="th">ถัดไป</span>`}</button></div>`;
 }
 
-// ---------- top buttons: Thai on/off, projector mode ----------
+// ---------- top buttons: Thai on/off, smart board mode ----------
 function topButtons() {
   const thOn = store.get("thai", true);
   document.body.classList.toggle("no-th", !thOn);
   document.getElementById("topBtns").innerHTML = `
     <button class="tbtn ${thOn ? "on" : ""}" id="thSw" aria-pressed="${thOn}" aria-label="Show Thai translations">🇹🇭 ไทย ${thOn ? "✓" : "✗"}</button>
-    <button class="tbtn" id="bigSw" aria-pressed="${document.body.classList.contains("big")}">${document.body.classList.contains("big") ? "↩ Exit projector" : "📺 Projector"}</button>`;
+    <button class="tbtn" id="bigSw" aria-pressed="${document.body.classList.contains("big")}">${document.body.classList.contains("big") ? "↩ Exit smart board" : "📺 Smart board"}</button>`;
   on("thSw", () => { store.set("thai", !store.get("thai", true)); topButtons(); });
   on("bigSw", () => {
     const big = !document.body.classList.contains("big");
@@ -337,7 +337,7 @@ function TestReview(start) {
   draw();
 }
 
-// =============== 🎮 CLASS GAMES (projector) ===============
+// =============== 🎮 CLASS GAMES (smart board) ===============
 let game = "flash";
 window.syncTry = () => document.querySelectorAll("[data-try]").forEach(b => { b.hidden = !window.gameRestart; });
 function Games() {

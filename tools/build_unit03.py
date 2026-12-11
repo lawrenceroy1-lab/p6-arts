@@ -366,7 +366,7 @@ TEST = [
      "why": P("Lines first, then light and shadow.", "วาดเส้นก่อน แล้วค่อยแรเงาแสงและเงา")},
 ]
 
-# ---------------------------------------------------------------- GAMES (projector)
+# ---------------------------------------------------------------- GAMES (smart board)
 QUIZ = [  # options[0] is right; the page mixes them
     {"q": P("A 2D picture has width and...", "ภาพ 2 มิติมีความกว้างและ..."), "options": [P("length", "ความยาว"), P("depth", "ความลึก"), P("shadow", "เงา"), P("thickness", "ความหนา")]},
     {"q": P("A 3D picture also shows...", "ภาพ 3 มิติแสดง...ด้วย"), "options": [P("depth", "ความลึก"), P("only lines", "เส้นเท่านั้น"), P("no light", "ไม่มีแสง"), P("one flat colour", "สีเรียบสีเดียว")]},
