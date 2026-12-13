@@ -63,7 +63,7 @@ function topButtons() {
   const thOn = store.get("thai", true);
   document.body.classList.toggle("no-th", !thOn);
   document.getElementById("topBtns").innerHTML = `
-    <button class="tbtn ${thOn ? "on" : ""}" id="thSw" aria-pressed="${thOn}" aria-label="Show Thai translations">🇹🇭 ไทย ${thOn ? "✓" : "✗"}</button>
+    <button class="tbtn ${thOn ? "on" : ""}" id="thSw" aria-pressed="${thOn}" aria-label="Show Thai translations">🇹🇭 Thai ${thOn ? "on ✓" : "off"}</button>
     <button class="tbtn" id="bigSw" aria-pressed="${document.body.classList.contains("big")}">${document.body.classList.contains("big") ? "↩ Exit smart board" : "📺 Smart board"}</button>`;
   on("thSw", () => { store.set("thai", !store.get("thai", true)); topButtons(); });
   on("bigSw", () => {
@@ -116,7 +116,7 @@ function renderTabs() {
 // Back to main page (always) and Back to unit (when you are past the first tab, What you need)
 function renderBackBars() {
   const inside = tab !== TABS[0].id;
-  const bar = bottom => `<div class="backbar${bottom ? " bottom" : ""}"><a class="backbtn" href="index.html">⬅ ${B(["All units", "ทุกหน่วย"])}</a>${inside ? `<button class="backbtn unit" data-unit>⬅ ${B(["Back to unit", "กลับหน้าบทเรียน"])}</button>` : ""}${tab === "games" ? `<button class="backbtn try" data-try hidden>🔁 ${B(["Try again", "ลองอีกครั้ง"])}</button>` : ""}</div>`;
+  const bar = bottom => `<div class="backbar no-print${bottom ? " bottom" : ""}"><a class="backbtn" href="index.html">⬅ ${B(["Back to all units", "กลับไปทุกหน่วย"])}</a>${inside ? `<button class="backbtn unit" data-unit>⬅ ${B(["Back to unit", "กลับหน้าบทเรียน"])}</button>` : ""}${tab === "games" ? `<button class="backbtn try" data-try hidden>🔁 ${B(["Try again", "ลองอีกครั้ง"])}</button>` : ""}</div>`;
   document.getElementById("backTop").innerHTML = bar(false);
   document.getElementById("backBottom").innerHTML = bar(true);
   document.querySelectorAll("[data-try]").forEach(b => { b.hidden = !window.gameRestart; b.onclick = () => window.gameRestart && window.gameRestart(); });

@@ -15,7 +15,7 @@
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   const btn = document.createElement("button");
-  btn.className = "dp-btn no-print"; btn.textContent = "✏️ Annotate"; btn.title = "Write on the page"; btn.setAttribute("aria-label", "Annotate this page");
+  btn.className = "dp-btn no-print"; btn.textContent = "✏️ Draw / วาด"; btn.title = "Write on the page"; btn.setAttribute("aria-label", "Draw on this page");
   const cv = document.createElement("canvas"); cv.className = "dp-canvas";
   const bar = document.createElement("div"); bar.className = "dp-bar";
   const COLORS = ["#E53935", "#1E88E5", "#1f2a44", "#2E7D32", "#FB8C00"];
