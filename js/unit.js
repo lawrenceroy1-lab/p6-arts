@@ -212,7 +212,7 @@ function DrawAlong(start) {
     const guide = G[g], n = guide.steps.length, last = k === n;
     const goal = guide.goal || (g === 0 && P ? P.goal : null), check = guide.check || (g === 0 && P ? P.check : null);
     const m = D.materials;
-    const materials = [...m.must.filter(x => x.fig !== "matBook").map(x => x.name), m.recommend.name];
+    const materials = guide.materials || [...m.must.filter(x => x.fig !== "matBook").map(x => x.name), m.recommend.name];
     const open = view().querySelector(".project-picker")?.open || false;
     view().innerHTML = `<div class="panel studio">${header(D.studio ? B(D.studio) : D.unit === "03" ? "✏️ Drawing studio<span class='th' lang='th'>ฝึกวาดภาพ</span>" : "🏺 Clay studio<span class='th' lang='th'>ฝึกปั้นดินน้ำมัน</span>")}
       <details class="project-picker" ${open ? "open" : ""}>
