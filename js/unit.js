@@ -472,18 +472,18 @@ function Battle(box) {
     box.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { n = +b.dataset.n; setup(); });
     on("bs", () => { scores = new Array(n).fill(0); qs = shuffle(pool).slice(0, 10); i = 0; shown = false; draw(); });
   }
-  const board = click => `<div class="scoreboard">${scores.map((s, k) => `<div class="team t${k}">${B(NAMES[k])}<div class="pts">${s}</div>${click ? `<button data-k="${k}">✅ Got it!</button>` : ""}</div>`).join("")}</div>`;
+  const board = click => `<div class="scoreboard">${scores.map((s, k) => `<div class="team t${k}">${B(NAMES[k])}<div class="pts">${s}</div>${click ? `<button data-k="${k}">+1 point</button>` : ""}</div>`).join("")}</div>`;
   function draw() {
     const q = qs[i];
     box.innerHTML = `<div class="panel"><div class="quiz-top"><span>🏆 ${i + 1} / ${qs.length}</span></div>
       <div class="quiz-q">${B(q.q)}${q.fig ? Art.fig(q.fig) : ""}</div>
       ${shown ? `<div class="answer-box" style="text-align:center">✅ ${B(q.a)}</div>` : ""}
-      ${board(shown)}
+      ${board(true)}
       <div class="btnrow">${shown ? `<button class="bigbtn grey" id="bn">Nobody ➡<span class="th">ไม่มีทีมไหนถูก</span></button>` : `<button class="bigbtn orange" id="br">👀 Show answer<span class="th">ดูคำตอบ</span></button>`}
       <button class="bigbtn dark" id="be">End 🏁<span class="th">จบเกม</span></button></div></div>`;
     const next = () => { i++; shown = false; i < qs.length ? draw() : end(); };
     on("br", () => { shown = true; draw(); }); on("bn", next); on("be", end);
-    box.querySelectorAll(".team button").forEach(b => b.onclick = () => { scores[+b.dataset.k]++; next(); });
+    box.querySelectorAll(".team").forEach((t, k) => t.onclick = () => { scores[k]++; next(); });   // tap anywhere on a team panel = +1 point
   }
   function end() {
     const top = Math.max(...scores), w = NAMES.slice(0, n).filter((_, k) => scores[k] === top);
