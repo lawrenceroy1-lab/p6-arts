@@ -205,6 +205,18 @@ function Lessons(start) {
 
 // =============== ✏️ TODAY'S DRAWING (the beach) + help for book activities ===============
 const stepPic = (guide, k) => guide.imgs ? `<img class="step-img" src="${guide.imgs[k - 1]}" alt="${esc(guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0])}" decoding="async">` : (typeof Clay !== "undefined" && Clay.has(guide.id) ? Clay.draw(guide.id, k) : Steps.draw(guide.id, k));
+// Older versions of a picture (my first clay photos) sit as small tiles beside ChatGPT's new step pictures.
+const hasGallery = () => typeof Gallery !== "undefined";
+function stepGallery(guide, k) {
+  const alts = guide.alts && guide.alts[k];
+  if (!alts || !hasGallery()) return stepPic(guide, k);
+  const alt = esc(guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0]);
+  return Gallery.html([stepPic(guide, k), ...alts.map(src => `<img class="step-img" src="${src}" alt="${alt}" decoding="async">`)]);
+}
+function goalGallery(goal) {
+  if (!goal.alts || !hasGallery()) return pic(goal);
+  return Gallery.html([...goal.alts.map(src => pic({ img: src, cap: goal.cap })), pic(goal)]);
+}
 function DrawAlong(start) {
   const G = D.guides, P = D.project;
   let g = Math.min(start, G.length - 1), k = 1;
@@ -225,7 +237,7 @@ function DrawAlong(start) {
       </details>
       <div class="panel-title project-title"><h3 tabindex="-1">${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
       ${k === 1 ? `<section class="project-brief">
-        ${goal ? pic(goal) : ""}
+        ${goal ? goalGallery(goal) : ""}
         <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
         <ul class="material-list">${materials.map(x => `<li>${B(x)}</li>`).join("")}</ul>
         ${m.extra && guide.id === "vase" ? `<p>${B(m.extra)}</p>` : ""}
@@ -235,7 +247,7 @@ function DrawAlong(start) {
       <div class="step-card" id="studio-step" tabindex="-1">
         <span class="stepno">Step ${k} of ${n}<span class="th" lang="th">ขั้นที่ ${k} จาก ${n}</span></span>
         ${guide.names ? `<h3 class="step-name">${B(guide.names[k - 1])}</h3>` : ""}
-        <div class="step-layout"><div class="step-visual">${stepPic(guide, k)}</div><div class="step-copy">
+        <div class="step-layout"><div class="step-visual">${stepGallery(guide, k)}</div><div class="step-copy">
           ${guide.parts ? `<details class="step-more"><summary>Read more<span class="th" lang="th">อ่านเพิ่ม</span></summary><p class="steptext">${B(guide.steps[k - 1])}</p></details>` : `<p class="steptext">${B(guide.steps[k - 1])}</p>`}
           ${guide.how && guide.how[k - 1] ? `<ol class="how">${guide.how[k - 1].map(h => `<li>${B(h)}</li>`).join("")}</ol>` : ""}
         </div></div>

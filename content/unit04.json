@@ -739,6 +739,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/doll-4.jpg"
     ]
    },
    "materials": [
@@ -769,7 +772,21 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/doll.webp"
+   "parts": "img/unit4/parts/doll.webp",
+   "alts": {
+    "1": [
+     "img/unit4/doll-1.jpg"
+    ],
+    "10": [
+     "img/unit4/doll-2.jpg"
+    ],
+    "11": [
+     "img/unit4/doll-3.jpg"
+    ],
+    "13": [
+     "img/unit4/doll-4.jpg"
+    ]
+   }
   },
   {
    "id": "bun",
@@ -884,6 +901,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/bun-4.jpg"
     ]
    },
    "materials": [
@@ -914,7 +934,21 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/bun.webp"
+   "parts": "img/unit4/parts/bun.webp",
+   "alts": {
+    "5": [
+     "img/unit4/bun-1.jpg"
+    ],
+    "7": [
+     "img/unit4/bun-2.jpg"
+    ],
+    "8": [
+     "img/unit4/bun-3.jpg"
+    ],
+    "9": [
+     "img/unit4/bun-4.jpg"
+    ]
+   }
   },
   {
    "id": "tank",
@@ -1029,6 +1063,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/tank-4.jpg"
     ]
    },
    "materials": [
@@ -1059,7 +1096,21 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/tank.webp"
+   "parts": "img/unit4/parts/tank.webp",
+   "alts": {
+    "1": [
+     "img/unit4/tank-1.jpg"
+    ],
+    "4": [
+     "img/unit4/tank-2.jpg"
+    ],
+    "6": [
+     "img/unit4/tank-3.jpg"
+    ],
+    "8": [
+     "img/unit4/tank-4.jpg"
+    ]
+   }
   },
   {
    "id": "hippo",
@@ -1174,6 +1225,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/hippo-4.jpg"
     ]
    },
    "materials": [
@@ -1204,7 +1258,21 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/hippo.webp"
+   "parts": "img/unit4/parts/hippo.webp",
+   "alts": {
+    "1": [
+     "img/unit4/hippo-1.jpg"
+    ],
+    "4": [
+     "img/unit4/hippo-2.jpg"
+    ],
+    "7": [
+     "img/unit4/hippo-3.jpg"
+    ],
+    "8": [
+     "img/unit4/hippo-4.jpg"
+    ]
+   }
   },
   {
    "id": "elephant",
@@ -1319,6 +1387,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/elephant-6.jpg"
     ]
    },
    "materials": [
@@ -1349,7 +1420,27 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/elephant.webp"
+   "parts": "img/unit4/parts/elephant.webp",
+   "alts": {
+    "1": [
+     "img/unit4/elephant-1.jpg"
+    ],
+    "2": [
+     "img/unit4/elephant-2.jpg"
+    ],
+    "3": [
+     "img/unit4/elephant-3.jpg"
+    ],
+    "4": [
+     "img/unit4/elephant-4.jpg"
+    ],
+    "6": [
+     "img/unit4/elephant-5.jpg"
+    ],
+    "8": [
+     "img/unit4/elephant-6.jpg"
+    ]
+   }
   },
   {
    "id": "vase",
@@ -1464,6 +1555,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/vase-4.jpg"
     ]
    },
    "materials": [
@@ -1494,7 +1588,21 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/vase.webp"
+   "parts": "img/unit4/parts/vase.webp",
+   "alts": {
+    "3": [
+     "img/unit4/vase-1.jpg"
+    ],
+    "5": [
+     "img/unit4/vase-2.jpg"
+    ],
+    "7": [
+     "img/unit4/vase-3.jpg"
+    ],
+    "9": [
+     "img/unit4/vase-4.jpg"
+    ]
+   }
   },
   {
    "id": "relief",
@@ -1609,6 +1717,9 @@
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
+    ],
+    "alts": [
+     "img/unit4/relief-3.jpg"
     ]
    },
    "materials": [
@@ -1639,7 +1750,18 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/relief.webp"
+   "parts": "img/unit4/parts/relief.webp",
+   "alts": {
+    "2": [
+     "img/unit4/relief-1.jpg"
+    ],
+    "5": [
+     "img/unit4/relief-2.jpg"
+    ],
+    "9": [
+     "img/unit4/relief-3.jpg"
+    ]
+   }
   }
  ],
  "activities": [
