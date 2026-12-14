@@ -279,6 +279,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // ---------- Back buttons ----------
 document.addEventListener("DOMContentLoaded", () => {
   if (!/activity\.html$/.test(location.pathname)) return;
+  if (document.getElementById("backTop")) return;   // js/back.js already drew the back buttons
   const bar = b => `<div class="backbar${b ? " bottom" : ""}"><a class="backbtn" href="index.html">⬅ All units<span class="th" lang="th">ทุกหน่วย</span></a></div>`;
   const head = document.querySelector(".unit-head"), foot = document.querySelector(".footer");
   if (head) head.insertAdjacentHTML("beforebegin", bar(false));
