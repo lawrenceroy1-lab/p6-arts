@@ -131,13 +131,18 @@ slide(79, "review", P("Make a horse's body bigger. Which way?", "ทำให้
             "why": P("Bigger = add more clay (covering).", "ใหญ่ขึ้น = เพิ่มดิน (การแปะ)")})
 slide(66, "draw", P("Sculpting time!", "ถึงเวลาปั้นแล้ว"),
       [P("Choose a project. Follow the steps.", "เลือกงานปั้น แล้วทำตามทีละขั้น")],
-      [pic("clayFinal:elephant", "elephant.jpg")])
+      [pic("clayFinal:elephant", "elephant.jpg")],
+      tip=P("Any colour is OK. Shape first!", "ใช้สีอะไรก็ได้ เน้นรูปทรง"))
 
 # ---------------------------------------------------------------- SCULPT ALONG: all 7 book projects (pictures in js/clay.js)
 CHECK = [P("Strong: it does not fall apart", "แข็งแรง: ไม่หลุดออกจากกัน"), P("Adding: parts are stuck on well", "การเพิ่ม: ติดชิ้นส่วนแน่น"), P("Neat: smooth and clean", "เรียบร้อย: เรียบและสะอาด")]
 PROJECTS = [{'id': 'doll', 'page': 66, 'title': ['Princess doll', 'ตุ๊กตาเจ้าหญิง']}, {'id': 'bun', 'page': 67, 'title': ['Cutie Bun', 'หนูจุก']}, {'id': 'tank', 'page': 68, 'title': ['Tank', 'รถถัง']}, {'id': 'hippo', 'page': 69, 'title': ['Hippopotamus', 'ฮิปโปโปเตมัส']}, {'id': 'elephant', 'page': 70, 'title': ['Elephant', 'ช้าง']}, {'id': 'vase', 'page': 71, 'title': ['Vase', 'แจกัน']}, {'id': 'relief', 'page': 72, 'title': ['Clay flowers (high relief)', 'ดอกไม้นูนสูง']}]
 with open(os.path.join(ROOT, "tools", "clay_steps.json"), encoding="utf-8") as f:
     CLAY_STEPS = json.load(f)
+# Colour note (T. Roy, 14 Dec): any clay colour is fine, the shape matters most.
+COLOURS = [P("Any colour is OK. Mixed is OK.", "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"),
+           P("Shape matters most.", "รูปทรงสำคัญที่สุด"),
+           P("Same parts, same colour: eyes, hands, legs.", "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา")]
 GUIDES = []
 for project in PROJECTS:
     steps = CLAY_STEPS[project["id"]]
@@ -149,6 +154,8 @@ for project in PROJECTS:
         "goal": {"img": steps["imgs"][-1], "cap": P("We make this!", "เราจะปั้นแบบนี้")},
         "materials": [P("Modelling clay", "ดินน้ำมัน"), P("Mat or board", "แผ่นรองปั้น"),
                       P("Blunt modelling tool", "เครื่องมือปั้นปลายมน")],
+        "colours": COLOURS,
+        "parts": "img/unit4/parts/%s.webp" % project["id"],
     })
 
 # ---------------------------------------------------------------- BOOK ACTIVITIES (book p.74 to 77)

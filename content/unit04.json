@@ -582,6 +582,10 @@
      "fig": "clayFinal:elephant",
      "img": "img/unit4/elephant.jpg"
     }
+   ],
+   "tip": [
+    "Any colour is OK. Shape first!",
+    "ใช้สีอะไรก็ได้ เน้นรูปทรง"
    ]
   }
  ],
@@ -750,7 +754,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/doll.webp"
   },
   {
    "id": "bun",
@@ -880,7 +899,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/bun.webp"
   },
   {
    "id": "tank",
@@ -1010,7 +1044,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/tank.webp"
   },
   {
    "id": "hippo",
@@ -1140,7 +1189,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/hippo.webp"
   },
   {
    "id": "elephant",
@@ -1270,7 +1334,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/elephant.webp"
   },
   {
    "id": "vase",
@@ -1400,7 +1479,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/vase.webp"
   },
   {
    "id": "relief",
@@ -1530,7 +1624,22 @@
      "Blunt modelling tool",
      "เครื่องมือปั้นปลายมน"
     ]
-   ]
+   ],
+   "colours": [
+    [
+     "Any colour is OK. Mixed is OK.",
+     "ใช้ดินสีอะไรก็ได้ ผสมสีก็ได้"
+    ],
+    [
+     "Shape matters most.",
+     "รูปทรงสำคัญที่สุด"
+    ],
+    [
+     "Same parts, same colour: eyes, hands, legs.",
+     "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
+    ]
+   ],
+   "parts": "img/unit4/parts/relief.webp"
   }
  ],
  "activities": [

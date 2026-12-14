@@ -228,12 +228,14 @@ function DrawAlong(start) {
         <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
         <ul class="material-list">${materials.map(x => `<li>${B(x)}</li>`).join("")}</ul>
         ${m.extra && guide.id === "vase" ? `<p>${B(m.extra)}</p>` : ""}
-        </div></section>` : ""}
+        ${guide.colours ? `<div class="tip colour-note"><b>🎨 Colour<span class="th" lang="th">สี</span></b><ul>${guide.colours.map(c => `<li>${B(c)}</li>`).join("")}</ul></div>` : ""}
+        </div>
+        ${guide.parts ? `<figure class="parts-pic"><figcaption>Shapes you need<span class="th" lang="th">รูปทรงที่ต้องใช้</span></figcaption><img src="${guide.parts}" alt="Shapes you need" loading="lazy" decoding="async"></figure>` : ""}</section>` : ""}
       <div class="step-card" id="studio-step" tabindex="-1">
         <span class="stepno">Step ${k} of ${n}<span class="th" lang="th">ขั้นที่ ${k} จาก ${n}</span></span>
         ${guide.names ? `<h3 class="step-name">${B(guide.names[k - 1])}</h3>` : ""}
         <div class="step-layout"><div class="step-visual">${stepPic(guide, k)}</div><div class="step-copy">
-          <p class="steptext">${B(guide.steps[k - 1])}</p>
+          ${guide.parts ? `<details class="step-more"><summary>Read more<span class="th" lang="th">อ่านเพิ่ม</span></summary><p class="steptext">${B(guide.steps[k - 1])}</p></details>` : `<p class="steptext">${B(guide.steps[k - 1])}</p>`}
           ${guide.how && guide.how[k - 1] ? `<ol class="how">${guide.how[k - 1].map(h => `<li>${B(h)}</li>`).join("")}</ol>` : ""}
         </div></div>
       </div>
