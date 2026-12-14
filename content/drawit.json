@@ -1,0 +1,837 @@
+{
+ "subject": "arts",
+ "units": {
+  "03": {
+   "title": [
+    "Two Dimensions (2D) to Three Dimensions (3D)",
+    "จาก 2 มิติ สู่ 3 มิติ"
+   ],
+   "tasks": [
+    {
+     "id": "beach",
+     "page": "Book p.53",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "The beach",
+      "ชายหาด"
+     ],
+     "prompt": [
+      "Draw the the beach. Look at the sample, then follow the steps.",
+      "วาดชายหาด ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/slide-beach-step5.jpg",
+     "steps": [
+      [
+       "Draw the horizon and a curved shore.",
+       "วาดเส้นขอบฟ้าและชายฝั่งโค้ง"
+      ],
+      [
+       "Big palm. Girl. Small palms far away.",
+       "ต้นมะพร้าวใหญ่ เด็กผู้หญิง ต้นเล็กอยู่ไกล"
+      ],
+      [
+       "Add coconuts, a face, and a little crab.",
+       "เติมมะพร้าว ใบหน้า และปูตัวเล็ก"
+      ],
+      [
+       "Colour the sea, sand, tree, and girl.",
+       "ลงสีทะเล ทราย ต้นไม้ และเด็กผู้หญิง"
+      ],
+      [
+       "Light left. Dark right. Shadows on sand.",
+       "ซ้ายสว่าง ขวามืด เงาทอดบนทราย"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/slide-beach-step1.jpg",
+      "img/unit3/slide-beach-step2.jpg",
+      "img/unit3/slide-beach-step3.jpg",
+      "img/unit3/slide-beach-step4.jpg",
+      "img/unit3/slide-beach-step5.jpg"
+     ]
+    },
+    {
+     "id": "lion",
+     "page": "Book p.51",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "Lion (pencil)",
+      "สิงโต (ดินสอ)"
+     ],
+     "prompt": [
+      "Draw the lion. Look at the sample, then follow the steps.",
+      "วาดสิงโต ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/l2-lion-4.jpg",
+     "steps": [
+      [
+       "Draw the outside shape only.",
+       "วาดเส้นรอบนอกอย่างเดียว"
+      ],
+      [
+       "Add the face, mane, paws and tail.",
+       "เติมหน้า แผงคอ อุ้งเท้า และหาง"
+      ],
+      [
+       "Draw light lines on the right side.",
+       "ลากเส้นเบา ๆ ที่ด้านขวา"
+      ],
+      [
+       "Make the mane and right side darker. Add a shadow.",
+       "ทำแผงคอและด้านขวาให้เข้มขึ้น เติมเงา"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/l2-lion-1.jpg",
+      "img/unit3/l2-lion-2.jpg",
+      "img/unit3/l2-lion-3.jpg",
+      "img/unit3/l2-lion-4.jpg"
+     ]
+    },
+    {
+     "id": "girl",
+     "page": "Book p.51",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "Girl and chicken (pencil)",
+      "เด็กผู้หญิงกับไก่ (ดินสอ)"
+     ],
+     "prompt": [
+      "Draw the girl and chicken. Look at the sample, then follow the steps.",
+      "วาดเด็กผู้หญิงกับไก่ ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/l2-girl-4.jpg",
+     "steps": [
+      [
+       "Draw the outside shape only.",
+       "วาดเส้นรอบนอกอย่างเดียว"
+      ],
+      [
+       "Add the face, hair, dress, bowl and feathers.",
+       "เติมหน้า ผม ชุด ชาม และขนไก่"
+      ],
+      [
+       "Shade the hair, the dress and the chicken.",
+       "แรเงาผม ชุด และไก่"
+      ],
+      [
+       "Make the hair and dress dark. Add shadows.",
+       "ทำผมและชุดให้เข้ม เติมเงา"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/l2-girl-1.jpg",
+      "img/unit3/l2-girl-2.jpg",
+      "img/unit3/l2-girl-3.jpg",
+      "img/unit3/l2-girl-4.jpg"
+     ]
+    },
+    {
+     "id": "puppy",
+     "page": "Book p.51",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "Puppy (pencil)",
+      "ลูกสุนัข (ดินสอ)"
+     ],
+     "prompt": [
+      "Draw the puppy. Look at the sample, then follow the steps.",
+      "วาดลูกสุนัข ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/l2-puppy-4.jpg",
+     "steps": [
+      [
+       "Draw the outside shape only.",
+       "วาดเส้นรอบนอกอย่างเดียว"
+      ],
+      [
+       "Add the eyes, nose, mouth, ears and spots.",
+       "เติมตา จมูก ปาก หู และจุด"
+      ],
+      [
+       "Shade the right side and the ears.",
+       "แรเงาด้านขวาและหู"
+      ],
+      [
+       "Fill the ears and spots dark. Add a shadow.",
+       "ระบายหูและจุดให้เข้ม เติมเงา"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/l2-puppy-1.jpg",
+      "img/unit3/l2-puppy-2.jpg",
+      "img/unit3/l2-puppy-3.jpg",
+      "img/unit3/l2-puppy-4.jpg"
+     ]
+    },
+    {
+     "id": "rabbit",
+     "page": "Book p.52",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "Rabbit (colour)",
+      "กระต่าย (ลงสี)"
+     ],
+     "prompt": [
+      "Draw the rabbit. Look at the sample, then follow the steps.",
+      "วาดกระต่าย ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/l2-rabbit-4.jpg",
+     "steps": [
+      [
+       "Draw the rabbit and the carrot.",
+       "วาดกระต่ายและแครอท"
+      ],
+      [
+       "Shade the right side with pencil.",
+       "แรเงาด้านขวาด้วยดินสอ"
+      ],
+      [
+       "Add a shadow on the ground, bottom right.",
+       "เติมเงาบนพื้น ทางขวาล่าง"
+      ],
+      [
+       "Colour it: pale blue-grey, orange carrot. Keep the shadow.",
+       "ลงสี: ฟ้าเทาอ่อน แครอทสีส้ม เก็บเงาไว้"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/l2-rabbit-1.jpg",
+      "img/unit3/l2-rabbit-2.jpg",
+      "img/unit3/l2-rabbit-3.jpg",
+      "img/unit3/l2-rabbit-4.jpg"
+     ]
+    },
+    {
+     "id": "sheep",
+     "page": "Book p.52",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "Sheep (colour)",
+      "แกะ (ลงสี)"
+     ],
+     "prompt": [
+      "Draw the sheep. Look at the sample, then follow the steps.",
+      "วาดแกะ ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/l2-sheep-4.jpg",
+     "steps": [
+      [
+       "Draw the sheep, the wool curls and the legs.",
+       "วาดแกะ ขนหยิก และขา"
+      ],
+      [
+       "Shade the right side with pencil.",
+       "แรเงาด้านขวาด้วยดินสอ"
+      ],
+      [
+       "Add a shadow on the ground, bottom right.",
+       "เติมเงาบนพื้น ทางขวาล่าง"
+      ],
+      [
+       "Colour it: cream wool, soft brown shade. Keep the shadow.",
+       "ลงสี: ขนสีครีม เงาน้ำตาลอ่อน เก็บเงาไว้"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/l2-sheep-1.jpg",
+      "img/unit3/l2-sheep-2.jpg",
+      "img/unit3/l2-sheep-3.jpg",
+      "img/unit3/l2-sheep-4.jpg"
+     ]
+    },
+    {
+     "id": "tree",
+     "page": "Book p.52",
+     "sec": [
+      "Draw step by step",
+      "วาดทีละขั้น"
+     ],
+     "title": [
+      "Tree (colour)",
+      "ต้นไม้ (ลงสี)"
+     ],
+     "prompt": [
+      "Draw the tree. Look at the sample, then follow the steps.",
+      "วาดต้นไม้ ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"
+     ],
+     "labels": [],
+     "sample": "img/unit3/l2-tree-4.jpg",
+     "steps": [
+      [
+       "Draw the leaves, the trunk and the roots.",
+       "วาดพุ่มใบ ลำต้น และราก"
+      ],
+      [
+       "Shade the right side with pencil.",
+       "แรเงาด้านขวาด้วยดินสอ"
+      ],
+      [
+       "Add a shadow on the ground, bottom right.",
+       "เติมเงาบนพื้น ทางขวาล่าง"
+      ],
+      [
+       "Colour it: light green left, dark green right. Keep the shadow.",
+       "ลงสี: เขียวอ่อนด้านซ้าย เขียวเข้มด้านขวา เก็บเงาไว้"
+      ]
+     ],
+     "grid": false,
+     "mode": "draw",
+     "stepImgs": [
+      "img/unit3/l2-tree-1.jpg",
+      "img/unit3/l2-tree-2.jpg",
+      "img/unit3/l2-tree-3.jpg",
+      "img/unit3/l2-tree-4.jpg"
+     ]
+    }
+   ]
+  },
+  "04": {
+   "title": [
+    "Sculpting, Decorating, Adding, and Reducing",
+    "การปั้น การตกแต่ง การเพิ่มและการลด"
+   ],
+   "tasks": [
+    {
+     "id": "doll",
+     "page": "Book p.66",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Princess doll",
+      "ตุ๊กตาเจ้าหญิง"
+     ],
+     "prompt": [
+      "Make the princess doll with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นตุ๊กตาเจ้าหญิงด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/doll-13.webp",
+     "steps": [
+      [
+       "Roll pink clay into a ball. Pinch the top, then press the wide bottom flat so the skirt stands.",
+       "ปั้นดินสีชมพูเป็นลูกกลม บีบด้านบนให้เล็ก แล้วกดฐานกว้างให้เรียบเพื่อให้ตั้งได้"
+      ],
+      [
+       "Roll peach clay into a ball. Gently squeeze it into an oval. Keep the front smooth for the face.",
+       "ปั้นดินสีพีชเป็นลูกกลม บีบเบา ๆ ให้เป็นวงรี แล้วเกลี่ยด้านหน้าให้เรียบสำหรับทำใบหน้า"
+      ],
+      [
+       "Pinch off two bits of dark clay. Roll them into tiny balls of the same size.",
+       "แบ่งดินสีเข้มเป็นชิ้นจิ๋วสองชิ้น คลึงเป็นลูกกลมให้ขนาดเท่ากัน"
+      ],
+      [
+       "Press both dots onto the face at the same height. Leave a space in the middle for the nose.",
+       "กดจุดทั้งสองลงบนใบหน้าให้สูงเท่ากัน เว้นที่ตรงกลางไว้ติดจมูก"
+      ],
+      [
+       "Roll one tiny peach ball. Press it in the middle, just below the eyes.",
+       "ปั้นดินสีพีชลูกเล็กหนึ่งลูก แล้วกดติดตรงกลางใต้ตาเล็กน้อย"
+      ],
+      [
+       "Below the nose, use a blunt modelling tool to draw a shallow U shape. Do not cut through the clay.",
+       "ใช้เครื่องมือปั้นปลายมนขีดรูปตัวยูตื้น ๆ ใต้จมูก ไม่กดทะลุดิน"
+      ],
+      [
+       "Flatten a brown piece into an oval. Wrap it over the top and back of the head without covering the eyes.",
+       "กดดินสีน้ำตาลให้แบนเป็นวงรี หุ้มด้านบนและด้านหลังศีรษะ โดยไม่ให้บังตา"
+      ],
+      [
+       "Roll two short brown pieces. Press each one flat and pinch one end to make a taper.",
+       "คลึงดินสีน้ำตาลสองชิ้นสั้น ๆ กดแต่ละชิ้นให้แบน แล้วบีบปลายข้างหนึ่งให้เรียว"
+      ],
+      [
+       "Press the wide ends together at the centre part. Curve one lock down each side of the face.",
+       "กดปลายด้านกว้างให้ชนกันตรงแนวแสกกลาง โค้งปอยผมลงมาข้างใบหน้าข้างละชิ้น"
+      ],
+      [
+       "Flatten yellow clay into a short strip. Pinch three rounded points at the top, then press the flat edge onto the hair.",
+       "กดดินสีเหลืองเป็นแถบสั้น ๆ บีบขอบบนให้เป็นยอดมนสามยอด แล้วกดขอบล่างติดบนผม"
+      ],
+      [
+       "Press the head straight down onto the flat top of the skirt. Roll two equal peach pieces for the arms.",
+       "กดหัวลงตรง ๆ บนยอดกระโปรงที่แบน แล้วคลึงดินสีพีชสองชิ้นให้ยาวเท่ากันเป็นแขน"
+      ],
+      [
+       "Take the two equal rolls. Bend each into a gentle curve. Put them side by side to check that the curves match.",
+       "นำแขนสองชิ้นที่ยาวเท่ากันมางอให้โค้งเล็กน้อย วางเทียบกันเพื่อตรวจว่าความโค้งเท่ากัน"
+      ],
+      [
+       "Press one curved arm onto each shoulder so the hands meet in front. Smooth the joins and check that the doll stands.",
+       "กดแขนที่งอแล้วติดที่ไหล่ข้างละหนึ่งข้าง ให้มือชนกันด้านหน้า เกลี่ยรอยต่อแล้วตรวจว่าตุ๊กตาตั้งได้"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/doll-01.webp",
+      "img/unit4/steps/doll-02.webp",
+      "img/unit4/steps/doll-03.webp",
+      "img/unit4/steps/doll-04.webp",
+      "img/unit4/steps/doll-05.webp",
+      "img/unit4/steps/doll-06.webp",
+      "img/unit4/steps/doll-07.webp",
+      "img/unit4/steps/doll-08.webp",
+      "img/unit4/steps/doll-09.webp",
+      "img/unit4/steps/doll-10.webp",
+      "img/unit4/steps/doll-11.webp",
+      "img/unit4/steps/doll-12.webp",
+      "img/unit4/steps/doll-13.webp"
+     ]
+    },
+    {
+     "id": "bun",
+     "page": "Book p.67",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Cutie Bun",
+      "หนูจุก"
+     ],
+     "prompt": [
+      "Make the cutie bun with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นหนูจุกด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/bun-09.webp",
+     "steps": [
+      [
+       "Roll a purple ball. Squeeze it gently to make a round oval and smooth the front.",
+       "ปั้นดินสีม่วงเป็นลูกกลม บีบเบา ๆ ให้เป็นวงรีมนและเกลี่ยด้านหน้าให้เรียบ"
+      ],
+      [
+       "Roll two tiny purple balls for ears and a third for the nose. Press the ears on the sides and the nose at the centre.",
+       "ปั้นดินสีม่วงลูกเล็กสามลูก ติดสองลูกที่ข้างหัวเป็นหู และอีกลูกตรงกลางเป็นจมูก"
+      ],
+      [
+       "Press two dark clay dots just above the nose. Make a shallow smile below the nose with a blunt tool.",
+       "ติดดินสีเข้มสองจุดเหนือจมูกเล็กน้อย แล้วใช้เครื่องมือปลายมนขีดรอยยิ้มตื้น ๆ ใต้จมูก"
+      ],
+      [
+       "Flatten dark blue clay over the top of the head. Roll a thin rope of the same colour and curl it into a spiral.",
+       "กดดินสีน้ำเงินเข้มแบน ๆ คลุมด้านบนของหัว แล้วคลึงดินสีเดียวกันเป็นเส้นเล็กและม้วนเป็นก้นหอย"
+      ],
+      [
+       "Set the spiral flat on the crown of the head. Press the bottom edge gently so you can still see the coil.",
+       "วางมวยผมก้นหอยบนยอดศีรษะแล้วกดขอบล่างเบา ๆ ให้ยังเห็นลายขดอยู่"
+      ],
+      [
+       "Roll one purple oval for the body, two thin purple rolls for arms and two short thick yellow-orange rolls for the trousers.",
+       "ปั้นดินสีม่วงเป็นวงรีสำหรับลำตัว คลึงสีม่วงสองเส้นเล็กสำหรับแขน และสีเหลืองส้มสองชิ้นสั้นหนาสำหรับขากางเกง"
+      ],
+      [
+       "Attach the arms to the sides and the trouser legs underneath. Press the feet flat so the body stands.",
+       "ติดแขนที่ด้านข้างและติดขากางเกงด้านล่าง กดปลายเท้าให้แบนเพื่อให้ลำตัวตั้งได้"
+      ],
+      [
+       "Press the head onto the torso and smooth the join. Press two small purple balls under the trousers, then flatten them to make feet.",
+       "กดหัวติดบนลำตัวแล้วเกลี่ยรอยต่อ ติดดินสีม่วงลูกเล็กสองลูกใต้ขากางเกง แล้วกดให้แบนเป็นเท้า"
+      ],
+      [
+       "Bend one arm up. For the belt, wrap a thin red strip at the waist. Press two tiny flat pink circles below the eyes for cheeks.",
+       "งอแขนข้างหนึ่งขึ้น พันดินสีแดงแถบบางรอบเอวเป็นเข็มขัด แล้วติดดินสีชมพูแผ่นกลมเล็ก ๆ สองชิ้นใต้ตาเป็นแก้ม"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/bun-01.webp",
+      "img/unit4/steps/bun-02.webp",
+      "img/unit4/steps/bun-03.webp",
+      "img/unit4/steps/bun-04.webp",
+      "img/unit4/steps/bun-05.webp",
+      "img/unit4/steps/bun-06.webp",
+      "img/unit4/steps/bun-07.webp",
+      "img/unit4/steps/bun-08.webp",
+      "img/unit4/steps/bun-09.webp"
+     ]
+    },
+    {
+     "id": "tank",
+     "page": "Book p.68",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Tank",
+      "รถถัง"
+     ],
+     "prompt": [
+      "Make the tank with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นรถถังด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/tank-09.webp",
+     "steps": [
+      [
+       "Press blue clay into a wide rectangular block. Flatten the bottom so it sits steady.",
+       "กดดินสีน้ำเงินให้เป็นแท่งสี่เหลี่ยมกว้าง กดด้านล่างให้แบนเพื่อให้วางได้มั่นคง"
+      ],
+      [
+       "Shape a smaller blue block with rounded corners. Centre it and press it onto the base.",
+       "ปั้นดินสีน้ำเงินเป็นแท่งเล็กมุมมน วางตรงกลางแล้วกดติดกับฐาน"
+      ],
+      [
+       "Roll four equal balls and press them flat, one by one. Make another set for the far side.",
+       "ปั้นลูกกลมขนาดเท่ากันสี่ลูก กดให้แบนทีละลูก แล้วทำอีกชุดสำหรับอีกด้าน"
+      ],
+      [
+       "Press the discs onto the lower side in a straight row. Repeat on the other side at the same height.",
+       "กดแผ่นกลมติดด้านล่างให้เรียงเป็นแถวตรง ทำอีกด้านให้สูงเท่ากัน"
+      ],
+      [
+       "Roll and flatten a thin blue strip. Curve it around the outside of the discs without hiding their faces. Repeat on the other side.",
+       "คลึงดินสีน้ำเงินแล้วกดเป็นแถบบาง โค้งพันรอบแผ่นกลมโดยไม่ปิดด้านหน้า ทำอีกด้านเช่นกัน"
+      ],
+      [
+       "Use a blunt tool to make two shallow marks on the top block and trace one light line. Do not push through the clay.",
+       "ใช้เครื่องมือปลายมนกดรอยตื้นสองรอยบนส่วนบน แล้วขีดเส้นเบา ๆ หนึ่งเส้น ไม่กดทะลุดิน"
+      ],
+      [
+       "Roll a short blue cylinder with blunt ends. Roll two tiny yellow balls for lights.",
+       "คลึงดินสีน้ำเงินเป็นแท่งสั้นปลายมน แล้วปั้นลูกกลมสีเหลืองเล็ก ๆ สองลูกเป็นไฟ"
+      ],
+      [
+       "Press the blue roll onto the front of the top block. Press one yellow light on each side of the front.",
+       "ติดแท่งสีน้ำเงินที่ด้านหน้าส่วนบน แล้วติดไฟสีเหลืองที่ด้านหน้าข้างละหนึ่งดวง"
+      ],
+      [
+       "If you like, press a tiny flat blue disc onto the top. Set the model down and check that it sits steady.",
+       "ถ้าต้องการ ให้กดแผ่นกลมสีฟ้าชิ้นเล็กติดด้านบน วางชิ้นงานแล้วตรวจว่าตั้งได้มั่นคง"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/tank-01.webp",
+      "img/unit4/steps/tank-02.webp",
+      "img/unit4/steps/tank-03.webp",
+      "img/unit4/steps/tank-04.webp",
+      "img/unit4/steps/tank-05.webp",
+      "img/unit4/steps/tank-06.webp",
+      "img/unit4/steps/tank-07.webp",
+      "img/unit4/steps/tank-08.webp",
+      "img/unit4/steps/tank-09.webp"
+     ]
+    },
+    {
+     "id": "hippo",
+     "page": "Book p.69",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Hippopotamus",
+      "ฮิปโปโปเตมัส"
+     ],
+     "prompt": [
+      "Make the hippopotamus with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นฮิปโปโปเตมัสด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/hippo-09.webp",
+     "steps": [
+      [
+       "Roll two brown balls. Squeeze the big one into a wide body and the small one into the head.",
+       "ปั้นดินสีน้ำตาลสองลูก บีบลูกใหญ่เป็นลำตัวกว้าง และบีบลูกเล็กเป็นหัว"
+      ],
+      [
+       "Make four short rolls of equal length. Flatten one end of each roll to make a foot.",
+       "คลึงดินเป็นแท่งสั้นยาวเท่ากันสี่แท่ง กดปลายข้างหนึ่งของแต่ละแท่งให้แบนเป็นเท้า"
+      ],
+      [
+       "Press one leg under each corner of the body. Set it down and check all four feet touch the table.",
+       "กดขาติดใต้ลำตัวทั้งสี่มุม วางลงและตรวจว่าเท้าทั้งสี่แตะโต๊ะ"
+      ],
+      [
+       "Flatten a small brown oval for the muzzle. Roll two tiny balls for ears.",
+       "กดดินสีน้ำตาลชิ้นเล็กเป็นวงรีแบนสำหรับส่วนปากจมูก แล้วปั้นลูกเล็กสองลูกเป็นหู"
+      ],
+      [
+       "Press the wide muzzle low on the face. Place one ear on each side at the top of the head.",
+       "กดส่วนปากจมูกติดด้านล่างของใบหน้า แล้วติดหูด้านบนข้างละหนึ่งลูก"
+      ],
+      [
+       "Press two tiny brown clay balls just above the muzzle. Make two shallow dents on the muzzle with a blunt tool.",
+       "กดดินสีน้ำตาลลูกเล็กสองลูกเหนือส่วนปากจมูก ใช้เครื่องมือปลายมนกดรูจมูกตื้น ๆ สองรูบนส่วนปากจมูก"
+      ],
+      [
+       "Trace a shallow smile. Make two little white teeth with rounded ends; press them under the lower edge of the muzzle.",
+       "ขีดรอยยิ้มตื้น ๆ ปั้นฟันสีขาวเล็กปลายมนสองซี่ แล้วติดใต้ขอบส่วนปากจมูก"
+      ],
+      [
+       "Press the back of the head low against the front of the body. Support the head as you smooth the join.",
+       "กดด้านหลังหัวติดด้านหน้าลำตัวในตำแหน่งต่ำ ประคองหัวไว้ขณะเกลี่ยรอยต่อ"
+      ],
+      [
+       "Roll a tiny brown tail and press it onto the back. Check that the head and feet are still secure.",
+       "คลึงหางสีน้ำตาลเส้นเล็กแล้วติดด้านหลัง ตรวจว่าหัวและเท้าติดแน่นดี"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/hippo-01.webp",
+      "img/unit4/steps/hippo-02.webp",
+      "img/unit4/steps/hippo-03.webp",
+      "img/unit4/steps/hippo-04.webp",
+      "img/unit4/steps/hippo-05.webp",
+      "img/unit4/steps/hippo-06.webp",
+      "img/unit4/steps/hippo-07.webp",
+      "img/unit4/steps/hippo-08.webp",
+      "img/unit4/steps/hippo-09.webp"
+     ]
+    },
+    {
+     "id": "elephant",
+     "page": "Book p.70",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Elephant",
+      "ช้าง"
+     ],
+     "prompt": [
+      "Make the elephant with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นช้างด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/elephant-09.webp",
+     "steps": [
+      [
+       "Roll a large blue ball. Squeeze and turn it to make a wide oval.",
+       "ปั้นดินสีฟ้าเป็นลูกกลมใหญ่ บีบและหมุนให้เป็นวงรีกว้าง"
+      ],
+      [
+       "Roll four equal thick pieces. Flatten the feet and press one leg under each corner of the body.",
+       "คลึงดินสี่ชิ้นให้หนาและยาวเท่ากัน กดปลายเท้าให้แบนแล้วติดขาใต้ลำตัวทั้งสี่มุม"
+      ],
+      [
+       "Roll a smaller blue ball. Press it onto the front of the body and smooth around the join.",
+       "ปั้นดินสีฟ้าลูกเล็กกว่า กดติดด้านหน้าลำตัวแล้วเกลี่ยรอยต่อ"
+      ],
+      [
+       "Roll a thick piece, taper one end and curve it gently for the trunk. Roll a shorter, much thinner tail.",
+       "คลึงดินชิ้นหนาให้ปลายหนึ่งเรียวแล้วงอเบา ๆ เป็นงวง คลึงหางให้สั้นและบางกว่ามาก"
+      ],
+      [
+       "Press the wide end of the trunk onto the front of the head. Press the thin tail onto the back of the body.",
+       "กดปลายงวงด้านกว้างติดด้านหน้าหัว แล้วติดหางเส้นเล็กไว้ด้านหลังลำตัว"
+      ],
+      [
+       "Flatten two matching blue balls into ovals. Press one oval at each side of the head, leaving the outer edges open.",
+       "กดดินสีฟ้าสองลูกเท่ากันให้แบนเป็นวงรี ติดที่ข้างหัวข้างละใบ ปล่อยขอบนอกให้กางออก"
+      ],
+      [
+       "Roll two tiny dark clay dots. Press them at the same height just above the trunk.",
+       "ปั้นดินสีเข้มเป็นจุดเล็กสองจุด กดติดให้สูงเท่ากันเหนือโคนงวง"
+      ],
+      [
+       "Lightly press three short lines across the trunk. Roll two short cream pieces, taper the tips and attach one either side of the trunk.",
+       "กดเส้นสั้นตื้น ๆ สามเส้นขวางงวง คลึงดินสีครีมสองชิ้นสั้น บีบปลายให้เรียว แล้วติดข้างงวงด้านละชิ้น"
+      ],
+      [
+       "Check all four feet touch the table. Look for both ears, both tusks, the trunk lines and the thin tail.",
+       "ตรวจว่าเท้าทั้งสี่แตะโต๊ะ มองหาหูและงาทั้งสองข้าง รอยบนงวง และหางเส้นเล็ก"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/elephant-01.webp",
+      "img/unit4/steps/elephant-02.webp",
+      "img/unit4/steps/elephant-03.webp",
+      "img/unit4/steps/elephant-04.webp",
+      "img/unit4/steps/elephant-05.webp",
+      "img/unit4/steps/elephant-06.webp",
+      "img/unit4/steps/elephant-07.webp",
+      "img/unit4/steps/elephant-08.webp",
+      "img/unit4/steps/elephant-09.webp"
+     ]
+    },
+    {
+     "id": "vase",
+     "page": "Book p.71",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Vase",
+      "แจกัน"
+     ],
+     "prompt": [
+      "Make the vase with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นแจกันด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/vase-09.webp",
+     "steps": [
+      [
+       "Use a clean, dry plastic bottle. Flatten blue modelling clay into a sheet wide enough to wrap around it.",
+       "ใช้ขวดพลาสติกที่สะอาดและแห้ง กดดินน้ำมันสีน้ำเงินเป็นแผ่นกว้างพอพันรอบขวด"
+      ],
+      [
+       "Lay the bottle on the edge of the sheet. Lift the clay and roll the bottle across it. Leave the mouth clear.",
+       "วางขวดบนขอบแผ่นดิน ยกแผ่นดินขึ้นแล้วกลิ้งขวดให้ดินหุ้ม โดยเว้นปากขวดไว้"
+      ],
+      [
+       "Bring the two edges together. Press them lightly so no plastic shows through the seam.",
+       "นำขอบดินทั้งสองด้านมาชนกัน กดเบา ๆ ไม่ให้เห็นขวดตรงรอยต่อ"
+      ],
+      [
+       "Stroke the seam with a finger. Add a slim clay ring below the rim without covering the opening.",
+       "ใช้นิ้วเกลี่ยรอยต่อ แล้วติดดินวงเล็กใต้ขอบปากขวดโดยไม่ปิดช่องเปิด"
+      ],
+      [
+       "Press a band of blue clay low around the bottle. Gently flatten the base, then check the bottle does not wobble.",
+       "กดแถบดินสีน้ำเงินรอบส่วนล่างของขวด กดฐานให้เรียบเบา ๆ แล้วตรวจว่าขวดไม่โยก"
+      ],
+      [
+       "Roll a thin clay rope and coil it to make a spiral. Make a few in different colours. Roll tiny balls for the dots.",
+       "คลึงดินเป็นเส้นเล็กแล้วขดเป็นก้นหอย ทำหลายสี และปั้นลูกเล็ก ๆ สำหรับติดเป็นจุด"
+      ],
+      [
+       "Press the spirals onto the vase gently so the coils stay visible. Add small dots in the gaps.",
+       "กดลายก้นหอยติดบนแจกันเบา ๆ ให้ยังเห็นลายขด แล้วติดจุดเล็ก ๆ ในช่องว่าง"
+      ],
+      [
+       "Look down into the opening. Remove any clay that blocks it and check the base stands flat.",
+       "มองลงไปในปากขวด เอาดินที่ขวางออกและตรวจว่าฐานตั้งราบ"
+      ],
+      [
+       "Put short stems in the opening. For fresh flowers, pour water into the plastic bottle, not onto the clay.",
+       "ใส่ก้านดอกไม้สั้น ๆ ลงในขวด ถ้าใช้ดอกไม้สด ให้เทน้ำลงในขวดพลาสติก ไม่เทโดนดิน"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/vase-01.webp",
+      "img/unit4/steps/vase-02.webp",
+      "img/unit4/steps/vase-03.webp",
+      "img/unit4/steps/vase-04.webp",
+      "img/unit4/steps/vase-05.webp",
+      "img/unit4/steps/vase-06.webp",
+      "img/unit4/steps/vase-07.webp",
+      "img/unit4/steps/vase-08.webp",
+      "img/unit4/steps/vase-09.webp"
+     ]
+    },
+    {
+     "id": "relief",
+     "page": "Book p.72",
+     "sec": [
+      "Clay step by step",
+      "ปั้นดินทีละขั้น"
+     ],
+     "title": [
+      "Clay flowers (high relief)",
+      "ดอกไม้นูนสูง"
+     ],
+     "prompt": [
+      "Make the clay flowers (high relief) with clay. Follow the steps, then take a photo of your model.",
+      "ปั้นดอกไม้นูนสูงด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+     ],
+     "labels": [],
+     "sample": "img/unit4/steps/relief-09.webp",
+     "steps": [
+      [
+       "Press a beige piece of clay into an even sheet. Keep it thick enough to lift without tearing.",
+       "กดดินสีเบจให้เป็นแผ่นหนาเท่ากัน ให้หนาพอที่จะยกได้โดยไม่ขาด"
+      ],
+      [
+       "Use a blunt plastic modelling tool to trim the sheet into a rectangle. Round its corners with a finger.",
+       "ใช้เครื่องมือปั้นพลาสติกปลายมนตัดดินเป็นสี่เหลี่ยมผืนผ้า แล้วใช้นิ้วเกลี่ยมุมให้มน"
+      ],
+      [
+       "Roll five small red balls. Press them flat and pinch one end of each. Roll one yellow ball for the centre.",
+       "ปั้นดินสีแดงลูกเล็กห้าลูก กดให้แบนแล้วบีบปลายด้านหนึ่งของแต่ละกลีบ ปั้นลูกสีเหลืองหนึ่งลูกเป็นเกสร"
+      ],
+      [
+       "Put the yellow centre on the sheet. Arrange all five petals around it with their narrow ends pointing in.",
+       "วางเกสรสีเหลืองบนแผ่นดิน จัดกลีบห้ากลีบรอบเกสร ให้ปลายแคบชี้เข้าด้านใน"
+      ],
+      [
+       "Roll green clay into a thin stem. Flatten two small green pieces and pinch one end of each for leaves.",
+       "คลึงดินสีเขียวเป็นก้านเส้นเล็ก กดดินสีเขียวสองชิ้นให้แบนแล้วบีบปลายชิ้นละข้างเป็นใบ"
+      ],
+      [
+       "Press the stem just below the flower centre. Fit one leaf on each side of the stem.",
+       "กดก้านติดใต้กลางดอก แล้วติดใบที่ก้านข้างละหนึ่งใบ"
+      ],
+      [
+       "Repeat the same steps with blue and orange clay. Leave space so the flowers do not touch.",
+       "ทำตามขั้นตอนเดิมด้วยดินสีฟ้าและสีส้ม เว้นที่ไม่ให้ดอกไม้ชนกัน"
+      ],
+      [
+       "Press the narrow ends of each petal and the base of each leaf so they stay attached. Do not flatten the whole flower.",
+       "กดปลายแคบของกลีบและโคนใบให้ติดแน่น อย่ากดจนดอกไม้แบนทั้งดอก"
+      ],
+      [
+       "Use a blunt tool to press a few shallow dots in the empty spaces. Keep the flowers raised above the background.",
+       "ใช้เครื่องมือปลายมนกดจุดตื้น ๆ ในพื้นที่ว่าง ให้ดอกไม้ยังนูนขึ้นจากพื้นหลัง"
+      ]
+     ],
+     "grid": false,
+     "mode": "photo",
+     "stepImgs": [
+      "img/unit4/steps/relief-01.webp",
+      "img/unit4/steps/relief-02.webp",
+      "img/unit4/steps/relief-03.webp",
+      "img/unit4/steps/relief-04.webp",
+      "img/unit4/steps/relief-05.webp",
+      "img/unit4/steps/relief-06.webp",
+      "img/unit4/steps/relief-07.webp",
+      "img/unit4/steps/relief-08.webp",
+      "img/unit4/steps/relief-09.webp"
+     ]
+    }
+   ]
+  }
+ }
+}

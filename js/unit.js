@@ -63,6 +63,7 @@ function topButtons() {
   const thOn = store.get("thai", true);
   document.body.classList.toggle("no-th", !thOn);
   document.getElementById("topBtns").innerHTML = `
+    ${window.drawitLink ? drawitLink(UNIT_ID, "tbtn") : ""}
     <button class="tbtn ${thOn ? "on" : ""}" id="thSw" aria-pressed="${thOn}" aria-label="Show Thai translations">🇹🇭 Thai ${thOn ? "on ✓" : "off"}</button>
     <button class="tbtn" id="bigSw" aria-pressed="${document.body.classList.contains("big")}">${document.body.classList.contains("big") ? "↩ Exit smart board" : "📺 Smart board"}</button>`;
   on("thSw", () => { store.set("thai", !store.get("thai", true)); topButtons(); });
