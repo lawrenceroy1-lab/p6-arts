@@ -213,9 +213,12 @@ function stepGallery(guide, k) {
   const alt = esc(guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0]);
   return Gallery.html([stepPic(guide, k), ...alts.map(src => `<img class="step-img" src="${src}" alt="${alt}" decoding="async">`)]);
 }
-function goalGallery(goal) {
-  if (!goal.alts || !hasGallery()) return pic(goal);
-  return Gallery.html([...goal.alts.map(src => pic({ img: src, cap: goal.cap })), pic(goal)]);
+// One gallery per project: the best finished picture big; other versions and the "Shapes you need" picture as tiles.
+function goalGallery(goal, parts) {
+  const partsPic = parts ? pic({ img: parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }) : "";
+  if (!hasGallery()) return pic(goal) + partsPic;
+  const list = [...(goal.alts || []).map(src => pic({ img: src, cap: goal.cap })), pic(goal), partsPic].filter(Boolean);
+  return list.length > 1 ? Gallery.html(list) : list[0];
 }
 function DrawAlong(start) {
   const G = D.guides, P = D.project;
@@ -237,13 +240,13 @@ function DrawAlong(start) {
       </details>
       <div class="panel-title project-title"><h3 tabindex="-1">${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
       ${k === 1 ? `<section class="project-brief">
-        ${goal ? goalGallery(goal) : ""}
+        ${goal ? goalGallery(goal, guide.parts) : guide.parts ? pic({ img: guide.parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }) : ""}
         <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
         <ul class="material-list">${materials.map(x => `<li>${B(x)}</li>`).join("")}</ul>
         ${m.extra && guide.id === "vase" ? `<p>${B(m.extra)}</p>` : ""}
         ${guide.colours ? `<div class="tip colour-note"><b>🎨 Colour<span class="th" lang="th">สี</span></b><ul>${guide.colours.map(c => `<li>${B(c)}</li>`).join("")}</ul></div>` : ""}
         </div>
-        ${guide.parts ? `<figure class="parts-pic"><figcaption>Shapes you need<span class="th" lang="th">รูปทรงที่ต้องใช้</span></figcaption><img src="${guide.parts}" alt="Shapes you need" loading="lazy" decoding="async"></figure>` : ""}</section>` : ""}
+        </section>` : ""}
       <div class="step-card" id="studio-step" tabindex="-1">
         <span class="stepno">Step ${k} of ${n}<span class="th" lang="th">ขั้นที่ ${k} จาก ${n}</span></span>
         ${guide.names ? `<h3 class="step-name">${B(guide.names[k - 1])}</h3>` : ""}
