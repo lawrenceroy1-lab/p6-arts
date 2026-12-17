@@ -243,8 +243,10 @@ function askName(force) {
 const SITE_LABEL = "Arts";
 function isRoy() { const s = getStudent(); return !!(s && s.teacher && s.name === "T. Roy"); }
 function isStaffNotRoy() { const s = getStudent(); return !!(s && s.teacher && s.name !== "T. Roy"); }
+// Test names (starting with TEST) are never sent to the sheet, so checks of the live site leave no rows.
+const isTestName = n => /^test/i.test(String(n || "").trim());
 function logEvent(row) {
-  if (!SHEET_URL) return;
+  if (!SHEET_URL || isTestName(row && row.name)) return;
   const full = Object.assign({ datetime: new Date().toLocaleString("en-GB"), unit: "", section: "", score: 0, total: 0, time: 0 }, row);
   const body = JSON.stringify(full);
   try { if (navigator.sendBeacon && navigator.sendBeacon(SHEET_URL, new Blob([body], { type: "text/plain;charset=utf-8" }))) return; } catch (e) { }
@@ -292,7 +294,8 @@ document.addEventListener("DOMContentLoaded", () => {
 // If sending fails, it stays in the queue and is tried again next time.
 function saveScore(r) {
   const s = getStudent() || { name: "Guest", cls: "-" };
-  if (s.teacher && s.name === "T. Roy") return;   // T. Roy's own practice is not recorded
+  if (s.teacher && s.name === "T. Roy") return;
+  if (isTestName(s.name)) return;   // T. Roy's own practice is not recorded
   if (s.teacher) {                                 // staff results go in the activity log, never on the leaderboard
     logEvent({ name: s.name, cls: "Staff", unit: r.unit, section: r.section, activity: ("Staff: " + r.activity).slice(0, 30), score: r.score, total: r.total, time: r.time });
     return;
