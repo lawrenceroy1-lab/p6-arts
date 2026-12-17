@@ -117,7 +117,7 @@ function renderTabs() {
 // Back to main page (always) and Back to unit (when you are past the first tab, What you need)
 function renderBackBars() {
   const inside = tab !== TABS[0].id;
-  const bar = bottom => `<div class="backbar no-print${bottom ? " bottom" : ""}"><a class="backbtn" href="index.html">⬅ ${B(["Back to all units", "กลับไปทุกหน่วย"])}</a>${inside ? `<button class="backbtn unit" data-unit>⬅ ${B(["Back to unit", "กลับหน้าบทเรียน"])}</button>` : ""}${tab === "games" ? `<button class="backbtn try" data-try hidden>🔁 ${B(["Try again", "ลองอีกครั้ง"])}</button>` : ""}</div>`;
+  const bar = bottom => `<div class="backbar no-print${bottom ? " bottom" : ""}"><a class="backbtn" href="index.html#all-units">⬅ ${B(["Back to all units", "กลับไปทุกหน่วย"])}</a>${inside ? `<button class="backbtn unit" data-unit>⬅ ${B(["Back to unit", "กลับหน้าบทเรียน"])}</button>` : ""}${tab === "games" ? `<button class="backbtn try" data-try hidden>🔁 ${B(["Try again", "ลองอีกครั้ง"])}</button>` : ""}</div>`;
   document.getElementById("backTop").innerHTML = bar(false);
   document.getElementById("backBottom").innerHTML = bar(true);
   document.querySelectorAll("[data-try]").forEach(b => { b.hidden = !window.gameRestart; b.onclick = () => window.gameRestart && window.gameRestart(); });
@@ -251,7 +251,7 @@ function DrawAlong(start) {
         <span class="stepno">Step ${k} of ${n}<span class="th" lang="th">ขั้นที่ ${k} จาก ${n}</span></span>
         ${guide.names ? `<h3 class="step-name">${B(guide.names[k - 1])}</h3>` : ""}
         <div class="step-layout"><div class="step-visual">${stepGallery(guide, k)}</div><div class="step-copy">
-          ${guide.parts ? `<details class="step-more"><summary>Read more<span class="th" lang="th">อ่านเพิ่ม</span></summary><p class="steptext">${B(guide.steps[k - 1])}</p></details>` : `<p class="steptext">${B(guide.steps[k - 1])}</p>`}
+          <p class="steptext">${B(guide.steps[k - 1])}</p>
           ${guide.how && guide.how[k - 1] ? `<ol class="how">${guide.how[k - 1].map(h => `<li>${B(h)}</li>`).join("")}</ol>` : ""}
         </div></div>
       </div>

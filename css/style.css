@@ -423,3 +423,8 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .step-more summary .th { margin: 0; }
 .step-more[open] summary { margin-bottom: 6px; }
 .studio .step-name { font-size: 1.25em; }
+/* 17 Dec: the step picture fills its column on laptops; the action line sits beside it, always visible */
+@media (min-width: 900px) {
+  .step-layout { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+  .step-card .step-visual img.step-img, .step-card .step-visual .gallery img { width: 100%; max-width: none; max-height: 66vh; }
+}
