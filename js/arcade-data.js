@@ -32,7 +32,7 @@
   }
   window.thaiOn = window.thaiOn || thOn;
   window.ARCADE_SITE = {
-    name: "Arts", tag: "Arcade", strict: false,
+    name: "Arts", tag: "Arts: Arcade", strict: false,
     units: UNITS.filter(u => u.state === "ready").map(u => ({ id: u.id, label: "Unit " + Number(u.id), icon: u.icon })),
     unitNo: uid => Number(uid),
     load
