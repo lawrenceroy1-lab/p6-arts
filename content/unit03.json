@@ -342,8 +342,8 @@
    ],
    "lines": [
     [
-     "Near the light = bright. Far = dark.",
-     "ใกล้แสง = สว่าง ไกลแสง = มืด"
+     "The side facing the light is brighter. The side facing away is darker.",
+     "ด้านที่หันเข้าหาแสงจะสว่างกว่า ด้านที่หันออกจากแสงจะมืดกว่า"
     ]
    ],
    "pics": [
@@ -433,7 +433,7 @@
    ],
    "title": [
     "Three tones with lines",
-    "น้ำหนักเส้นสามระดับ"
+    "การแรเงาสามระดับด้วยเส้น"
    ],
    "lines": [
     [
@@ -755,8 +755,8 @@
    ],
    "lines": [
     [
-     "No shading = flat. Shading = 3D!",
-     "ไม่แรเงา = แบน แรเงา = 3 มิติ"
+     "Shading makes this flat drawing look three-dimensional (3D).",
+     "การแรเงาช่วยให้ภาพวาดบนกระดาษดูเป็นสามมิติ"
     ]
    ],
    "pics": [
@@ -898,8 +898,8 @@
    ],
    "lines": [
     [
-     "Light cannot pass through. A shadow falls on the ground.",
-     "แสงผ่านไม่ได้ จึงเกิดเงาบนพื้น"
+     "When an object blocks light, it casts a shadow on the ground or another surface.",
+     "เมื่อวัตถุบังแสง จะเกิดเงาบนพื้นหรือพื้นผิวอื่น"
     ]
    ],
    "pics": [
@@ -988,7 +988,7 @@
    ],
    "lines": [
     [
-     "Make 3 parts on each page.",
+     "Divide each page into three spaces.",
      "แบ่งแต่ละหน้าเป็น 3 ช่อง"
     ],
     [
@@ -2107,7 +2107,7 @@
     ],
     "answer": 1,
     "why": [
-     "It is a beach scenery with light and shadow.",
+     "It shows a beach scene with light and shadow.",
      "เป็นภาพทิวทัศน์ชายหาดที่มีแสงและเงา"
     ]
    },
@@ -2355,8 +2355,8 @@
   },
   {
    "q": [
-    "What makes a line drawing 3D?",
-    "อะไรทำให้ภาพลายเส้นเป็น 3 มิติ"
+    "What helps a flat line drawing look 3D?",
+    "อะไรช่วยให้ภาพลายเส้นบนกระดาษดูเป็นสามมิติ"
    ],
    "options": [
     [
@@ -2524,8 +2524,8 @@
   },
   {
    "q": [
-    "In scenery, all shadows go...",
-    "ในภาพทิวทัศน์ เงาทุกอันไป..."
+    "With sunlight from one direction, cast shadows point...",
+    "เมื่อแสงอาทิตย์มาจากทิศเดียว เงาตกทอดจะชี้ไป..."
    ],
    "options": [
     [

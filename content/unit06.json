@@ -156,8 +156,8 @@
    "(n.)",
    "เครื่องปั้นดินเผา ภาชนะดินเผา",
    [
-    "Grandma cooks in a clay pot.",
-    "คุณยายทำอาหารในหม้อดิน"
+    "This clay bowl is a piece of pottery.",
+    "ชามดินใบนี้เป็นเครื่องปั้นดินเผา"
    ],
    "🍯"
   ],
@@ -541,12 +541,12 @@
    ],
    "lines": [
     [
-     "Near a river: a house on stilts.",
-     "ริมแม่น้ำ: บ้านใต้ถุนสูง"
+     "Near a river, some houses stand on stilts to stay above floodwater.",
+     "บ้านบางหลังริมแม่น้ำยกพื้นสูงเพื่อให้อยู่เหนือระดับน้ำท่วม"
     ],
     [
-     "In the hills: a house with a basement.",
-     "บนเนินเขา: บ้านมีห้องใต้ดิน"
+     "On a hillside, a house can be built partly into the slope.",
+     "บนเนินเขา บ้านบางหลังสร้างให้ส่วนหนึ่งอยู่ในเนินลาด"
     ]
    ],
    "pics": [
@@ -606,8 +606,8 @@
    ],
    "lines": [
     [
-     "Food: earthenware and pottery.",
-     "อาหาร: เครื่องปั้นดินเผา"
+     "For cooking and serving food: earthenware pots and bowls.",
+     "เครื่องปั้นดินเผา เช่น หม้อและชาม ใช้ทำอาหารและใส่อาหาร"
     ],
     [
      "Clothes: hand-woven cloth. Each area has its own design.",
@@ -1046,8 +1046,8 @@
     ],
     "answer": 3,
     "why": [
-     "Stilts near rivers, basements in the hills: the land decides.",
-     "ใต้ถุนสูงริมน้ำ ห้องใต้ดินบนเนินเขา: สภาพพื้นที่เป็นตัวกำหนด"
+     "Local geography influences house design. Stilts, for example, can lift a riverside home above floodwater.",
+     "สภาพพื้นที่มีผลต่อแบบบ้าน เช่น การยกพื้นบ้านริมน้ำช่วยให้บ้านอยู่เหนือระดับน้ำท่วม"
     ]
    },
    {

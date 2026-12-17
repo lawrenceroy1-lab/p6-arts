@@ -239,8 +239,8 @@
    ],
    "lines": [
     [
-     "A sculpture is 3D art. You can see it from all sides.",
-     "ประติมากรรมคืองานศิลปะ 3 มิติ มองได้รอบด้าน"
+     "A sculpture has height, width and depth. It can stand on its own or rise from a flat surface.",
+     "ประติมากรรมมีความสูง ความกว้าง และความลึก อาจตั้งได้เองหรือนูนขึ้นจากพื้นราบ"
     ]
    ],
    "pics": [
@@ -317,7 +317,7 @@
    "pics": [
     {
      "fig": "clayFinal:bun",
-     "img": "img/unit4/bun.jpg"
+     "img": "img/unit4/steps/elephant-06.webp"
     }
    ],
    "vote": {

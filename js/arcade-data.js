@@ -6,15 +6,29 @@
   const en = p => Array.isArray(p) ? p[0] : p;
   const plain = h => AnswerCheck.plain(h);
   const uniq = (list, key) => { const seen = new Set(); return list.filter(x => { const k = key(x); if (seen.has(k)) return false; seen.add(k); return true; }); };
-  const item = (q, options, why) => ({ q: BT(q), opts: options.map(BT), a: en(options[0]), aShow: BT(options[0]), alts: Array.isArray(options[0]) && options[0][1] ? [options[0][1]] : [], why: why ? BT(why) : "", typeable: AnswerCheck.typeable(en(q), en(options[0])) });
+  const isFigureOption = o => typeof o === "string" && o.startsWith("fig:");
+  const option = o => isFigureOption(o) ? `<span class="ar-art-option">${Art.fig(o.slice(4))}</span>` : BT(o);
+  const item = (row, options) => {
+    const correct = options[0];
+    const media = row.img
+      ? `<img src="${esc(row.img)}" alt="${thOn() ? "Picture for this question · ภาพประกอบคำถาม" : "Picture for this question"}">`
+      : row.fig ? Art.fig(row.fig) : "";
+    const visual = !!media || options.some(isFigureOption);
+    return { q: BT(row.q), opts: options.map(option), a: en(correct), aShow: option(correct),
+      fig: media ? `<figure class="ar-question-media">${media}</figure>` : "",
+      alts: Array.isArray(correct) && correct[1] ? [correct[1]] : [],
+      why: row.why ? BT(row.why) : "",
+      // Meteor has no picture slot. Keep picture-dependent questions in the choice modes.
+      typeable: !visual && AnswerCheck.typeable(en(row.q), en(correct)) };
+  };
   async function load(uid) {
     const d = await fetch(`content/unit${uid}.json`, { cache: "no-cache" }).then(r => r.json());
     const items = [], pairs = [];
-    (d.quiz || []).forEach(q => items.push(item(q.q, q.options)));
+    (d.quiz || []).forEach(q => items.push(item(q, q.options)));
     ((d.test && d.test.questions) || []).forEach(q => {
       const o = q.options.slice(); const a = typeof q.answer === "number" ? q.answer : 0;
       const right = o.splice(a, 1)[0];
-      items.push(item(q.q, [right, ...o], q.why));
+      items.push(item(q, [right, ...o]));
     });
     (d.match || []).forEach(p => pairs.push([BT(p[0]), BT(p[1])]));
     const words = (d.vocab || []).filter(v => v && v[0]);
@@ -27,7 +41,7 @@
     });
     const cfg = UNITS.find(u => u.id === uid) || {};
     return { title: `${cfg.icon || ""} Unit ${Number(uid)}: ${en(cfg.title || d.title || "")}`,
-      items: uniq(items, i => plain(i.q).toLowerCase() + "|" + plain(i.a).toLowerCase()),
+      items: uniq(items, i => plain(i.q).toLowerCase() + "|" + plain(i.a).toLowerCase() + "|" + i.fig),
       pairs: uniq(pairs, p => plain(p[0]) + "|" + plain(p[1])) };
   }
   window.thaiOn = window.thaiOn || thOn;

@@ -275,12 +275,12 @@
      "ฝึกวาดสิ่งต่าง ๆ"
     ],
     [
-     "Not many details. Simple lines.",
-     "รายละเอียดไม่ต้องเยอะ ใช้เส้นง่าย ๆ"
+     "Use simple lines. Leave out details you do not need.",
+     "ใช้เส้นง่าย ๆ ไม่ต้องใส่รายละเอียดที่ไม่จำเป็น"
     ],
     [
-     "Then colour pencil or watercolour.",
-     "แล้วลงสีไม้หรือสีน้ำ"
+     "Then add colour with coloured pencils or watercolours.",
+     "จากนั้นลงสีด้วยสีไม้หรือสีน้ำ"
     ]
    ],
    "pics": []
@@ -392,8 +392,8 @@
      "ภาพที่เล่าเรื่องหรือแสดงข้อมูล"
     ],
     [
-     "Clear pictures need no words!",
-     "ถ้าภาพชัดเจน ไม่ต้องใช้คำเลย"
+     "A clear picture can often tell the story without words.",
+     "ภาพที่ชัดเจนมักเล่าเรื่องได้โดยไม่ต้องใช้คำ"
     ]
    ],
    "pics": [
@@ -694,7 +694,7 @@
      "ภาพประกอบทำให้เรื่องชัดเจนและมีชีวิตชีวาขึ้น"
     ]
    ],
-   "pics": []
+   "pics": [{"img":"img/unit5/beach-story-example.webp","cap":["Example story: First, the family has a picnic. Next, they paddle in shallow water. Last, the children build a sandcastle.","ตัวอย่างเรื่องเล่า: เริ่มจากครอบครัวปิกนิก ต่อมาลงเล่นน้ำตื้น สุดท้ายเด็ก ๆ ก่อปราสาททราย"]}]
   },
   {
    "page": 93,
@@ -883,8 +883,8 @@
      "ช่อง 3: หนอนตะโกนถามลุงดวงอาทิตย์ ช่อง 4: ควันรถและไฟไหม้ป่า"
     ],
     [
-     "Colour all 4 boxes.",
-     "ระบายสีทั้ง 4 ช่อง"
+     "Colour all four boxes. Below the strip, write one sentence about what the worm decides to do at the end.",
+     "ระบายสีทั้งสี่ช่อง แล้วเขียนหนึ่งประโยคใต้ภาพว่าตอนจบหนอนตัดสินใจทำอะไร"
     ]
    ],
    "check": [
@@ -919,7 +919,7 @@
    ],
    "steps": [
     [
-     "Think of a day you never forgot.",
+     "Think of a day you will never forget.",
      "นึกถึงวันที่ไม่เคยลืม"
     ],
     [
@@ -1308,7 +1308,7 @@
       "กระต่ายชอบกินสตรอว์เบอร์รี"
      ],
      [
-      "The rabbit lives in the ground.",
+      "The rabbit lives underground.",
       "กระต่ายอาศัยอยู่ใต้ดิน"
      ]
     ],
