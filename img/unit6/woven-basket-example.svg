@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" role="img" aria-labelledby="title desc">
+<title id="title">A round woven basket carrying fruit</title>
+<desc id="desc">A simple classroom example, not the textbook drawing. A left label points to the round rim. A right label points to fruit held inside the basket.</desc>
+<defs>
+  <pattern id="weave" width="23" height="15" patternUnits="userSpaceOnUse">
+    <path d="M0 3h23M0 11h23M6 3v8m11 0v7" fill="none" stroke="#8c5631" stroke-width="1.8" opacity=".68"/>
+  </pattern>
+</defs>
+<rect x="4" y="4" width="612" height="382" rx="24" fill="#fffaf2" stroke="#ead9be" stroke-width="2"/>
+<ellipse cx="310" cy="310" rx="125" ry="13" fill="#eddcc2"/>
+<path d="M187 214C188 92 432 92 433 214" fill="none" stroke="#6e472b" stroke-width="18"/>
+<path d="M187 213C192 100 427 100 433 213" fill="none" stroke="#d1a060" stroke-width="11" stroke-dasharray="3 4"/>
+<ellipse cx="310" cy="225" rx="121" ry="34" fill="#906037" stroke="#6e472b" stroke-width="4"/>
+<g stroke="#82411c" stroke-width="3">
+  <circle cx="272" cy="207" r="24" fill="#e68043"/>
+  <circle cx="365" cy="207" r="24" fill="#f2a74b"/>
+  <circle cx="319" cy="195" r="29" fill="#df7051"/>
+</g>
+<path d="M319 172q2-14 10-19" fill="none" stroke="#6e472b" stroke-width="4" stroke-linecap="round"/>
+<path d="M323 165q10-16 25-13q-4 13-25 13" fill="#5d9861"/>
+<path d="M190 225Q198 301 244 305Q310 320 376 305Q422 301 430 225Q310 280 190 225Z" fill="#daa86b" stroke="#6e472b" stroke-width="4"/>
+<path d="M190 225Q198 301 244 305Q310 320 376 305Q422 301 430 225Q310 280 190 225Z" fill="url(#weave)"/>
+<path d="M190 225Q310 276 430 225" fill="none" stroke="#6e472b" stroke-width="7" stroke-linecap="round"/>
+<g fill="none" stroke="#243658" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M147 111h19v84l29 27m-12-2 12 2-3-12"/>
+  <path d="M478 112h-19v65l-68 20m10-10-10 10 13 4"/>
+</g>
+<g fill="#e8edf8" stroke="#bbc8df" stroke-width="2">
+  <rect x="20" y="81" width="130" height="70" rx="13"/>
+  <rect x="475" y="81" width="125" height="70" rx="13"/>
+</g>
+<g text-anchor="middle" fill="#243658" font-family="system-ui,sans-serif">
+  <text x="85" y="108" font-size="24" font-weight="700">Shape</text><text x="85" y="136" font-size="21">Round rim</text>
+  <text x="538" y="108" font-size="24" font-weight="700">Use</text><text x="538" y="136" font-size="21">Carry fruit</text>
+</g>
+</svg>

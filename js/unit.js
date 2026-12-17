@@ -218,7 +218,7 @@ function stepGallery(guide, k) {
 function goalGallery(goal, parts) {
   const partsPic = parts ? pic({ img: parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }) : "";
   if (!hasGallery()) return pic(goal) + partsPic;
-  const list = [...(goal.alts || []).map(src => pic({ img: src, cap: goal.cap })), pic(goal), partsPic].filter(Boolean);
+  const list = [pic(goal), partsPic, ...(goal.alts || []).map(src => pic({ img: src, cap: goal.cap }))].filter(Boolean);
   return list.length > 1 ? Gallery.html(list) : list[0];
 }
 function DrawAlong(start) {
@@ -231,7 +231,7 @@ function DrawAlong(start) {
     const m = D.materials;
     const materials = guide.materials || [...m.must.filter(x => x.fig !== "matBook").map(x => x.name), m.recommend.name];
     const open = view().querySelector(".project-picker")?.open || false;
-    view().innerHTML = `<div class="panel studio">${header(D.studio ? B(D.studio) : D.unit === "03" ? "✏️ Drawing studio<span class='th' lang='th'>ฝึกวาดภาพ</span>" : "🏺 Clay studio<span class='th' lang='th'>ฝึกปั้นดินน้ำมัน</span>")}
+    view().innerHTML = `<div class="panel studio${D.unit === "04" ? " clay-studio" : ""}">${header(D.studio ? B(D.studio) : D.unit === "03" ? "✏️ Drawing studio<span class='th' lang='th'>ฝึกวาดภาพ</span>" : "🏺 Clay studio<span class='th' lang='th'>ฝึกปั้นดินน้ำมัน</span>")}
       <details class="project-picker" ${open ? "open" : ""}>
         <summary><span>Choose a project<span class="th" lang="th">เลือกชิ้นงาน</span></span><span class="jump-count">${G.length}</span></summary>
         <div class="project-grid">${G.map((x, j) => {

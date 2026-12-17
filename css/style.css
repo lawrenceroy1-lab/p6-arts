@@ -428,3 +428,17 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .step-layout { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
   .step-card .step-visual img.step-img, .step-card .step-visual .gallery img { width: 100%; max-width: none; max-height: 66vh; }
 }
+
+/* Clay work needs a full-width picture pupils can read from a desk. */
+.clay-studio .step-layout { grid-template-columns: minmax(0, 1fr); }
+.clay-studio .step-visual { min-width: 0; }
+.clay-studio .step-visual .pg { margin-block: 0; }
+.clay-studio .step-visual .pg-stage { height: auto; aspect-ratio: 4 / 3; max-height: 560px; min-height: 210px; padding: 8px; }
+.clay-studio .step-visual .pg-slide { position: absolute; inset: 8px; width: auto; height: auto; }
+.clay-studio .step-visual .pg-slide img.step-img { width: 100% !important; height: 100% !important; object-fit: contain; }
+.clay-studio .step-visual > img.step-img { max-height: 560px; border: 0; object-fit: contain; }
+.clay-studio .steptext { margin-top: 0; }
+@media print {
+  .clay-studio .step-visual .pg-stage { aspect-ratio: auto; min-height: 0; }
+  .clay-studio .step-visual .pg-slide { position: static; }
+}
