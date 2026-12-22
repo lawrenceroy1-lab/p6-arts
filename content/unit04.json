@@ -777,12 +777,7 @@
     "1": [
      "img/unit4/doll-1.jpg"
     ],
-    "10": [
-     "img/unit4/doll-2.jpg"
-    ],
-    "11": [
-     "img/unit4/doll-3.jpg"
-    ],
+    "11": ["img/unit4/doll-2.jpg", "img/unit4/doll-3.jpg"],
     "13": [
      "img/unit4/doll-4.jpg"
     ]
