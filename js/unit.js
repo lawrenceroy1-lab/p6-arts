@@ -134,7 +134,7 @@ let curI = 0;
 const BOOK_TABS = { lessons: () => D.slides || [], draw: () => D.guides || [], acts: () => D.activities || [] };
 function pgRange(arr) { const n = arr.map(x => +x.page).filter(x => x > 0); if (!n.length) return ""; const a = Math.min(...n), b = Math.max(...n); return a === b ? `p.${a}` : `p.${a} to ${b}`; }
 const short = (t, n = 40) => { t = String(t || ""); return t.length > n ? t.slice(0, n - 1) + "…" : t; };
-function itemName(t, x, k) {
+function bookItemName(t, x, k) {
   if (t === "acts") return (x.num ? x.num + ". " : "") + plain(x.title);
   return plain(x.title) || plain(x.routine) || `${k + 1}`;
 }
@@ -146,7 +146,7 @@ function bookPath() {
       const pg = t.id === "words" && D.vocabPage ? `<small>p.${esc(D.vocabPage)}</small>` : items && items[0] && items[0].page ? `<small>p.${items[0].page}</small>` : "";
       return `<button class="bp-h bp-single${t.id === tab ? " on" : ""}" style="--c:${t.c}" data-t="${t.id}" aria-current="${t.id === tab ? "page" : "false"}">${head(t)}${pg}</button>`;
     }
-    const rows = items.map((x, k) => `<button class="bp-item${t.id === tab && k === curI ? " on" : ""}" data-t="${t.id}" data-i="${k}"><span class="bp-n">${k + 1}</span><span class="bp-t">${esc(short(itemName(t.id, x, k)))}</span>${x.page ? `<span class="bp-p">p.${x.page}</span>` : ""}</button>`).join("");
+    const rows = items.map((x, k) => `<button class="bp-item${t.id === tab && k === curI ? " on" : ""}" data-t="${t.id}" data-i="${k}"><span class="bp-n">${k + 1}</span><span class="bp-t">${esc(short(bookItemName(t.id, x, k)))}</span>${x.page ? `<span class="bp-p">p.${x.page}</span>` : ""}</button>`).join("");
     return `<details class="bp-group" style="--c:${t.c}"${t.id === tab ? " open" : ""}><summary class="bp-h" data-t="${t.id}">${head(t)} <small>${pgRange(items)}</small></summary><div class="bp-body">${rows}</div></details>`;
   }).join("")}</div>`;
 }
