@@ -73,9 +73,11 @@ function renderStudentBar() {
     bar.innerHTML = s ? `👋 Hi <b>${esc(s.name)}</b> (${esc(s.cls)}) <button class="linkbtn" id="changeName">Not you? Change name</button>` : "";
   }
   logStudentLogin();
+  // A signed-in staff member may have previously queued attendance awaiting a retry.
+  flushVisitQueue();
   const btn = document.getElementById("changeName");
   if (btn) btn.onclick = () => {
-    if (s && s.teacher) { try { sessionStorage.removeItem("tpin"); sessionStorage.removeItem("twho"); } catch (e) { } store.set("student", null); location.href = "index.html"; return; }
+    if (s && s.teacher) { flushStaffVisit(); try { sessionStorage.removeItem("tpin"); sessionStorage.removeItem("twho"); } catch (e) { } store.set("student", null); location.href = "index.html"; return; }
     askName(true);
   };
 }
@@ -225,7 +227,9 @@ function askName(force) {
       if (!r.ok) { err.textContent = r.error || "Wrong password."; return; }
       try { sessionStorage.setItem("tpin", pin.value.trim()); sessionStorage.setItem("twho", w); } catch (e) { }
       store.set("student", { name: r.name || "T. Roy", cls: "Teacher", teacher: true, v: 2 });
-      if ((r.name || "T. Roy") !== "T. Roy") logEvent({ name: r.name, cls: "Staff", activity: "Staff Login", section: SITE_LABEL });
+      if ((r.name || "T. Roy") !== "T. Roy") queueVisit({ name: r.name, cls: "Staff", activity: "Staff Login", section: SITE_LABEL });
+      // Count staff time from the successful sign-in, not time spent in the login screen.
+      activeMs = 0; useSet.length = 0; visibleSince = document.visibilityState === "visible" ? Date.now() : 0;
       wrap.remove(); renderStudentBar();
       if (typeof onTeacherLogin === "function") onTeacherLogin(r);
     };
@@ -278,6 +282,21 @@ async function flushVisitQueue() {
     }
   } finally { visitFlushing = false; }
 }
+// Keep attendance events until the same Scores receiver acknowledges the write.
+function queueVisit(row) {
+  if (!SHEET_URL || !row || !row.name || isTestName(row.name)) return;
+  if (!["Login", "Staff Login", "Staff Visit"].includes(row.activity)) return;
+  if (row.cls === "Staff" && row.name === "T. Roy") return;
+  const full = Object.assign({ datetime: thaiVisitStamp(Date.now()), unit: "", section: SITE_LABEL, score: 0, total: 0, time: 0 }, row);
+  const queue = store.get(visitQueueKey, []);
+  queue.push(full);
+  store.set(visitQueueKey, queue);
+  // If browser storage is blocked, attempt delivery without claiming the event was queued.
+  if (!store.get(visitQueueKey, []).some(r => JSON.stringify(r) === JSON.stringify(full))) {
+    try { fetch(SHEET_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(full), keepalive: true }).catch(() => {}); } catch(e) {}
+  }
+  flushVisitQueue();
+}
 function logStudentLogin() {
   const s = getStudent(); if (!s || s.teacher || !SHEET_URL || /^test/i.test(String(s.name || ""))) return;
   const now = Date.now(), day = thaiVisitStamp(now).split(",")[0];
@@ -285,13 +304,7 @@ function logStudentLogin() {
   let prior = null;
   try { prior = JSON.parse(sessionStorage.getItem(marker) || "null"); } catch(e) {}
   if (!prior || prior.day !== day || now - prior.at >= 30 * 60 * 1000) {
-    const queue = store.get(visitQueueKey, []);
-    queue.push({ datetime: thaiVisitStamp(now), name: s.name, cls: s.cls, activity: "Login", section: SITE_LABEL, unit: "", score: 0, total: 0, time: 0 });
-    store.set(visitQueueKey, queue);
-    // Storage can be blocked. In that situation try the request without pretending it was queued.
-    if (!store.get(visitQueueKey, []).some(r => JSON.stringify(r) === JSON.stringify(queue[queue.length - 1]))) {
-      try { fetch(SHEET_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(queue[queue.length - 1]), keepalive: true }).catch(() => {}); } catch(e) {}
-    }
+    queueVisit({ datetime: thaiVisitStamp(now), name: s.name, cls: s.cls, activity: "Login", section: SITE_LABEL });
   }
   try { sessionStorage.setItem(marker, JSON.stringify({ day, at: now })); } catch(e) {}
   flushVisitQueue();
@@ -308,7 +321,7 @@ function flushStaffVisit() {
   const secs = Math.round(activeMs / 1000);
   if (secs < 3 && !useSet.length) return;
   const s = getStudent();
-  logEvent({ name: s.name, cls: "Staff", activity: "Staff Visit", section: (SITE_LABEL + ": " + useSet.join(", ")).slice(0, 60), time: secs });
+  queueVisit({ name: s.name, cls: "Staff", activity: "Staff Visit", section: (SITE_LABEL + ": " + useSet.join(", ")).slice(0, 60), time: secs });
   activeMs = 0; useSet.length = 0;
   if (document.visibilityState === "visible") visibleSince = Date.now();
 }
