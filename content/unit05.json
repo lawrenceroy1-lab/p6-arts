@@ -283,7 +283,15 @@
      "จากนั้นลงสีด้วยสีไม้หรือสีน้ำ"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit5/simple-plant-drawing.webp",
+     "cap": [
+      "Detailed sketch → simple outline → simple colour.",
+      "ภาพร่างละเอียด → เส้นรอบรูปอย่างง่าย → ลงสีอย่างง่าย"
+     ]
+    }
+   ]
   },
   {
    "page": 84,
@@ -374,7 +382,15 @@
      "กล้าวาด วาดให้ง่าย"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit5/drawing-viewpoints.webp",
+     "cap": [
+      "Draw the same person and animal from the front, side and back.",
+      "วาดคนและสัตว์ตัวเดิมจากด้านหน้า ด้านข้าง และด้านหลัง"
+     ]
+    }
+   ]
   },
   {
    "page": 86,
