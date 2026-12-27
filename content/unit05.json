@@ -426,7 +426,15 @@
      "คำอธิบายสัญลักษณ์ (รายชื่อ) ช่วยให้ดูไม่ซับซ้อน"
     ]
    ],
-   "pics": [],
+   "pics": [
+    {
+     "img": "img/unit5/rabbit-house-practice.webp",
+     "cap": [
+      "Practice picture: bedroom (top left), pantry (top middle), toilet (top right), dining room (bottom left), living room (bottom right).",
+      "ภาพตัวอย่าง: ห้องนอน (ซ้ายบน) ห้องเก็บอาหาร (กลางบน) ห้องน้ำ (ขวาบน) ห้องรับประทานอาหาร (ซ้ายล่าง) ห้องนั่งเล่น (ขวาล่าง)"
+     ]
+    }
+   ],
    "tip": [
     "Look at the rabbit's house in your book on p.87.",
     "ดูบ้านกระต่ายในหนังสือหน้า 87"
@@ -543,7 +551,15 @@
      "มุมมองแบบตานก วางผังง่าย ๆ"
     ]
    ],
-   "pics": [{"img":"img/unit5/map.svg","cap":["Practice map (not the book map): Find the school, park and houses. In your book on p.90, find the waterfall, shelter, bird watching point and flower garden.","แผนที่ตัวอย่าง (ไม่ใช่แผนที่ในหนังสือ): หาโรงเรียน สวนสาธารณะ และบ้าน แล้วหาน้ำตก ที่พัก จุดดูนก และสวนดอกไม้ในหนังสือหน้า 90"]}],
+   "pics": [
+    {
+     "img": "img/unit5/national-park-practice.webp",
+     "cap": [
+      "Practice map, not the book map. Trace the path to all four landmarks.",
+      "แผนที่ตัวอย่าง ไม่ใช่แผนที่ในหนังสือ ลากนิ้วตามทางไปยังสถานที่ทั้งสี่"
+     ]
+    }
+   ],
    "tip": [
     "Try it: draw the way from your home to school.",
     "ลองดู: วาดทางจากบ้านไปโรงเรียน"
@@ -644,13 +660,25 @@
    ],
    "pics": [
     {
-     "img": "img/unit5/q-storyboards.svg"
+     "img": "img/unit5/plant-a-tree-story.webp",
+     "cap": [
+      "Read from top left to bottom right: dig, plant, water and care.",
+      "อ่านจากซ้ายบนไปขวาล่าง: ขุด ปลูก รดน้ำ และดูแล"
+     ]
+    },
+    {
+     "img": "img/unit5/q-storyboards.svg",
+     "cap": [
+      "Practice grid: picture A shows the correct order.",
+      "แบบฝึกหัด: ภาพ A แสดงลำดับที่ถูกต้อง"
+     ]
     }
    ],
    "tip": [
-    "Picture A shows a tree growing in the right order.",
-    "ภาพ A แสดงต้นไม้เติบโตตามลำดับที่ถูกต้อง"
-   ]
+    "Try drawing the four steps yourself. Compare your drawing with the practice grid.",
+    "ลองวาดทั้งสี่ขั้นตอนด้วยตนเอง แล้วเปรียบเทียบกับภาพในแบบฝึกหัด"
+   ],
+   "gallery": true
   },
   {
    "page": 92,

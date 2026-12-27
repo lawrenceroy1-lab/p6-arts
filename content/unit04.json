@@ -356,9 +356,17 @@
    ],
    "pics": [
     {
+     "img": "img/unit4/six-clay-shapes-realistic.webp",
+     "cap": [
+      "Top: ball, sausage, pancake. Bottom: cone, oval, block.",
+      "บน: ลูกกลม ไส้กรอก แผ่นแบน ล่าง: กรวย วงรี ก้อนเหลี่ยม"
+     ]
+    },
+    {
      "fig": "clayShapes"
     }
-   ]
+   ],
+   "gallery": true
   },
   {
    "page": 66,
@@ -404,9 +412,21 @@
    ],
    "pics": [
     {
-     "fig": "clayParts:elephant"
+     "img": "img/unit4/parts/elephant.webp",
+     "cap": [
+      "Plan every shape before building.",
+      "วางแผนรูปทรงทุกส่วนก่อนเริ่มปั้น"
+     ]
+    },
+    {
+     "img": "img/unit4/steps/elephant-09.webp",
+     "cap": [
+      "The completed elephant.",
+      "ช้างที่ปั้นเสร็จแล้ว"
+     ]
     }
-   ]
+   ],
+   "gallery": true
   },
   {
    "page": 67,

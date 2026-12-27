@@ -262,7 +262,7 @@ function Lessons(start) {
       <div class="slide-top"><span class="routine">${B(s.routine)}</span><span class="badge">📖 p.${s.page}</span></div>
       <div class="slide-body"><h2>${B(s.title)}</h2>
         <ul class="lines">${s.lines.map(l => `<li>${B(l)}</li>`).join("")}</ul>
-        <div class="pics ${pcls}">${pics.map(p => pic(p)).join("")}</div>
+        <div class="pics ${s.gallery && pics.length > 1 ? "n1" : pcls}">${s.gallery && pics.length > 1 && typeof Gallery !== "undefined" ? Gallery.html(pics.map(p => pic(p))) : pics.map(p => pic(p)).join("")}</div>
         ${v ? `<div class="vote-opts">${v.options.map((o, k) => `<button class="vote-opt c${k} ${shown ? (k === v.answer ? "right" : "dim") : ""}">${B(o)}</button>`).join("")}</div>
           <div class="btnrow"><button class="bigbtn ${shown ? "grey" : "green"}" id="ans">${shown ? `🙈 Hide answer<span class="th">ซ่อนคำตอบ</span>` : `👀 Show answer<span class="th">ดูคำตอบ</span>`}</button></div>
           ${shown ? `<div class="answer-box">✅ <span class="final">${B(v.options[v.answer])}</span><div>${B(v.why)}</div></div>` : ""}` : ""}

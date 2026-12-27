@@ -293,11 +293,27 @@
      "เครื่องมือจับปลา · ชาม · ตะกร้าสาน · บ้าน · วัด"
     ]
    ],
-   "pics": [{"img":"img/unit6/woven-basket-example.svg","cap":["Example: A round woven basket can carry fruit. Compare it with the picture in your book.","ตัวอย่าง: ตะกร้าสานทรงกลมใช้ใส่ผลไม้ ลองเปรียบเทียบกับภาพในหนังสือ"]}],
+   "pics": [
+    {
+     "img": "img/unit6/bamboo-basket-realistic.webp",
+     "cap": [
+      "Example: the round rim and woven sides hold fruit.",
+      "ตัวอย่าง: ขอบกลมและด้านข้างที่สานไว้ช่วยใส่ผลไม้"
+     ]
+    },
+    {
+     "img": "img/unit6/woven-basket-example.svg",
+     "cap": [
+      "Example: A round woven basket can carry fruit. Compare it with the picture in your book.",
+      "ตัวอย่าง: ตะกร้าสานทรงกลมใช้ใส่ผลไม้ ลองเปรียบเทียบกับภาพในหนังสือ"
+     ]
+    }
+   ],
    "tip": [
     "Look at the pictures in your book on p.105 and 106.",
     "ดูภาพในหนังสือหน้า 105 และ 106"
-   ]
+   ],
+   "gallery": true
   },
   {
    "page": 106,
@@ -323,7 +339,15 @@
      "ความรู้นี้คือภูมิปัญญาท้องถิ่น"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit6/folk-crafts-realistic.webp",
+     "cap": [
+      "Painted umbrella, woven cloth and a bamboo fishing trap.",
+      "ร่มทาสี ผ้าทอ และลอบไม้ไผ่จับปลา"
+     ]
+    }
+   ]
   },
   {
    "page": 106,
@@ -412,9 +436,17 @@
    ],
    "pics": [
     {
+     "img": "img/unit6/lotus-stucco-example.webp",
+     "cap": [
+      "Illustrative example: raised lotus petals around a chedi base.",
+      "ภาพตัวอย่าง: กลีบบัวปูนปั้นนูนรอบฐานเจดีย์"
+     ]
+    },
+    {
      "img": "img/unit6/lotus-4.svg"
     }
-   ]
+   ],
+   "gallery": true
   },
   {
    "page": 108,
@@ -521,13 +553,21 @@
    ],
    "pics": [
     {
+     "img": "img/unit6/yi-peng-lantern-example.webp",
+     "cap": [
+      "Illustrative example: northern Thai paper hanging lantern.",
+      "ภาพตัวอย่าง: โคมแขวนกระดาษแบบภาคเหนือ"
+     ]
+    },
+    {
      "img": "img/unit6/lantern-4.svg"
     }
    ],
    "lesson": [
     "Lesson 3: Art and local culture",
     "บทที่ 3: ศิลปะกับวัฒนธรรมท้องถิ่น"
-   ]
+   ],
+   "gallery": true
   },
   {
    "page": 111,

@@ -442,3 +442,17 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .clay-studio .step-visual .pg-stage { aspect-ratio: auto; min-height: 0; }
   .clay-studio .step-visual .pg-slide { position: static; }
 }
+
+/* Lesson galleries: full-width hero, with thumbnails beneath so art details stay clear. */
+.slide .pg-wrap { --pg-h: 420px; grid-template-columns: minmax(0, 1fr); }
+.slide .pg-strip { flex-direction: row; max-height: none; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x proximity; }
+.slide .pg-tile { flex: 0 0 104px; height: 78px; width: auto; }
+.slide .pg-slide figure { width: 100%; min-height: 0; }
+.slide .pg-slide figure:has(figcaption) > img,
+.slide .pg-slide figure:has(figcaption) > svg {
+  flex: 1 1 0; min-height: 0; max-height: none !important;
+}
+.slide .pg-slide figure figcaption { flex: 0 0 auto; max-width: 100%; }
+@media (max-width: 640px) {
+  .slide .pg-wrap { --pg-h: 320px; }
+}
