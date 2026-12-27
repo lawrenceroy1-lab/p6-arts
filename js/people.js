@@ -199,7 +199,7 @@ function askName(force) {
       <h2>Is this you? 🤔<span class="th" lang="th">ใช่เธอไหม?</span></h2>
       <p style="font-size:1.4em;font-weight:900;color:var(--title)">${esc(name)}<br><span class="small">Class ${esc(cls)}</span></p>
       <div class="btnrow"><button class="bigbtn green" id="cYes">✅ Yes, that's me<span class="th" lang="th">ใช่ นี่คือฉัน</span></button><button class="bigbtn grey" id="cNo">❌ No<span class="th" lang="th">ไม่ใช่</span></button></div></div>`;
-    wrap.querySelector("#cYes").onclick = () => { store.set("student", { name, cls, v: 2 }); wrap.remove(); renderStudentBar(); };
+    wrap.querySelector("#cYes").onclick = () => { store.set("student", { name, cls, v: 2 }); wrap.remove(); renderStudentBar(); if (typeof onPupilLogin === "function") onPupilLogin(); };
     wrap.querySelector("#cNo").onclick = drawPick;
   }
 

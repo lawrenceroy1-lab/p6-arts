@@ -4,3 +4,10 @@
 .art-review > summary { cursor:pointer; font-weight:700; }
 .art-review .q-fig,.art-review svg { max-width:220px; max-height:200px; }
 #artTime { font-variant-numeric:tabular-nums; }
+
+.art-flagbar { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin:12px 0; padding:12px; background:#edf2f8; color:#17244b; border:1px solid #bccbe0; border-radius:12px; }
+.art-flagbar #artFlag { min-height:44px; }
+.art-flaglist { font-weight:750; }
+.art-flagchips { display:flex; flex-wrap:wrap; gap:7px; margin-top:5px; }
+.art-flagchips button { min-width:44px; min-height:44px; background:#fff; color:#17244b; border:1px solid #627dbc; border-radius:10px; font:inherit; cursor:pointer; }
+.art-flagchips button:focus-visible { outline:3px solid #233f83; outline-offset:2px; }

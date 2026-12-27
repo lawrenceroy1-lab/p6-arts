@@ -110,7 +110,7 @@ function openRoute() {
   go(Math.max(0, Math.trunc(+h.get("i")) || 0));
 }
 window.addEventListener("hashchange", openRoute);
-window.onTeacherLogin = () => { if (D && tab === "test") { renderTabs(); go(0); } };
+window.onTeacherLogin = window.onPupilLogin = () => { if (D && tab === "test") { renderTabs(); go(0); } };
 function menuState(open) {
   const b = document.getElementById("unitContents");
   if (!b) return;
