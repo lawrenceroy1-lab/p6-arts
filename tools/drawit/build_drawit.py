@@ -69,8 +69,8 @@ if site == "arts":
                 "id": g["id"], "page": f"Book p.{g['page']}" if g.get("page") else "",
                 "sec": ["Clay step by step", "ปั้นดินทีละขั้น"] if clay else ["Draw step by step", "วาดทีละขั้น"],
                 "title": g["title"],
-                "prompt": ([f"Make the {g['title'][0].lower()} with clay. Follow the steps, then take a photo of your model.",
-                            f"ปั้น{g['title'][1]}ด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"] if clay else
+                "prompt": ([f"Make the {g['title'][0].lower()} with clay. Follow the steps, then upload an existing picture of your model.",
+                            f"ปั้น{g['title'][1]}ด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"] if clay else
                            [f"Draw the {g['title'][0].split(' (')[0].lower()}. Look at the sample, then follow the steps.",
                             f"วาด{g['title'][1].split(' (')[0]} ดูตัวอย่างก่อน แล้วทำตามขั้นตอน"]),
                 "labels": [], "sample": goal, "steps": steps, "grid": False,

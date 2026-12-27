@@ -340,8 +340,8 @@
       "ตุ๊กตาเจ้าหญิง"
      ],
      "prompt": [
-      "Make the princess doll with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นตุ๊กตาเจ้าหญิงด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the princess doll with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นตุ๊กตาเจ้าหญิงด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/doll-13.webp",
@@ -429,8 +429,8 @@
       "หนูจุก"
      ],
      "prompt": [
-      "Make the cutie bun with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นหนูจุกด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the cutie bun with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นหนูจุกด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/bun-09.webp",
@@ -498,8 +498,8 @@
       "รถถัง"
      ],
      "prompt": [
-      "Make the tank with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นรถถังด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the tank with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นรถถังด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/tank-09.webp",
@@ -567,8 +567,8 @@
       "ฮิปโปโปเตมัส"
      ],
      "prompt": [
-      "Make the hippopotamus with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นฮิปโปโปเตมัสด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the hippopotamus with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นฮิปโปโปเตมัสด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/hippo-09.webp",
@@ -636,8 +636,8 @@
       "ช้าง"
      ],
      "prompt": [
-      "Make the elephant with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นช้างด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the elephant with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นช้างด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/elephant-09.webp",
@@ -705,8 +705,8 @@
       "แจกัน"
      ],
      "prompt": [
-      "Make the vase with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นแจกันด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the vase with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นแจกันด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/vase-09.webp",
@@ -774,8 +774,8 @@
       "ดอกไม้นูนสูง"
      ],
      "prompt": [
-      "Make the clay flowers (high relief) with clay. Follow the steps, then take a photo of your model.",
-      "ปั้นดอกไม้นูนสูงด้วยดิน ทำตามขั้นตอน แล้วถ่ายรูปผลงาน"
+      "Make the clay flowers (high relief) with clay. Follow the steps, then upload an existing picture of your model.",
+      "ปั้นดอกไม้นูนสูงด้วยดิน ทำตามขั้นตอน แล้วอัปโหลดรูปผลงานที่มีอยู่"
      ],
      "labels": [],
      "sample": "img/unit4/steps/relief-09.webp",

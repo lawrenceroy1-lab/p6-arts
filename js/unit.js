@@ -5,7 +5,8 @@ const UNIT_ID = new URLSearchParams(location.search).get("u") || "03";
 const BUILD = 13;               // must match "build" in content/unitXX.json (made by tools/build_unitXX.py)
 let D = null;
 let tab = "need";
-const pagePicker = matchMedia("(min-width: 1100px)");
+const pagePicker = matchMedia("(min-width: 1180px)");
+const unitWide = matchMedia("(min-width: 900px)");
 let cleanup = null;
 let keyNav = null;           // left / right arrow keys for the current view
 
@@ -109,6 +110,16 @@ function openRoute() {
   go(Math.max(0, Math.trunc(+h.get("i")) || 0));
 }
 window.addEventListener("hashchange", openRoute);
+window.onTeacherLogin = () => { if (D && tab === "test") { renderTabs(); go(0); } };
+function menuState(open) {
+  const b = document.getElementById("unitContents");
+  if (!b) return;
+  document.querySelector(".unit-side").classList.toggle("menu-collapsed", !open);
+  b.setAttribute("aria-expanded", String(open));
+}
+on("unitContents", () => menuState(document.getElementById("unitContents").getAttribute("aria-expanded") !== "true"));
+menuState(unitWide.matches);
+unitWide.addEventListener("change", e => menuState(e.matches));
 function renderTabs() {
   const dt = D.drawTab; if (dt) Object.assign(TABS.find(t => t.id === "draw"), dt);
   const menu = document.getElementById("tabs");
@@ -116,7 +127,7 @@ function renderTabs() {
   menu.innerHTML = bookPath(expanded);   // the book path: big headings that open, with each lesson, drawing and activity and its page
   document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = e => {
     const keyboard = e.detail === 0;
-    tab = b.dataset.t; curI = +(b.dataset.i || 0); renderTabs(); go(curI); scrollToLesson();
+    tab = b.dataset.t; curI = +(b.dataset.i || 0); renderTabs(); go(curI); if (!unitWide.matches && !keyboard) menuState(false); scrollToLesson();
     if (keyboard) document.querySelector('#tabs [aria-current="page"]')?.focus({preventScroll:true});
   });
   renderBackBars();
@@ -175,7 +186,7 @@ function markBook() {
   });
   renderBookBar();
 }
-function scrollToLesson() { const v = document.getElementById("bookBar") || view(); if (v.getBoundingClientRect().top < 0 || innerWidth < 1100) window.scrollTo({ top: Math.max(0, v.getBoundingClientRect().top + scrollY - 70), behavior: "smooth" }); }
+function scrollToLesson() { const v = document.getElementById("bookBar") || view(); if (v.getBoundingClientRect().top < 0 || !unitWide.matches) window.scrollTo({ top: Math.max(0, v.getBoundingClientRect().top + scrollY - 70), behavior: "smooth" }); }
 function renderBookBar() {
   let bar = document.getElementById("bookBar");
   if (!bar) { bar = document.createElement("div"); bar.id = "bookBar"; bar.className = "no-print"; view().parentNode.insertBefore(bar, view()); }
@@ -259,6 +270,7 @@ function Lessons(start) {
       </div></div>
       ${navBtns(i, S.length, "lp", "ln", `Book activities ➡<span class="th">กิจกรรมในหนังสือ</span>`)}`,
       sideList(`📘 Slides<span class="th">สไลด์</span>`, S.map(x => esc(plain(x.title))), i));
+    view().querySelectorAll(".vote-opt").forEach(b => b.onclick = () => { shown = true; draw(); });
     on("ans", () => { shown = !shown; draw(); });
     on("lp", () => move(-1));
     on("ln", () => { if (i === S.length - 1) { tab = "acts"; renderTabs(); go(0); } else move(1); });
@@ -412,6 +424,7 @@ function Activities(start) {
 
 // =============== ✅ UNIT TEST (class review, nothing is saved) ===============
 function TestReview(start) {
+  if (!isTeacher()) return ArtAssessment();
   const Q = D.test.questions;
   let i = Math.min(start, Q.length - 1), shown = false;
   const L = ["a", "b", "c", "d"];

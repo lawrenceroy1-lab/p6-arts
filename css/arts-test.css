@@ -1,0 +1,6 @@
+.art-answer { display:block; margin:10px 0; width:100%; max-width:520px; padding:12px; min-height:44px; box-sizing:border-box; border:2px solid #627dbc; border-radius:10px; font:inherit; color:#17244b; background:#fff; }
+.opts button.chosen { outline:3px solid #233f83; outline-offset:2px; }
+.art-review { background:#fff; color:#17244b; padding:12px; margin:8px 0; border:1px solid #cad3e8; border-radius:10px; }
+.art-review > summary { cursor:pointer; font-weight:700; }
+.art-review .q-fig,.art-review svg { max-width:220px; max-height:200px; }
+#artTime { font-variant-numeric:tabular-nums; }
