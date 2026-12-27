@@ -111,10 +111,13 @@ function openRoute() {
 window.addEventListener("hashchange", openRoute);
 function renderTabs() {
   const dt = D.drawTab; if (dt) Object.assign(TABS.find(t => t.id === "draw"), dt);
-  document.getElementById("tabs").innerHTML = bookPath();   // the book path: big headings that open, with each lesson, drawing and activity and its page
-  document.querySelectorAll("#tabs [data-t]").forEach(b => b.onclick = e => {
-    if (b.tagName === "SUMMARY") { if (tab === b.dataset.t) return; e.preventDefault(); }
+  const menu = document.getElementById("tabs");
+  const expanded = new Set([...menu.querySelectorAll(".bp-group[open]")].map(g => g.dataset.group));
+  menu.innerHTML = bookPath(expanded);   // the book path: big headings that open, with each lesson, drawing and activity and its page
+  document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = e => {
+    const keyboard = e.detail === 0;
     tab = b.dataset.t; curI = +(b.dataset.i || 0); renderTabs(); go(curI); scrollToLesson();
+    if (keyboard) document.querySelector('#tabs [aria-current="page"]')?.focus({preventScroll:true});
   });
   renderBackBars();
 }
@@ -133,21 +136,30 @@ function setHash(i) { curI = i || 0; history.replaceState(null, "", `#t=${tab}${
 let curI = 0;
 const BOOK_TABS = { lessons: () => D.slides || [], draw: () => D.guides || [], acts: () => D.activities || [] };
 function pgRange(arr) { const n = arr.map(x => +x.page).filter(x => x > 0); if (!n.length) return ""; const a = Math.min(...n), b = Math.max(...n); return a === b ? `p.${a}` : `p.${a} to ${b}`; }
-const short = (t, n = 40) => { t = String(t || ""); return t.length > n ? t.slice(0, n - 1) + "…" : t; };
 function bookItemName(t, x, k) {
   if (t === "acts") return (x.num ? x.num + ". " : "") + plain(x.title);
   return plain(x.title) || plain(x.routine) || `${k + 1}`;
 }
-function bookPath() {
-  const head = t => `<span class="e" aria-hidden="true">${t.e}</span>${B([t.en, t.th])}`;
+// Simple, monochrome line icons for the compact left navigation.
+const MENU_ART_ICONS = {
+  need: '<rect x="5" y="7" width="14" height="14" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2M5 13h14M10 13v3h4v-3"/>',
+  words: '<path d="M3 19 8 5l5 14M5 14h6M15 11h4v8m-4-4h4m0 4h2"/>',
+  lessons: '<path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14"/>',
+  draw: '<path d="m4 20 4-1 13-13-3-3L5 16l-1 4ZM15 6l3 3"/>',
+  acts: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  test: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M9 5V3h6v2M8 13l3 3 5-6"/>',
+  games: '<path d="M8 7h8c3 0 4 2 5 6l1 4c.4 2-2 3-3 2l-4-4H9l-4 4c-1 1-3.4 0-3-2l1-4c1-4 2-6 5-6ZM7 10v4m-2-2h4M16 11h.01M19 13h.01"/>'
+};
+function bookPath(expanded = new Set()) {
+  const head = t => `<svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${MENU_ART_ICONS[t.id]}</svg><span class="bp-label">${B([t.en, t.th])}</span>`;
   return `<div class="bpath">${TABS.map(t => {
     const items = BOOK_TABS[t.id] ? BOOK_TABS[t.id]() : null;
     if (!items || items.length < 2) {
       const pg = t.id === "words" && D.vocabPage ? `<small>p.${esc(D.vocabPage)}</small>` : items && items[0] && items[0].page ? `<small>p.${items[0].page}</small>` : "";
       return `<button class="bp-h bp-single${t.id === tab ? " on" : ""}" style="--c:${t.c}" data-t="${t.id}" aria-current="${t.id === tab ? "page" : "false"}">${head(t)}${pg}</button>`;
     }
-    const rows = items.map((x, k) => `<button class="bp-item${t.id === tab && k === curI ? " on" : ""}" data-t="${t.id}" data-i="${k}"><span class="bp-n">${k + 1}</span><span class="bp-t">${esc(short(bookItemName(t.id, x, k)))}</span>${x.page ? `<span class="bp-p">p.${x.page}</span>` : ""}</button>`).join("");
-    return `<details class="bp-group" style="--c:${t.c}"${t.id === tab ? " open" : ""}><summary class="bp-h" data-t="${t.id}">${head(t)} <small>${pgRange(items)}</small></summary><div class="bp-body">${rows}</div></details>`;
+    const rows = items.map((x, k) => `<button class="bp-item${t.id === tab && k === curI ? " on" : ""}" data-t="${t.id}" data-i="${k}" aria-current="${t.id === tab && k === curI ? "page" : "false"}"><span class="bp-n">${k + 1}</span><span class="bp-t">${esc(bookItemName(t.id, x, k))}</span>${x.page ? `<span class="bp-p">p.${x.page}</span>` : ""}</button>`).join("");
+    return `<details class="bp-group" data-group="${t.id}"${t.id === tab || expanded.has(t.id) ? " open" : ""}><summary class="bp-h">${head(t)} <small>${pgRange(items)}</small></summary><div class="bp-body">${rows}</div></details>`;
   }).join("")}</div>`;
 }
 function bookSteps() {
@@ -156,7 +168,11 @@ function bookSteps() {
   return out;
 }
 function markBook() {
-  document.querySelectorAll("#tabs .bp-item").forEach(b => b.classList.toggle("on", b.dataset.t === tab && +b.dataset.i === curI));
+  document.querySelectorAll("#tabs .bp-item, #tabs .bp-single").forEach(b => {
+    const active = b.dataset.t === tab && (b.classList.contains("bp-single") || +b.dataset.i === curI);
+    b.classList.toggle("on", active);
+    b.setAttribute("aria-current", active ? "page" : "false");
+  });
   renderBookBar();
 }
 function scrollToLesson() { const v = document.getElementById("bookBar") || view(); if (v.getBoundingClientRect().top < 0 || innerWidth < 1100) window.scrollTo({ top: Math.max(0, v.getBoundingClientRect().top + scrollY - 70), behavior: "smooth" }); }
