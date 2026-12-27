@@ -252,11 +252,53 @@ function logEvent(row) {
   try { if (navigator.sendBeacon && navigator.sendBeacon(SHEET_URL, new Blob([body], { type: "text/plain;charset=utf-8" }))) return; } catch (e) { }
   try { fetch(SHEET_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body }); } catch (e) { }
 }
-function logStudentLogin() {
-  const s = getStudent(); if (!s || s.teacher) return;
-  try { if (sessionStorage.getItem("loggedIn") === "1") return; sessionStorage.setItem("loggedIn", "1"); } catch (e) { }
-  logEvent({ name: s.name, cls: s.cls, activity: "Login", section: SITE_LABEL });
+// Separate subject, pupil and visit; navigation within 30 minutes does not create a duplicate.
+const visitQueueKey = "visitQueue_arts_v2";
+let visitFlushing = false;
+function thaiVisitStamp(n) {
+  return new Date(n).toLocaleString("en-GB", { timeZone: "Asia/Bangkok", hour12: false });
 }
+async function flushVisitQueue() {
+  if (!SHEET_URL || visitFlushing) return;
+  visitFlushing = true;
+  try {
+    for (let i = 0; i < 100; i++) {
+      const queue = store.get(visitQueueKey, []); if (!queue.length) break;
+      const row = queue[0];
+      try {
+        // The receiver acknowledges successful writes with "ok". Failed visits stay queued.
+        const r = await fetch(SHEET_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(row), keepalive: true });
+        if (!r.ok || (await r.text()).trim().toLowerCase() !== "ok") break;
+      } catch (e) { break; }
+      const latest = store.get(visitQueueKey, []);
+      const at = latest.findIndex(x => JSON.stringify(x) === JSON.stringify(row));
+      if (at < 0) break;
+      latest.splice(at, 1); store.set(visitQueueKey, latest);
+      if (JSON.stringify(store.get(visitQueueKey, [])[0]) === JSON.stringify(row)) break;
+    }
+  } finally { visitFlushing = false; }
+}
+function logStudentLogin() {
+  const s = getStudent(); if (!s || s.teacher || !SHEET_URL || /^test/i.test(String(s.name || ""))) return;
+  const now = Date.now(), day = thaiVisitStamp(now).split(",")[0];
+  const marker = "visit_arts_v2:" + String(s.cls) + "|" + String(s.name).trim().toLowerCase();
+  let prior = null;
+  try { prior = JSON.parse(sessionStorage.getItem(marker) || "null"); } catch(e) {}
+  if (!prior || prior.day !== day || now - prior.at >= 30 * 60 * 1000) {
+    const queue = store.get(visitQueueKey, []);
+    queue.push({ datetime: thaiVisitStamp(now), name: s.name, cls: s.cls, activity: "Login", section: SITE_LABEL, unit: "", score: 0, total: 0, time: 0 });
+    store.set(visitQueueKey, queue);
+    // Storage can be blocked. In that situation try the request without pretending it was queued.
+    if (!store.get(visitQueueKey, []).some(r => JSON.stringify(r) === JSON.stringify(queue[queue.length - 1]))) {
+      try { fetch(SHEET_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(queue[queue.length - 1]), keepalive: true }).catch(() => {}); } catch(e) {}
+    }
+  }
+  try { sessionStorage.setItem(marker, JSON.stringify({ day, at: now })); } catch(e) {}
+  flushVisitQueue();
+}
+window.addEventListener("online", flushVisitQueue);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") logStudentLogin(); });
+setInterval(flushVisitQueue, 60000);
 const useSet = [];
 let visibleSince = document.visibilityState === "visible" ? Date.now() : 0, activeMs = 0;
 function trackUse(label) { if (isStaffNotRoy() && label && !useSet.includes(label)) useSet.push(label); }

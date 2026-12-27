@@ -30,7 +30,7 @@ async function start() {
 
 function draw(all, lists) {
   const rows = all.map(r => Object.assign({}, r, { d: parseDT(r.datetime) })).sort((a, b) => b.d - a.d);
-  const subj = r => /^Arts/.test(r.section) ? "Arts" : "Maths";
+  const subj = r => /^English/i.test(r.section) ? "English" : /^Health/i.test(r.section) ? "Health" : /^Arts/i.test(r.section) ? "Arts" : "Maths";
   const studentLogins = rows.filter(r => r.activity === "Login" && r.cls !== "Staff");
   const people = new Map(); studentLogins.forEach(r => { const k = r.cls + "|" + r.name; if (!people.has(k)) people.set(k, { name: r.name, cls: r.cls, n: 0, last: r.d, subs: new Set() }); const p = people.get(k); p.n++; p.subs.add(subj(r)); });
   const classes = ["6/1", "6/2", "6/3"];
@@ -56,7 +56,9 @@ function draw(all, lists) {
     <div class="panel"><h2>👩‍🎓 Students who have logged in</h2>
       <div class="statrow"><div class="stat"><b>${people.size}</b><br><span class="small">students (all classes)</span></div>${perClass}</div>
       ${neverHtml}
-      <h3>Every login (newest first)</h3>
+      <p class="small">Last recorded pupil visit: <b>${studentLogins.length ? fmtDay(studentLogins[0].d) + " " + fmtTm(studentLogins[0].d) : "None yet"}</b> · Bangkok time. A visit is recorded when a pupil returns after a break; it is not a count of every page click.</p>
+      <button class="linkbtn" id="refreshActivity" onclick="location.reload()">↻ Refresh activity log</button>
+      <h3>Recorded pupil visits (newest first)</h3>
       ${tbl(["Date", "Time", "Name", "Class", "Site"], studentLogins.slice(0, 300).map(r => `<tr><td>${fmtDay(r.d)}</td><td>${fmtTm(r.d)}</td><td>${esc(r.name)}</td><td>${esc(r.cls)}</td><td>${subj(r)}</td></tr>`))}
     </div>
     <div class="panel" style="margin-top:14px"><h2>👩‍🏫 Staff: time on the site and what they used</h2>
