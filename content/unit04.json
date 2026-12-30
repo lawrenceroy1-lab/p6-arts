@@ -1546,10 +1546,10 @@
     "img/unit4/steps/vase-03.webp",
     "img/unit4/steps/vase-04.webp",
     "img/unit4/steps/vase-05.webp",
-    "img/unit4/steps/vase-06.webp",
-    "img/unit4/steps/vase-07.webp",
-    "img/unit4/steps/vase-08.webp",
-    "img/unit4/steps/vase-09.webp"
+    "img/unit4/steps/vase-06-continuous-spirals.webp",
+    "img/unit4/steps/vase-07-continuous-spirals.webp",
+    "img/unit4/steps/vase-08-continuous-spirals.webp",
+    "img/unit4/steps/vase-09-continuous-spirals.webp"
    ],
    "check": [
     [
@@ -1566,13 +1566,10 @@
     ]
    ],
    "goal": {
-    "img": "img/unit4/steps/vase-09.webp",
+    "img": "img/unit4/steps/vase-09-continuous-spirals.webp",
     "cap": [
      "We make this!",
      "เราจะปั้นแบบนี้"
-    ],
-    "alts": [
-     "img/unit4/vase-4.jpg"
     ]
    },
    "materials": [
@@ -1603,21 +1600,7 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/vase-chart.webp",
-   "alts": {
-    "3": [
-     "img/unit4/vase-1.jpg"
-    ],
-    "5": [
-     "img/unit4/vase-2.jpg"
-    ],
-    "7": [
-     "img/unit4/vase-3.jpg"
-    ],
-    "9": [
-     "img/unit4/vase-4.jpg"
-    ]
-   }
+   "parts": "img/unit4/parts/vase-chart.webp"
   },
   {
    "id": "relief",
