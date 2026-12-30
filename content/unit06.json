@@ -225,7 +225,7 @@
    ],
    "pics": [
     {
-     "img": "img/unit6/lantern-4.svg"
+     "img": "img/unit6/lantern-4-pattern.svg"
     }
    ],
    "lesson": [
@@ -575,7 +575,7 @@
      ]
     },
     {
-     "img": "img/unit6/lantern-4.svg"
+     "img": "img/unit6/lantern-4-pattern.svg"
     }
    ],
    "lesson": [
@@ -708,7 +708,7 @@
      "img": "img/unit6/lotus-4.svg"
     },
     {
-     "img": "img/unit6/lantern-4.svg"
+     "img": "img/unit6/lantern-4-pattern.svg"
     }
    ],
    "guide": "lotus"
@@ -796,11 +796,11 @@
    "imgs": [
     "img/unit6/lantern-1.svg",
     "img/unit6/lantern-2.svg",
-    "img/unit6/lantern-3.svg",
-    "img/unit6/lantern-4.svg"
+    "img/unit6/lantern-3-pattern.svg",
+    "img/unit6/lantern-4-pattern.svg"
    ],
    "goal": {
-    "img": "img/unit6/lantern-4.svg",
+    "img": "img/unit6/lantern-4-pattern.svg",
     "cap": [
      "We draw this!",
      "เราจะวาดภาพนี้"
@@ -1003,7 +1003,7 @@
    ],
    "example": [
     {
-     "img": "img/unit6/lantern-4.svg",
+     "img": "img/unit6/lantern-4-pattern.svg",
      "cap": [
       "Idea: a Yi Peng lantern",
       "ไอเดีย: โคมยี่เป็ง"
