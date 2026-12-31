@@ -489,3 +489,8 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 @media(min-width:1000px){.art-option-grid .art-option-img{max-height:170px}}
 .opts.art-option-grid .opt.pic{background:#fff!important;color:#17244b!important}
 .opts.art-option-grid .opt.pic .let{color:#fff!important}
+
+/* The six-part clay chart has a taller two-column layout. Keep its labels and image clear. */
+.project-brief .pg-stage:has(.pg-slide:not([hidden]) img[src$="tank-blue-clay-shapes-189.svg"]) { height:auto; }
+.project-brief .pg-slide:has(img[src$="tank-blue-clay-shapes-189.svg"]) figure { width:100%; height:auto; max-height:none; }
+.project-brief .pg-slide figure img[src$="tank-blue-clay-shapes-189.svg"] { width:100%!important; height:auto!important; max-height:none!important; max-width:400px!important; }

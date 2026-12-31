@@ -32,7 +32,7 @@ function assetImage(src, alt = "", main = false, cls = "") {
 }
 function pic(p, cls, main = false, fallback = "") {
   if (!p) return "";
-  const inner = p.img ? assetImage(p.img, p.cap ? p.cap[0] : fallback, main) : Art.fig(p.fig);
+  const inner = p.img ? assetImage(p.img, p.alt ? p.alt.join(" / ") : p.cap ? p.cap[0] : fallback, main) : Art.fig(p.fig);
   return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}</figure>`;
 }
 // A failed picture gets one automatic retry, then a visible retry control in
@@ -351,8 +351,22 @@ function stepGallery(guide, k) {
   return Gallery.html([stepPic(guide, k), ...alts.map(src => assetImage(src, guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0], false, "step-img"))]);
 }
 // One gallery per project: the best finished picture big; other versions and the "Shapes you need" picture as tiles.
-function goalGallery(goal, parts) {
-  const partsPic = parts ? pic({ img: parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }) : "";
+// Keep this taller parts chart visible after its gallery tile is selected.
+document.addEventListener("click", e => {
+  const tile = e.target.closest?.(".pg-tile");
+  if (!tile?.querySelector('img[src$="tank-blue-clay-shapes-189.svg"]')) return;
+  const align = () => {
+    const img = tile.closest(".pg")?.querySelector('.pg-slide:not([hidden]) img[src$="tank-blue-clay-shapes-189.svg"]');
+    if (!img?.isConnected || tile.getAttribute("aria-pressed") !== "true") return;
+    const b = img.getBoundingClientRect();
+    if (b.top < 125 || b.bottom > innerHeight) img.scrollIntoView({ block: "center", behavior: "instant" });
+  };
+  requestAnimationFrame(align);
+  // An initial book-navigation smooth scroll may finish just after a fast tap.
+  setTimeout(align, 420);
+}, true);
+function goalGallery(goal, parts, partsAlt) {
+  const partsPic = parts ? pic({ img: parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"], ...(partsAlt ? { alt: partsAlt } : {}) }) : "";
   if (!hasGallery()) return pic(goal, "", true) + partsPic;
   const list = [pic(goal, "", true), partsPic, ...(goal.alts || []).map(src => pic({ img: src, cap: goal.cap }))].filter(Boolean);
   return list.length > 1 ? Gallery.html(list) : list[0];
@@ -377,7 +391,7 @@ function DrawAlong(start) {
       </details>
       <div class="panel-title project-title"><h3 tabindex="-1">${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
       ${k === 1 ? `<section class="project-brief">
-        ${goal ? goalGallery(goal, guide.parts) : guide.parts ? pic({ img: guide.parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }, "", true) : ""}
+        ${goal ? goalGallery(goal, guide.parts, guide.partsAlt) : guide.parts ? pic({ img: guide.parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }, "", true) : ""}
         <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
         <ul class="material-list">${materials.map(x => `<li>${B(x)}</li>`).join("")}</ul>
         ${m.extra && guide.id === "vase" ? `<p>${B(m.extra)}</p>` : ""}

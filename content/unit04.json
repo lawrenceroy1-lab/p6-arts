@@ -1111,7 +1111,8 @@
      "ส่วนที่เหมือนกัน ใช้สีเดียวกัน: ตา มือ ขา"
     ]
    ],
-   "parts": "img/unit4/parts/tank.webp",
+   "parts": "img/unit4/parts/tank-blue-clay-shapes-189.svg",
+   "partsAlt": ["Shapes you need: blue blocks, eight blue discs, two blue strips, a short blue cylinder and two yellow balls.", "รูปทรงที่ต้องใช้: แท่งสีน้ำเงิน แผ่นกลมสีน้ำเงิน 8 แผ่น แถบสีน้ำเงิน 2 แถบ แท่งทรงกระบอกสั้นสีน้ำเงิน และลูกกลมสีเหลือง 2 ลูก"],
    "alts": {
     "1": [
      "img/unit4/tank-1.jpg"

@@ -417,7 +417,8 @@
    "pics": [
     {
      "fig": "sphere:top",
-     "img": "img/unit3/slide-light-sides.jpg",
+     "img": "img/unit3/slide-light-sides-backlight-191.svg",
+     "alt": ["Six spheres lit from different sides. The last has a dark face and bright rim.", "ทรงกลมหกลูกที่รับแสงต่างทิศทาง ลูกสุดท้ายมีด้านหน้ามืดและขอบสว่าง"],
      "cap": [
       "Top · Left · Right · Below · Front · Behind",
       "บน · ซ้าย · ขวา · ล่าง · หน้า · หลัง"
