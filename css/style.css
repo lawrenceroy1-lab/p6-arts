@@ -476,3 +476,16 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .slide .pics > .pic > .lesson-image { max-height: min(52vh, max(250px, calc(100vh - 410px))); }
   .slide .pg-wrap { --pg-h: min(420px, max(300px, calc(100vh - 410px))); }
 }
+
+/* Picture-only additions for book questions p.99; no score or choice semantics change. */
+.opts.art-option-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-width:650px;margin:10px auto 0;}
+.art-option-grid .opt.pic{padding:6px;gap:5px;align-items:flex-start;min-height:0;border-width:2px;box-shadow:none;}
+.art-option-grid .opt .let{min-width:25px;height:25px;font-size:.84rem;}
+.art-option-grid .opt > span:not(.let){min-width:0;flex:1;font-size:.82rem;line-height:1.2;color:#17244b;}
+.art-option-grid .opt .th{color:#17244b;font-size:.78em;}
+.art-option-grid .art-option-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:8px;background:#fff;margin:0 0 4px;}
+@media(max-width:480px){.art-option-grid .opt{padding:4px;gap:3px}.art-option-grid .opt .let{min-width:20px;height:20px}.art-option-grid .opt > span:not(.let){font-size:.75rem}.art-option-grid .opt .th{font-size:.72em}}
+
+@media(min-width:1000px){.art-option-grid .art-option-img{max-height:170px}}
+.opts.art-option-grid .opt.pic{background:#fff!important;color:#17244b!important}
+.opts.art-option-grid .opt.pic .let{color:#fff!important}

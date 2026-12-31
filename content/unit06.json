@@ -253,7 +253,15 @@
      "บอกเพื่อน"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit6/p2-297-art-near-you.webp",
+     "cap": [
+      "Folk art in a northern Thai home",
+      "ภาพประกอบเพื่อการเรียนรู้"
+     ]
+    }
+   ]
   },
   {
    "page": 105,
@@ -275,7 +283,15 @@
      "มาจากความเชื่อ ศาสนา และสภาพพื้นที่"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit6/p2-298-weaving-passed-down.webp",
+     "cap": [
+      "Traditional weaving passed from grandparent to child",
+      "ภาพประกอบเพื่อการเรียนรู้"
+     ]
+    }
+   ]
   },
   {
    "page": 105,
@@ -490,7 +506,15 @@
      "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
     ]
    ],
-   "pics": [],
+   "pics": [
+    {
+     "img": "img/unit6/p2-299-candle-carving.webp",
+     "cap": [
+      "Carved wax candle for Khao Phansa",
+      "ภาพประกอบเพื่อการเรียนรู้"
+     ]
+    }
+   ],
    "vote": {
     "options": [
      [
@@ -533,7 +557,15 @@
      "เราช่วยได้: รักษาความสะอาดวัด"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit6/p2-300-temple-art.webp",
+     "cap": [
+      "Temple murals, carved doors, and a cared-for courtyard",
+      "ภาพประกอบเพื่อการเรียนรู้"
+     ]
+    }
+   ]
   },
   {
    "page": 110,
@@ -889,7 +921,14 @@
    "scoring": [
     "20 marks: 10 marks for each picture.",
     "20 คะแนน: ภาพละ 10 คะแนน"
-   ]
+   ],
+   "stimulus": {
+    "img": "img/unit6/p2-301-woven-cloth-and-fish-trap.webp",
+    "cap": [
+     "Pictures 1 and 2 · Illustrations",
+     "ภาพที่ 1 และ 2 · ภาพประกอบ"
+    ]
+   }
   },
   {
    "num": 2,

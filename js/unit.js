@@ -226,8 +226,8 @@ function scrollToLesson() {
   let target = Math.max(0, v.getBoundingClientRect().top + scrollY - topbar - 10);
   // On a short phone, move just far enough to show the entire main visual
   // below the sticky header. Do not shrink the picture or lose navigation.
-  if (!unitWide.matches && tab === "lessons") {
-    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg");
+  if (!unitWide.matches && (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid"))) {
+    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .activity-stimulus .lesson-image, .art-option-grid");
     if (hero) {
       const box = hero.getBoundingClientRect();
       const top = box.top + scrollY, bottom = box.bottom + scrollY;
@@ -458,6 +458,7 @@ function Activities(start) {
       <div class="q-body">
         <div class="q-text">${B(a.title)}</div>
         <p style="font-weight:800">${B(a.task)}</p>
+        ${a.stimulus ? `<div class="pics n1 activity-stimulus">${pic(a.stimulus, "", true)}</div>` : ""}
         <ol class="steps">${a.steps.map(s => `<li>${B(s)}</li>`).join("")}</ol>
         ${body}
         ${a.guide ? `<div class="btnrow"><button class="bigbtn pink" id="toGuide">✏️ Draw along: step by step<span class="th">วาดตามทีละขั้น</span></button></div>` : ""}
@@ -490,13 +491,14 @@ function TestReview(start) {
     setHash(i);
     const q = Q[i];
     const isPic = q.options.some(o => typeof o === "string");
+    const optionPics = Array.isArray(q.optionPics);
     view().innerHTML = withSide(`<div class="q-card">
       <div class="q-head"><span>Question ${i + 1} · ข้อ ${i + 1}</span><span class="badge">📖 p.${q.page}</span></div>
       <div class="q-body">
         <div class="q-text">${B(q.q)}</div>
         ${q.img ? `<div class="q-fig">${assetImage(q.img, "", true)}</div>` : q.fig ? `<div class="q-fig">${Art.fig(q.fig)}</div>` : ""}
         <p class="small">Finger vote: a = 1 · b = 2 · c = 3 · d = 4 · ชูนิ้วเลือกคำตอบ</p>
-        <div class="opts">${q.options.map((o, k) => `<div class="opt ${isPic ? "pic" : ""} c${k} ${shown ? (k === q.answer ? "right" : "dim") : ""}"><span class="let">${L[k]}</span><span style="flex:1">${opt(o)}</span></div>`).join("")}</div>
+        <div class="opts${optionPics ? " art-option-grid" : ""}">${q.options.map((o, k) => `<div class="opt ${isPic || optionPics ? "pic" : ""} c${k} ${shown ? (k === q.answer ? "right" : "dim") : ""}"><span class="let">${L[k]}</span><span style="flex:1">${optionPics ? assetImage(q.optionPics[k], "", true, "art-option-img") : ""}${opt(o)}</span></div>`).join("")}</div>
         <div class="btnrow"><button class="bigbtn ${shown ? "grey" : "green"}" id="ans">${shown ? `🙈 Hide answer<span class="th">ซ่อนคำตอบ</span>` : `👀 Show answer<span class="th">ดูคำตอบ</span>`}</button></div>
         ${shown ? `<div class="answer-box">✅ Answer: <span class="final">${L[q.answer]}</span><div>${B(q.why)}</div></div>` : ""}
       </div></div>
@@ -505,7 +507,7 @@ function TestReview(start) {
     on("ans", () => { shown = !shown; draw(); });
     on("tp", () => move(-1));
     on("tn", () => { if (i === Q.length - 1) { tab = "games"; renderTabs(); go(0); } else move(1); });
-    onJump(k => { i = k; shown = false; draw(); });
+    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); });
   }
   function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); }
   keyNav = move;

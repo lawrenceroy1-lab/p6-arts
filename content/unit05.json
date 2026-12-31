@@ -257,7 +257,15 @@
      "บอกเพื่อนว่าเพราะอะไร"
     ]
    ],
-   "pics": []
+   "pics": [
+    {
+     "img": "img/unit5/p2-293-three-art-types.webp",
+     "cap": [
+      "Picture diagram, classroom diagram and story illustration",
+      "ภาพประกอบเพื่อการเรียนรู้"
+     ]
+    }
+   ]
   },
   {
    "page": 83,
@@ -738,7 +746,15 @@
      "ภาพประกอบทำให้เรื่องชัดเจนและมีชีวิตชีวาขึ้น"
     ]
    ],
-   "pics": [{"img":"img/unit5/beach-story-example.webp","cap":["Example story: First, the family has a picnic. Next, they paddle in shallow water. Last, the children build a sandcastle.","ตัวอย่างเรื่องเล่า: เริ่มจากครอบครัวปิกนิก ต่อมาลงเล่นน้ำตื้น สุดท้ายเด็ก ๆ ก่อปราสาททราย"]}]
+   "pics": [
+    {
+     "img": "img/unit5/beach-story-example.webp",
+     "cap": [
+      "Example story: First, the family has a picnic. Next, they paddle in shallow water. Last, the children build a sandcastle.",
+      "ตัวอย่างเรื่องเล่า: เริ่มจากครอบครัวปิกนิก ต่อมาลงเล่นน้ำตื้น สุดท้ายเด็ก ๆ ก่อปราสาททราย"
+     ]
+    }
+   ]
   },
   {
    "page": 93,
@@ -756,7 +772,15 @@
      "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
     ]
    ],
-   "pics": [],
+   "pics": [
+    {
+     "img": "img/unit5/p2-294-map-and-illustration.webp",
+     "cap": [
+      "A and B · Compare two views of the same park",
+      "ภาพประกอบเพื่อการเรียนรู้"
+     ]
+    }
+   ],
    "vote": {
     "options": [
      [
@@ -1210,6 +1234,12 @@
     "why": [
      "Owls come out at night.",
      "นกฮูกออกหากินตอนกลางคืน"
+    ],
+    "optionPics": [
+     "img/unit5/p2-295-owl.webp",
+     "img/unit5/p2-295-tree.webp",
+     "img/unit5/p2-295-elephant.webp",
+     "img/unit5/p2-295-stork.webp"
     ]
    },
    {
@@ -1240,6 +1270,12 @@
     "why": [
      "At the end, the tortoise wins.",
      "ตอนจบ เต่าชนะ"
+    ],
+    "optionPics": [
+     "img/unit5/p2-296-before-the-race.webp",
+     "img/unit5/p2-296-hare-sprints.webp",
+     "img/unit5/p2-296-hare-sleeps.webp",
+     "img/unit5/p2-296-tortoise-finishes.webp"
     ]
    },
    {

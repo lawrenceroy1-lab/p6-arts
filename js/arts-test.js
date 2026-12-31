@@ -14,7 +14,7 @@ function ArtAssessment() {
   const b = (a,t) => B([a,t]);
   const make = q => {
     const correct=q.options[q.answer];
-    return {...q, correct, options:shuffle(q.options.map((v,k)=>({v,correct:k===q.answer}))),
+    return {...q, correct, options:shuffle(q.options.map((v,k)=>({v,correct:k===q.answer,...(q.optionPics?.[k]?{img:q.optionPics[k]}:{})}))),
       typed: !q.img && !q.fig && !q.options.some(picture) && AnswerCheck.typeable(en(q.q),en(correct))};
   };
   function match(q,a) {
@@ -92,7 +92,7 @@ function ArtAssessment() {
     if(!guarded())return;const q=items[i];if(!q)return intro();
     const practice=mode==="practice",locked=practice&&(checked[i]||revealed[i]);setHash(i);
     const input=q.typed?'<label for="artTyped">'+b("Type your answer","พิมพ์คำตอบ")+'</label><input id="artTyped" type="text" autocomplete="off" maxlength="160" class="art-answer" value="'+esc(answers[i]||"")+'" '+(locked?"disabled":"")+'>':
-      '<div class="opts" role="group" aria-label="Answer choices">'+q.options.map((o,k)=>'<button type="button" data-art-opt="'+k+'" aria-pressed="'+(answers[i]===k)+'" class="opt c'+k+' '+(locked?(o.correct?"right":"dim"):(answers[i]===k?"chosen":""))+'" '+(locked?"disabled":"")+'><span class="let">'+"ABCD"[k]+'</span><span>'+opt(o.v)+'</span></button>').join("")+'</div>';
+      '<div class="opts'+(q.options.some(o=>o.img)?" art-option-grid":"")+'" role="group" aria-label="Answer choices">'+q.options.map((o,k)=>'<button type="button" data-art-opt="'+k+'" aria-pressed="'+(answers[i]===k)+'" class="opt '+(o.img?'pic ':'')+'c'+k+' '+(locked?(o.correct?"right":"dim"):(answers[i]===k?"chosen":""))+'" '+(locked?"disabled":"")+'><span class="let">'+"ABCD"[k]+'</span><span>'+(o.img?assetImage(o.img,'',true,'art-option-img'):'')+opt(o.v)+'</span></button>').join("")+'</div>';
     const feedback=locked?'<div class="answer-box">'+b(match(q,answers[i])&&!revealed[i]?"Correct!":"Correct answer:","คำตอบที่ถูกต้อง:")+' <span class="final">'+opt(q.correct)+'</span>'+(q.why?B(q.why):"")+'</div>':"";
     const media=q.img?'<div class="q-fig"><img src="'+esc(q.img)+'" alt="Question picture"></div>':q.fig?'<div class="q-fig">'+Art.fig(q.fig)+'</div>':"";
     const flags=flagList();
