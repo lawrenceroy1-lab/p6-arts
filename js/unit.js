@@ -141,7 +141,7 @@ function openRoute() {
   tab = TABS.some(t => t.id === h.get("t")) ? h.get("t") : "need";
   renderTabs();
   go(Math.max(0, Math.trunc(+h.get("i")) || 0));
-  if (tab === "lessons" && !unitWide.matches) requestAnimationFrame(scrollToLesson);
+  if (!unitWide.matches && (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid"))) requestAnimationFrame(scrollToLesson);
 }
 window.addEventListener("hashchange", openRoute);
 window.onTeacherLogin = window.onPupilLogin = () => { if (D && tab === "test") { renderTabs(); go(0); } };
