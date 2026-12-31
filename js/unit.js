@@ -24,11 +24,44 @@ const TABS = [
 const B = p => p ? `${esc(p[0])}<span class="th" lang="th">${esc(p[1])}</span>` : "";      // English + Thai under it
 const view = () => document.getElementById("view");
 const plain = p => p ? p[0] : "";
-function pic(p, cls) {
+// Load the teaching image before extras and reserve its exact source ratio.
+function assetImage(src, alt = "", main = false, cls = "") {
+  const dims = ART_IMAGE_SIZES[src];
+  const url = ART_IMAGE_VERSIONED.has(src) ? src + "?v=20261231fast1" : src;
+  return `<img class="lesson-image ${cls}" src="${esc(url)}" alt="${esc(alt)}" ${dims ? `width="${dims[0]}" height="${dims[1]}"` : ""} loading="${main ? "eager" : "lazy"}" fetchpriority="${main ? "high" : "low"}" decoding="async" data-lesson-image>`;
+}
+function pic(p, cls, main = false, fallback = "") {
   if (!p) return "";
-  const inner = p.img ? `<img src="${p.img}" alt="${esc(p.cap ? p.cap[0] : "")}" loading="lazy" decoding="async">` : Art.fig(p.fig);
+  const inner = p.img ? assetImage(p.img, p.cap ? p.cap[0] : fallback, main) : Art.fig(p.fig);
   return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}</figure>`;
 }
+// A failed picture gets one automatic retry, then a visible retry control in
+// the reserved picture area. Thumbnails never contain a nested retry button.
+function retryLessonImage(img) {
+  const url = new URL(img.dataset.originalSrc || img.src, location.href);
+  img.dataset.originalSrc ||= url.href;
+  url.searchParams.set("retry", String(Date.now()));
+  img.loading = "eager"; img.fetchPriority = "high"; img.src = url.href;
+}
+document.addEventListener("error", e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.hasAttribute("data-lesson-image")) return;
+  if (img.closest(".pg-tile, .step-thumb, .project")) return;
+  if (!img.dataset.retried) { img.dataset.retried = "1"; retryLessonImage(img); return; }
+  const parent = img.parentElement;
+  if (!parent || parent.querySelector(":scope > .image-retry")) return;
+  img.classList.add("image-unavailable");
+  if (getComputedStyle(parent).position === "static") parent.style.position = "relative";
+  const btn = document.createElement("button"); btn.type = "button"; btn.className = "image-retry";
+  btn.innerHTML = 'Picture unavailable. Tap to retry<span class="th" lang="th">ภาพโหลดไม่สำเร็จ แตะเพื่อลองอีกครั้ง</span>';
+  btn.addEventListener("click", () => { btn.remove(); img.classList.remove("image-unavailable"); retryLessonImage(img); });
+  img.after(btn);
+}, true);
+document.addEventListener("load", e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.hasAttribute("data-lesson-image")) return;
+  img.classList.remove("image-unavailable"); img.parentElement?.querySelector(":scope > .image-retry")?.remove();
+}, true);
 function say(text) {
   try { const u = new SpeechSynthesisUtterance(text); u.lang = "en-GB"; u.rate = .8; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) { }
 }
@@ -108,6 +141,7 @@ function openRoute() {
   tab = TABS.some(t => t.id === h.get("t")) ? h.get("t") : "need";
   renderTabs();
   go(Math.max(0, Math.trunc(+h.get("i")) || 0));
+  if (tab === "lessons" && !unitWide.matches) requestAnimationFrame(scrollToLesson);
 }
 window.addEventListener("hashchange", openRoute);
 window.onTeacherLogin = window.onPupilLogin = () => { if (D && tab === "test") { renderTabs(); go(0); } };
@@ -186,7 +220,24 @@ function markBook() {
   });
   renderBookBar();
 }
-function scrollToLesson() { const v = document.getElementById("bookBar") || view(); if (v.getBoundingClientRect().top < 0 || !unitWide.matches) window.scrollTo({ top: Math.max(0, v.getBoundingClientRect().top + scrollY - 70), behavior: "smooth" }); }
+function scrollToLesson() {
+  const v = document.getElementById("bookBar") || view();
+  const topbar = document.querySelector(".topbar")?.getBoundingClientRect().height || 70;
+  let target = Math.max(0, v.getBoundingClientRect().top + scrollY - topbar - 10);
+  // On a short phone, move just far enough to show the entire main visual
+  // below the sticky header. Do not shrink the picture or lose navigation.
+  if (!unitWide.matches && tab === "lessons") {
+    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg");
+    if (hero) {
+      const box = hero.getBoundingClientRect();
+      const top = box.top + scrollY, bottom = box.bottom + scrollY;
+      if (box.height && bottom - target > innerHeight - 12)
+        target = Math.max(target, Math.min(bottom - innerHeight + 12, top - topbar - 12));
+    }
+  }
+  if (v.getBoundingClientRect().top < topbar || !unitWide.matches)
+    window.scrollTo({ top: target, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
 function renderBookBar() {
   let bar = document.getElementById("bookBar");
   if (!bar) { bar = document.createElement("div"); bar.id = "bookBar"; bar.className = "no-print"; view().parentNode.insertBefore(bar, view()); }
@@ -226,7 +277,7 @@ function Need() {
       <div class="mat best"><span class="star">⭐ Recommended · แนะนำ</span>${Art.fig(r.fig)}<h3>${B(r.name)}</h3></div>
       <div class="rec-why"><h3>Why?<span class="th">ทำไม</span></h3><ul>${r.why.map(w => `<li>${B(w)}</li>`).join("")}</ul></div>
     </div>
-    ${pic(r.example)}
+    ${pic(r.example, "", true)}
     ${m.extra ? `<div class="tip">📌 ${B(m.extra)}</div>` : ""}
     <div class="btnrow"><button class="bigbtn green" id="toWords">Start: Words ➡<span class="th">เริ่ม: คำศัพท์</span></button></div></div>`;
   on("toWords", () => { tab = "words"; renderTabs(); go(0); });
@@ -261,8 +312,8 @@ function Lessons(start) {
     view().innerHTML = withSide(`${lessonBar}<div class="slide ${cls(s)}">
       <div class="slide-top"><span class="routine">${B(s.routine)}</span><span class="badge">📖 p.${s.page}</span></div>
       <div class="slide-body"><h2>${B(s.title)}</h2>
+        ${pics.length ? `<div class="pics ${s.gallery && pics.length > 1 ? "n1" : pcls}">${s.gallery && pics.length > 1 && typeof Gallery !== "undefined" ? Gallery.html(pics.map((p, j) => pic(p, "", j === 0, s.title[0]))) : pics.map((p, j) => pic(p, "", j === 0, s.title[0])).join("")}</div>` : ""}
         <ul class="lines">${s.lines.map(l => `<li>${B(l)}</li>`).join("")}</ul>
-        <div class="pics ${s.gallery && pics.length > 1 ? "n1" : pcls}">${s.gallery && pics.length > 1 && typeof Gallery !== "undefined" ? Gallery.html(pics.map(p => pic(p))) : pics.map(p => pic(p)).join("")}</div>
         ${v ? `<div class="vote-opts">${v.options.map((o, k) => `<button class="vote-opt c${k} ${shown ? (k === v.answer ? "right" : "dim") : ""}">${B(o)}</button>`).join("")}</div>
           <div class="btnrow"><button class="bigbtn ${shown ? "grey" : "green"}" id="ans">${shown ? `🙈 Hide answer<span class="th">ซ่อนคำตอบ</span>` : `👀 Show answer<span class="th">ดูคำตอบ</span>`}</button></div>
           ${shown ? `<div class="answer-box">✅ <span class="final">${B(v.options[v.answer])}</span><div>${B(v.why)}</div></div>` : ""}` : ""}
@@ -270,34 +321,40 @@ function Lessons(start) {
       </div></div>
       ${navBtns(i, S.length, "lp", "ln", `Book activities ➡<span class="th">กิจกรรมในหนังสือ</span>`)}`,
       sideList(`📘 Slides<span class="th">สไลด์</span>`, S.map(x => esc(plain(x.title))), i));
+    const lessonPick = view().querySelector(".lesson-pick");
+    const activeLesson = lessonPick?.querySelector(".chip.on");
+    if (activeLesson && lessonPick.scrollWidth > lessonPick.clientWidth) {
+      const pickRect = lessonPick.getBoundingClientRect(), chipRect = activeLesson.getBoundingClientRect();
+      if (chipRect.right > pickRect.right) lessonPick.scrollLeft += chipRect.right - pickRect.right;
+      if (chipRect.left < pickRect.left) lessonPick.scrollLeft += chipRect.left - pickRect.left;
+    }
     view().querySelectorAll(".vote-opt").forEach(b => b.onclick = () => { shown = true; draw(); });
     on("ans", () => { shown = !shown; draw(); });
     on("lp", () => move(-1));
     on("ln", () => { if (i === S.length - 1) { tab = "acts"; renderTabs(); go(0); } else move(1); });
     if (s.routine[0] === "DRAW ALONG") { view().querySelector(".slide-body").insertAdjacentHTML("beforeend", `<div class="btnrow"><button class="bigbtn pink" id="toDraw">✏️ Start drawing<span class="th">เริ่มวาด</span></button></div>`); on("toDraw", () => { tab = "draw"; renderTabs(); go(Math.max(0, D.guides.findIndex(x => x.id === s.guide))); }); }
-    view().querySelectorAll("[data-l]").forEach(b => b.onclick = () => { i = +b.dataset.l; shown = false; draw(); });
-    onJump(k => { i = k; shown = false; draw(); });
+    view().querySelectorAll("[data-l]").forEach(b => b.onclick = () => { i = +b.dataset.l; shown = false; draw(); if (!unitWide.matches) requestAnimationFrame(scrollToLesson); });
+    onJump(k => { i = k; shown = false; draw(); if (!unitWide.matches) requestAnimationFrame(scrollToLesson); });
   }
-  function move(d) { const n = i + d; if (n < 0 || n >= S.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); window.scrollTo({ top: document.getElementById("tabs").offsetTop - 6, behavior: "smooth" }); }
+  function move(d) { const n = i + d; if (n < 0 || n >= S.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); scrollToLesson(); }
   keyNav = move;
   draw();
 }
 
 // =============== ✏️ TODAY'S DRAWING (the beach) + help for book activities ===============
-const stepPic = (guide, k) => guide.imgs ? `<img class="step-img" src="${guide.imgs[k - 1]}" alt="${esc(guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0])}" decoding="async">` : (typeof Clay !== "undefined" && Clay.has(guide.id) ? Clay.draw(guide.id, k) : Steps.draw(guide.id, k));
+const stepPic = (guide, k, main = true) => guide.imgs ? assetImage(guide.imgs[k - 1], guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0], main, "step-img") : (typeof Clay !== "undefined" && Clay.has(guide.id) ? Clay.draw(guide.id, k) : Steps.draw(guide.id, k));
 // Older versions of a picture (my first clay photos) sit as small tiles beside ChatGPT's new step pictures.
 const hasGallery = () => typeof Gallery !== "undefined";
 function stepGallery(guide, k) {
   const alts = guide.alts && guide.alts[k];
   if (!alts || !hasGallery()) return stepPic(guide, k);
-  const alt = esc(guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0]);
-  return Gallery.html([stepPic(guide, k), ...alts.map(src => `<img class="step-img" src="${src}" alt="${alt}" decoding="async">`)]);
+  return Gallery.html([stepPic(guide, k), ...alts.map(src => assetImage(src, guide.names?.[k - 1]?.[0] || guide.steps[k - 1][0], false, "step-img"))]);
 }
 // One gallery per project: the best finished picture big; other versions and the "Shapes you need" picture as tiles.
 function goalGallery(goal, parts) {
   const partsPic = parts ? pic({ img: parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }) : "";
-  if (!hasGallery()) return pic(goal) + partsPic;
-  const list = [pic(goal), partsPic, ...(goal.alts || []).map(src => pic({ img: src, cap: goal.cap }))].filter(Boolean);
+  if (!hasGallery()) return pic(goal, "", true) + partsPic;
+  const list = [pic(goal, "", true), partsPic, ...(goal.alts || []).map(src => pic({ img: src, cap: goal.cap }))].filter(Boolean);
   return list.length > 1 ? Gallery.html(list) : list[0];
 }
 function DrawAlong(start) {
@@ -315,12 +372,12 @@ function DrawAlong(start) {
         <summary><span>Choose a project<span class="th" lang="th">เลือกชิ้นงาน</span></span><span class="jump-count">${G.length}</span></summary>
         <div class="project-grid">${G.map((x, j) => {
           const preview = x.goal?.img || (j === 0 ? P?.goal?.img : "");
-          return `<button class="project ${j === g ? "on" : ""}" data-g="${j}" aria-pressed="${j === g}">${preview ? `<img src="${preview}" alt="" loading="lazy" decoding="async">` : ""}<span>${B(x.title)}</span></button>`;
+          return `<button class="project ${j === g ? "on" : ""}" data-g="${j}" aria-pressed="${j === g}">${preview ? assetImage(preview) : ""}<span>${B(x.title)}</span></button>`;
         }).join("")}</div>
       </details>
       <div class="panel-title project-title"><h3 tabindex="-1">${B(guide.title)}</h3><span class="badge">📖 p.${guide.page}</span></div>
       ${k === 1 ? `<section class="project-brief">
-        ${goal ? goalGallery(goal, guide.parts) : guide.parts ? pic({ img: guide.parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }) : ""}
+        ${goal ? goalGallery(goal, guide.parts) : guide.parts ? pic({ img: guide.parts, cap: ["Shapes you need", "รูปทรงที่ต้องใช้"] }, "", true) : ""}
         <div><h3>Get ready<span class="th" lang="th">เตรียมอุปกรณ์</span></h3>
         <ul class="material-list">${materials.map(x => `<li>${B(x)}</li>`).join("")}</ul>
         ${m.extra && guide.id === "vase" ? `<p>${B(m.extra)}</p>` : ""}
@@ -336,7 +393,7 @@ function DrawAlong(start) {
         </div></div>
       </div>
       ${navBtns(k - 1, n, "dp", "dn")}
-      <div class="step-strip" aria-label="Go to step">${guide.steps.map((_, j) => `<button class="${j + 1 === k ? "on" : ""}" aria-label="Step ${j + 1}" aria-current="${j + 1 === k ? "step" : "false"}" data-k="${j + 1}"><span class="step-thumb" aria-hidden="true">${stepPic(guide, j + 1)}</span><span class="sn">${j + 1}</span></button>`).join("")}</div>
+      <div class="step-strip" aria-label="Go to step">${guide.steps.map((_, j) => `<button class="${j + 1 === k ? "on" : ""}" aria-label="Step ${j + 1}" aria-current="${j + 1 === k ? "step" : "false"}" data-k="${j + 1}"><span class="step-thumb" aria-hidden="true">${stepPic(guide, j + 1, false)}</span><span class="sn">${j + 1}</span></button>`).join("")}</div>
       ${check && last ? `<div class="check"><h3>👫 Partner check<span class="th">ให้เพื่อนตรวจ</span></h3><ol>${check.map(c => `<li>☐ ${B(c)}</li>`).join("")}</ol></div>` : ""}
       <div class="backbar bottom"><button class="backbtn unit" type="button" id="toProjects">⬅ ${B(["Back to projects", "กลับไปเลือกชิ้นงาน"])}</button></div></div>`;
     on("toProjects", () => {
@@ -380,7 +437,7 @@ function Activities(start) {
       body = `<div class="sort-pool">${a.items.map((it, k) => {
         const p = picks[k];
         const st = shown ? (p ? (p === it[1] ? "ok" : "no-ok") : "") : "";
-        const src = a.imgs && a.imgs[it[0]] ? `<img src="${a.imgs[it[0]]}" alt="" loading="lazy">` : Art.fig(it[0]);
+        const src = a.imgs && a.imgs[it[0]] ? assetImage(a.imgs[it[0]], "", k === 0) : Art.fig(it[0]);
         return `<div class="sort-item ${st}"><span class="no">${k + 1}</span>${src}
           <div class="tag2">${["2D", "3D"].map(t => `<button data-k="${k}" data-t="${t}" class="${p === t ? "on" : ""}">${t}</button>`).join("")}</div></div>`;
       }).join("")}</div><p class="small">Tap 2D or 3D under each picture. · แตะ 2D หรือ 3D ใต้ภาพแต่ละภาพ</p>`;
@@ -391,7 +448,7 @@ function Activities(start) {
         <div>${a.order.map((j, k) => `<div class="mb-item"><span class="no let">${L[k]}</span>${Art.fig(a.pairs[j][1])}</div>`).join("")}</div></div>
         ${shown ? `<p class="answer-box">✅ ${a.pairs.map((_, k) => `${k + 1} → ${L[a.order.indexOf(k)]}`).join(" · ")}</p>` : ""}`;
     }
-    if (a.example) body += `<h3 style="margin-top:14px">💡 Ideas<span class="th">ตัวอย่างไอเดีย</span></h3><div class="pics n${Math.min(a.example.length, 3)}">${a.example.map(p => pic(p)).join("")}</div>`;
+    if (a.example) body += `<h3 style="margin-top:14px">💡 Ideas<span class="th">ตัวอย่างไอเดีย</span></h3><div class="pics n${Math.min(a.example.length, 3)}">${a.example.map((p, j) => pic(p, "", j === 0)).join("")}</div>`;
     const rub = a.rubric ? `<div class="rub-wrap"><table class="rub"><tr><th>${B(D.rubric.title)}</th>${D.rubric.cols.map(c => `<th>${B(c)}</th>`).join("")}</tr>
       ${D.rubric.rows.map((r, k) => `<tr><td>${k + 1}. ${B(r)}</td><td></td><td></td><td></td><td></td></tr>`).join("")}</table>
       <table class="rub" style="margin-top:8px"><tr><th>Score<span class="th">คะแนน</span></th><th>Quality<span class="th">คุณภาพ</span></th><th>Result<span class="th">ผล</span></th></tr>
@@ -437,7 +494,7 @@ function TestReview(start) {
       <div class="q-head"><span>Question ${i + 1} · ข้อ ${i + 1}</span><span class="badge">📖 p.${q.page}</span></div>
       <div class="q-body">
         <div class="q-text">${B(q.q)}</div>
-        ${q.img ? `<div class="q-fig"><img src="${q.img}" alt="" loading="lazy"></div>` : q.fig ? `<div class="q-fig">${Art.fig(q.fig)}</div>` : ""}
+        ${q.img ? `<div class="q-fig">${assetImage(q.img, "", true)}</div>` : q.fig ? `<div class="q-fig">${Art.fig(q.fig)}</div>` : ""}
         <p class="small">Finger vote: a = 1 · b = 2 · c = 3 · d = 4 · ชูนิ้วเลือกคำตอบ</p>
         <div class="opts">${q.options.map((o, k) => `<div class="opt ${isPic ? "pic" : ""} c${k} ${shown ? (k === q.answer ? "right" : "dim") : ""}"><span class="let">${L[k]}</span><span style="flex:1">${opt(o)}</span></div>`).join("")}</div>
         <div class="btnrow"><button class="bigbtn ${shown ? "grey" : "green"}" id="ans">${shown ? `🙈 Hide answer<span class="th">ซ่อนคำตอบ</span>` : `👀 Show answer<span class="th">ดูคำตอบ</span>`}</button></div>

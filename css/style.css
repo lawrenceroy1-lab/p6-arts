@@ -456,3 +456,23 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 @media (max-width: 640px) {
   .slide .pg-wrap { --pg-h: 320px; }
 }
+
+/* Main teaching visual appears immediately beneath its heading. The actual
+   width/height attributes reserve the image ratio before its download. */
+.lesson-image { object-fit: contain; }
+.lesson-image.image-unavailable { opacity: 0; }
+.image-retry { position: absolute; z-index: 3; inset: 50% auto auto 50%; transform: translate(-50%, -50%); max-width: 90%; min-height: 46px; padding: 10px 14px; border: 2px solid #12605c; border-radius: 12px; background: #fff; color: #17475b; font: inherit; font-weight: 850; text-align: center; cursor: pointer; }
+.image-retry .th { font-size: .82em; }
+.image-retry:focus-visible { outline: 3px solid #b57800; outline-offset: 3px; }
+.slide .pics { margin-top: 8px; }
+/* Keep chapter navigation in a single scrollable row instead of pushing
+   the teaching picture down on smaller laptop and tablet screens. */
+.lesson-pick { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+.lesson-pick .chip { flex: 0 0 auto; max-width: 85%; }
+@media (max-width: 899px) {
+  .project-brief .pic { order: 0; }
+}
+@media (min-width: 900px) {
+  .slide .pics > .pic > .lesson-image { max-height: min(52vh, max(250px, calc(100vh - 410px))); }
+  .slide .pg-wrap { --pg-h: min(420px, max(300px, calc(100vh - 410px))); }
+}
