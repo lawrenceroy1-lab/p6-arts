@@ -231,7 +231,7 @@ const Clay = (() => {
       ${knife(430, 110, -10)}${label(500, 190, "Plastic knife: trim", "มีดพลาสติก: ตัดแต่ง")}`, "step-art");
   }
   // test pictures
-  function headBody() { const c = "#9B59B6"; return Art.svg(360, 200, `<rect width="360" height="200" rx="14" fill="#FFF8E1"/>${ball(95, 100, 45, c)}${ball(95, 50, 15, "#2C3E8F")}${dot(80, 95)}${dot(110, 95)}${oval(255, 115, 38, 48, c)}${saus(240, 150, 236, 185, 22, c)}${saus(270, 150, 274, 185, 22, c)}${tooth(255, 70, 255, 40)}`, "step-art"); }
+  function headBody() { const c = "#9B59B6"; return Art.svg(360, 200, `<rect width="360" height="200" rx="14" fill="#FFF8E1"/>${ball(95, 100, 45, c)}${ball(95, 50, 15, "#2C3E8F")}${dot(80, 95)}${dot(110, 95)}${oval(255, 115, 38, 48, c)}${saus(240, 150, 236, 185, 22, c)}${saus(270, 150, 274, 185, 22, c)}`, "step-art"); }
 
   const P = { elephant: [elephant, 6], hippo: [hippo, 4], doll: [doll, 4], bun: [bun, 4], tank: [tank, 4], vase: [vase, 4], relief: [relief, 3] };
   return {

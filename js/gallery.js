@@ -28,8 +28,23 @@ const Gallery = (() => {
     });
     tiles.forEach((t, j) => { t.classList.toggle("on", j === k); t.setAttribute("aria-pressed", j === k ? "true" : "false"); });
     const c = g.querySelector(".pg-count"); if (c) c.textContent = `${k + 1} of ${n}`;
-    const t = tiles[k]; if (t && t.scrollIntoView) t.scrollIntoView({ block: "nearest", inline: "nearest" });
+    const t = tiles[k], strip = g.querySelector(".pg-strip");
+    if (t && strip) {
+      const r = t.getBoundingClientRect(), sr = strip.getBoundingClientRect();
+      const dx = r.left < sr.left ? r.left - sr.left : Math.max(0, r.right - sr.right);
+      const dy = r.top < sr.top ? r.top - sr.top : Math.max(0, r.bottom - sr.bottom);
+      if (dx || dy) strip.scrollBy({ left: dx, top: dy, behavior: "auto" });
+    }
     g.dataset.k = k;
+    // On narrow pages the thumbnail click may itself scroll the viewport.
+    // Bring the selected picture below the fixed header, not behind it.
+    const stage = g.querySelector(".pg-stage");
+    if (stage) {
+      const sr = stage.getBoundingClientRect();
+      const top = (document.querySelector(".topbar")?.getBoundingClientRect().bottom || 0) + 8;
+      if (sr.top < top || sr.bottom > innerHeight - 8)
+        window.scrollBy({ top: sr.top - top, behavior: "auto" });
+    }
   }
   document.addEventListener("click", (e) => {
     const t = e.target.closest && e.target.closest(".pg-tile"); if (!t) return;
@@ -41,7 +56,7 @@ const Gallery = (() => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft" && e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
     const g = t.closest("[data-pg]"), d = (e.key === "ArrowRight" || e.key === "ArrowDown") ? 1 : -1;
     e.preventDefault(); e.stopPropagation(); show(g, (+g.dataset.k || 0) + d);
-    const nt = g.querySelector(".pg-tile.on"); if (nt) nt.focus();
+    const nt = g.querySelector(".pg-tile.on"); if (nt) nt.focus({ preventScroll: true });
   }, true);
   let sx = null, sy = null, sg = null;
   document.addEventListener("pointerdown", (e) => {

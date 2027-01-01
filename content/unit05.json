@@ -345,7 +345,7 @@
    ],
    "pics": [
     {
-     "img": "img/unit5/birds-eye.svg"
+     "img": "img/unit5/birds-eye-question.svg"
     }
    ],
    "vote": {
@@ -693,8 +693,8 @@
     {
      "img": "img/unit5/q-storyboards.svg",
      "cap": [
-      "Practice grid: picture A shows the correct order.",
-      "แบบฝึกหัด: ภาพ A แสดงลำดับที่ถูกต้อง"
+      "Practice grid: compare the four sequences.",
+      "แบบฝึกหัด: เปรียบเทียบลำดับทั้งสี่แบบ"
      ]
     }
    ],
