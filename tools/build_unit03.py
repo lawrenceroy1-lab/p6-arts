@@ -310,7 +310,7 @@ ACTIVITIES = [
                P("3D: a solid thing, like a pencil or a box.", "3 มิติ: ของที่เป็นก้อน เช่น ดินสอ หรือกล่อง"),
                P("Shade the 3D picture: light, medium, dark.", "แรเงาภาพ 3 มิติ: อ่อน กลาง เข้ม"),
                P("Write the titles.", "เขียนชื่อภาพ")],
-     "example": [pic("t1d", cap=P("2D: a sheet of paper", "2 มิติ: กระดาษหนึ่งแผ่น")), pic("matPencil", cap=P("3D: a pencil", "3 มิติ: ดินสอ"))],
+     "example": [pic("t1d", cap=P("2D: a sheet of paper", "2 มิติ: กระดาษหนึ่งแผ่น")), pic("matPencil", "p56-shaded-pencil-example.webp", cap=P("3D: a pencil", "3 มิติ: ดินสอ"))],
      "answer": P("Book example: 2D = a single sheet of paper. 3D = a pencil.", "ตัวอย่างในหนังสือ: 2 มิติ = กระดาษหนึ่งแผ่น 3 มิติ = ดินสอ"),
      "scoring": P("20 marks: 10 for each picture.", "20 คะแนน: ภาพละ 10 คะแนน")},
     {"num": 3, "page": 56, "marks": 20, "kind": "draw", "guide": "ball",

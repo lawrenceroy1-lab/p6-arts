@@ -486,7 +486,7 @@ function Activities(start) {
         <div>${a.order.map((j, k) => `<div class="mb-item"><span class="no let">${L[k]}</span>${matchPic(a.pairs[j][1], `Parts ${L[k]}`)}</div>`).join("")}</div></div>
         ${shown ? `<p class="answer-box">✅ ${a.pairs.map((_, k) => `${k + 1} → ${L[a.order.indexOf(k)]}`).join(" · ")}</p>` : ""}`;
     }
-    if (a.example) body += `<h3 style="margin-top:14px">💡 Ideas<span class="th">ตัวอย่างไอเดีย</span></h3><div class="pics n${Math.min(a.example.length, 3)}">${a.example.map((p, j) => pic(p, "", j === 0)).join("")}</div>`;
+    if (a.example) body += `<h3 style="margin-top:14px">💡 Ideas<span class="th">ตัวอย่างไอเดีย</span></h3><div class="pics n${Math.min(a.example.length, 3)}">${a.example.map((p, j) => pic(p, "", j === 0 || p.img === "img/unit3/p56-shaded-pencil-example.webp")).join("")}</div>`;
     const rub = a.rubric ? `<div class="rub-wrap"><table class="rub"><tr><th>${B(D.rubric.title)}</th>${D.rubric.cols.map(c => `<th>${B(c)}</th>`).join("")}</tr>
       ${D.rubric.rows.map((r, k) => `<tr><td>${k + 1}. ${B(r)}</td><td></td><td></td><td></td><td></td></tr>`).join("")}</table>
       <table class="rub" style="margin-top:8px"><tr><th>Score<span class="th">คะแนน</span></th><th>Quality<span class="th">คุณภาพ</span></th><th>Result<span class="th">ผล</span></th></tr>
