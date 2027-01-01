@@ -353,7 +353,7 @@ const Art = (() => {
     // Unit 4 clay pictures (drawn in js/clay.js). crop() shows only part of a step picture.
     clayFinal: g => typeof Clay !== "undefined" ? crop(Clay.draw(g, Clay.count(g)), "272 20 368 330") : "",
     clayParts: g => typeof Clay !== "undefined" ? crop(Clay.draw(g, 2), "16 48 208 268") : "",
-    clayBottle: () => typeof Clay !== "undefined" ? crop(Clay.draw("vase", 1), "272 20 368 330") : "",
+    clayBottle: () => '<img class="clay-bottle lesson-image" src="img/unit4/bottle-p78-verified.webp" alt="Two pictures of the same bottle before and after a clay change" width="1280" height="853" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">',
     clayShapes: () => typeof Clay !== "undefined" ? Clay.shapes() : "",
     clayAdd: () => typeof Clay !== "undefined" ? Clay.addReduce("add") : "",
     clayReduce: () => '<img class="clay-scrape lesson-image" src="img/unit4/source-verified-clay-scrape-p79.webp" alt="Clay block with modelling tool and thin shavings" width="1152" height="768" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">',

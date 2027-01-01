@@ -947,17 +947,7 @@
     ]
    ],
    "parts": "img/unit4/parts/bun-chart.webp",
-   "alts": {
-    "5": [
-     "img/unit4/bun-1.jpg"
-    ],
-    "7": [
-     "img/unit4/bun-2.jpg"
-    ],
-    "8": [
-     "img/unit4/bun-3.jpg"
-    ]
-   }
+   "alts": {}
   },
   {
    "id": "tank",
@@ -2120,7 +2110,7 @@
      "Which technique is in this picture?",
      "ภาพนี้ใช้เทคนิคใด"
     ],
-    "img": "img/unit4/bottle-p78-verified.webp",
+    "fig": "clayBottle",
     "options": [
      [
       "Adding technique",

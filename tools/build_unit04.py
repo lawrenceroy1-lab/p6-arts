@@ -212,7 +212,7 @@ TEST = [
     {"page": 78, "q": P("Which one makes 3D art?", "ข้อใดใช้สร้างงานศิลปะ 3 มิติ"),
      "options": [P("Drawing", "การวาด"), P("Printing", "การพิมพ์ภาพ"), P("Painting", "การระบายสี"), P("Sculpting", "การปั้น")], "answer": 3,
      "why": P("A sculpture is 3D.", "งานปั้นเป็น 3 มิติ")},
-    {"page": 78, "q": P("Which technique is in this picture?", "ภาพนี้ใช้เทคนิคใด"), "img": "img/unit4/bottle-p78-verified.webp",
+    {"page": 78, "q": P("Which technique is in this picture?", "ภาพนี้ใช้เทคนิคใด"), "fig": "clayBottle",
      "options": [P("Adding technique", "เทคนิคการเพิ่ม"), P("Reducing technique", "เทคนิคการลด"), P("Symmetry", "ความสมมาตร"), P("Balancing", "ความสมดุล")], "answer": 0,
      "why": P("Clay is added to cover the bottle.", "เพิ่มดินหุ้มขวด")},
     {"page": 79, "q": P("Which technique does the picture show?", "ภาพแสดงเทคนิคใด"), "fig": "clayReduce",
