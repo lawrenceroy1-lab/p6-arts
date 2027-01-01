@@ -558,11 +558,7 @@
      "A = ชู 1 นิ้ว · B = ชู 2 นิ้ว"
     ]
    ],
-   "pics": [
-    {
-     "fig": "clayAdd"
-    }
-   ],
+   "pics": [],
    "vote": {
     "options": [
      [
@@ -2153,7 +2149,7 @@
      "Which technique does the picture show?",
      "ภาพแสดงเทคนิคใด"
     ],
-    "fig": "clayReduce",
+    "img": "img/unit4/source-verified-clay-scrape-p79.webp",
     "options": [
      [
       "Attaching",

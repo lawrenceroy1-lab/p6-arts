@@ -250,6 +250,7 @@ table.rub td:first-child { text-align: left; font-weight: 800; }
 .quiz-top { display: flex; justify-content: space-between; font-weight: 900; color: var(--title); }
 .quiz-q { border: 4px solid var(--question); border-radius: var(--radius); padding: 14px; text-align: center; font-weight: 900; font-size: 1.2em; margin: 10px 0; }
 .quiz-q svg { max-width: 260px; display: block; margin: 6px auto; height: auto; }
+.quiz-q img.clay-head-body { width: 100%; max-width: 260px !important; }
 .timebar { height: 14px; background: var(--line); border-radius: 99px; overflow: hidden; }
 .timebar > div { height: 100%; background: var(--question); transition: width .1s linear; }
 .feedback { text-align: center; font-weight: 900; font-size: 1.3em; margin: 10px 0; }

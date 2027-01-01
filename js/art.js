@@ -357,7 +357,7 @@ const Art = (() => {
     clayShapes: () => typeof Clay !== "undefined" ? Clay.shapes() : "",
     clayAdd: () => typeof Clay !== "undefined" ? Clay.addReduce("add") : "",
     clayReduce: () => typeof Clay !== "undefined" ? Clay.addReduce("reduce") : "",
-    clayHeadBody: () => typeof Clay !== "undefined" ? Clay.headBody() : "",
+    clayHeadBody: () => '<img class="clay-head-body lesson-image" src="img/unit4/source-verified-clay-p79.webp" alt="Two separate clay parts, a head and a body" width="1152" height="768" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">',
     clayTools: () => typeof Clay !== "undefined" ? Clay.tools() : "",
     matClay: () => svg(260, 120, ["#E53935", "#FB8C00", "#FDD835", "#43A047", "#1E88E5", "#8E24AA"].map((c, k) => `<rect x="${28 + k * 35}" y="30" width="28" height="70" rx="8" fill="${c}" stroke="${INK}" stroke-width="1.5"/><rect x="${32 + k * 35}" y="36" width="6" height="56" rx="3" fill="#fff" opacity=".35"/>`).join("")),
     matToothpicks: () => svg(200, 110, [0, 1, 2, 3].map(k => `<line x1="${50 + k * 8}" y1="90" x2="${110 + k * 14}" y2="20" stroke="#C9A36A" stroke-width="5" stroke-linecap="round"/>`).join("")),
