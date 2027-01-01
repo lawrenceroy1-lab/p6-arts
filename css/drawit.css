@@ -87,3 +87,18 @@ body.no-th .th { display: none; }
 .dw-sbimg{flex:0 0 auto;display:block;width:120px;border-radius:10px;overflow:hidden;border:2px solid var(--line,#dfe3ea);background:#fff}
 .dw-sbimg img{display:block;width:100%;height:auto}
 @media (max-width:600px){.dw-sbimg{width:84px}}
+
+/* Look closely at the stage without opening a second tab. Keep the picture
+   and instructions beside one another on a laptop, stacked on a phone. */
+.dw-sample img { max-height: min(500px, 60vh); object-fit: contain; }
+.dw-sbimg { position: relative; width: min(180px, 28vw); min-width: 108px; }
+.dw-sbimg img { max-height: 210px; object-fit: contain; }
+.dw-sbzoom { position:absolute; right:4px; bottom:4px; border-radius:8px; background:#fff; color:var(--title); padding:2px 5px; font-size:14px; box-shadow:0 1px 4px #0002; }
+.dw-stepbar { scroll-margin-top: 76px; }
+@media (max-width:600px) {
+  .dw-stepbar { display:grid; grid-template-columns: 46px minmax(0,1fr) 46px; gap:8px; scroll-margin-top:112px; }
+  .dw-sbimg { grid-column:2; grid-row:1; width:min(100%,160px); min-width:0; justify-self:center; }
+  .dw-sbimg img { max-height:160px; }
+  .dw-sbtext { grid-column:1 / -1; grid-row:2; }
+  .dw-sb:last-child { grid-column:3; grid-row:1; }
+}

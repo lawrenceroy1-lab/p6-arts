@@ -247,11 +247,11 @@
     function paintSteps() {
       document.querySelectorAll("#dwSteps li").forEach(li => { const i = +li.dataset.k; li.className = i === k ? "on" : i < k ? "done" : ""; });
       $("dwStepbar").innerHTML = steps.length ? `<button type="button" class="dw-sb" id="dwSbBack" ${k === 0 ? "disabled" : ""} aria-label="Step back">◀</button>
-        ${si[k] ? `<a class="dw-sbimg" href="${ESC(si[k])}" target="_blank" rel="noopener" title="Open big"><img src="${ESC(si[k])}" alt=""></a>` : ""}<div class="dw-sbtext"><b>${B(`Step ${k + 1} of ${steps.length}`, `ขั้นที่ ${k + 1} จาก ${steps.length}`)}</b> ${BL(steps[k])}</div>
+        ${si[k] ? `<a class="dw-sbimg" href="${ESC(si[k])}" target="_blank" rel="noopener" title="Open big / ดูภาพใหญ่" aria-label="Open step picture big / ดูภาพขั้นตอนขนาดใหญ่"><img src="${ESC(si[k])}" alt=""><span class="dw-sbzoom" aria-hidden="true">🔍</span></a>` : ""}<div class="dw-sbtext"><b>${B(`Step ${k + 1} of ${steps.length}`, `ขั้นที่ ${k + 1} จาก ${steps.length}`)}</b> ${BL(steps[k])}</div>
         <button type="button" class="dw-sb" id="dwSbNext" ${k === steps.length - 1 ? "disabled" : ""} aria-label="Next step">▶</button>` : "";
       if ($("dwSbBack")) { $("dwSbBack").onclick = () => { k--; paintSteps(); }; $("dwSbNext").onclick = () => { k++; paintSteps(); }; }
     }
-    document.querySelectorAll("#dwSteps li button").forEach(b => b.onclick = () => { k = +b.parentElement.dataset.k; paintSteps(); });
+    document.querySelectorAll("#dwSteps li button").forEach(b => b.onclick = () => { k = +b.parentElement.dataset.k; paintSteps(); $("dwStepbar").scrollIntoView({block:"start",behavior:"instant"}); });
     paintSteps();
     // the pad
     const key = workKey(t);
