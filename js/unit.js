@@ -303,7 +303,7 @@ const header = (t, extra) => `<div class="panel-title"><h2>${t}</h2>${extra || "
 function Need() {
   setHash(0);
   const m = D.materials, r = m.recommend;
-  const materialPhoto = { matSharpener: "img/materials/sharpener.webp", matTissue: "img/materials/tissue-cloth.webp", matBoard: "img/materials/plastic-folder.webp" };
+  const materialPhoto = { matSharpener: "img/materials/sharpener.webp", matTissue: "img/materials/tissue-cloth.webp", matBoard: "img/materials/plastic-folder.webp", matBook: "img/materials/arts-book.webp", matPencil: "img/materials/pencil-2b.webp", matEraser: "img/materials/eraser.webp", matColourPencils: "img/materials/colour-pencils.webp", matToothpicks: "img/materials/toothpicks.webp", matClay: "img/materials/modelling-clay.webp" };
   const card = x => `<div class="mat">${materialPhoto[x.fig] ? assetImage(materialPhoto[x.fig], plain(x.name), true, "material-photo") : Art.fig(x.fig)}<h3>${B(x.name)}</h3>${x.note ? `<p>${B(x.note)}</p>` : ""}</div>`;
   view().innerHTML = `<div class="panel">${header(`🎒 What you need<span class="th">สิ่งที่ต้องใช้</span>`)}
     <p style="font-weight:800">${B(m.intro)}</p>
@@ -311,7 +311,7 @@ function Need() {
     <div class="mat-grid">${m.must.map(card).join("")}</div>
     <h3 class="section-h">${B(m.recTitle)}</h3>
     <div class="rec">
-      <div class="mat best"><span class="star">⭐ Recommended · แนะนำ</span>${Art.fig(r.fig)}<h3>${B(r.name)}</h3></div>
+      <div class="mat best"><span class="star">⭐ Recommended · แนะนำ</span>${materialPhoto[r.fig] ? assetImage(materialPhoto[r.fig], plain(r.name), true, "material-photo") : Art.fig(r.fig)}<h3>${B(r.name)}</h3></div>
       <div class="rec-why"><h3>Why?<span class="th">ทำไม</span></h3><ul>${r.why.map(w => `<li>${B(w)}</li>`).join("")}</ul></div>
     </div>
     ${pic(r.example, "", true)}
