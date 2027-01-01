@@ -195,10 +195,10 @@
   // ---------- one unit: the list of tasks + the task ----------
   let tIdx = 0, pad = null, saveTimer = null, doneSet = new Set();
   function workKey(t) { const w = who(); return `${SITE}|${UNIT}|${t.id}|${w ? w.name : "guest"}`; }
-  function renderUnit() {
+  function renderUnit(fromLink = false) {
     const U0 = DATA.units[UNIT];
     if (!U0) { $("unitTitle").innerHTML = B("No drawings for this unit yet.", "หน่วยนี้ยังไม่มีงานวาด"); backBars(""); return; }
-    const h = location.hash.match(/t=(\d+)/); if (h && U0.tasks[+h[1] - 1]) tIdx = +h[1] - 1;
+    const h = location.hash.match(/t=(\d+)/); if (fromLink && h && U0.tasks[+h[1] - 1]) tIdx = +h[1] - 1;
     document.title = `Draw it: ${unitName(UNIT)} | T. Roy`;
     backBars(UNIT);
     $("unitTitle").innerHTML = `<h1>🎨 ${B("Draw it", "วาดภาพ")}</h1><p class="dw-sub">${unitName(UNIT)}: ${BL(U0.title)}</p>`;
@@ -362,7 +362,7 @@
       DATA = d;
       if (MY) return renderMy();
       if (!UNIT) return renderAll();
-      allRows("saved").then(rows => { const w = who(); rows.forEach(r => { if (r.site === SITE && r.unit === UNIT && (!w || r.name === w.name)) doneSet.add(r.task); }); }).catch(() => {}).then(renderUnit);
+      allRows("saved").then(rows => { const w = who(); rows.forEach(r => { if (r.site === SITE && r.unit === UNIT && (!w || r.name === w.name)) doneSet.add(r.task); }); }).catch(() => {}).then(() => renderUnit(true));
     })
     .catch(() => { $("unitTitle").textContent = "Could not load the drawings. Please check your internet and refresh the page 🙂"; });
   if (typeof askName === "function") askName(false);
