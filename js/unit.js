@@ -250,6 +250,29 @@ function scrollToStoryboard() {
     window.scrollTo({top, behavior:"auto"});
   }
 }
+// Only the newly source-matched Arts pictures: align the visible question or exercise.
+// Do not move the page on answer selection and do not affect any test/game result.
+function alignSourceArt() {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const v = view(), choices = v.querySelector('.opts:has(.p59-choice)');
+    const toy = v.querySelector('.q-fig .clay-tank-source, .quiz-q .clay-tank-source');
+    const puppy = v.querySelector('.sort-item .p59-choice');
+    const block = choices || toy?.closest('.q-fig, .quiz-q') || puppy?.closest('.sort-pool');
+    if (!block) return;
+    const sticky = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 0;
+    const target = puppy ? puppy.closest('.sort-item') : block;
+    const visual = target.getBoundingClientRect();
+    const start = block.getBoundingClientRect();
+    if (start.top >= sticky + 8 && visual.bottom <= innerHeight - 8) return;
+    const question = puppy ? null : v.querySelector('.q-text');
+    const qtop = question?.getBoundingClientRect().top;
+    // Keep the prompt too when it and the picture fit together. In a long multi-item
+    // activity, show the beginning of the grid and the fourth picture, not a cropped card.
+    const leading = qtop != null && visual.bottom - qtop <= innerHeight - sticky - 24 ? qtop : start.top;
+    const top = Math.max(0, scrollY + leading - sticky - 12);
+    window.scrollTo({top, behavior:"auto"});
+  }));
+}
 function renderBookBar() {
   let bar = document.getElementById("bookBar");
   if (!bar) { bar = document.createElement("div"); bar.id = "bookBar"; bar.className = "no-print"; view().parentNode.insertBefore(bar, view()); }
@@ -272,6 +295,7 @@ function go(i) {
   if (window.DrawPad) DrawPad.clear();
   ({ need: Need, words: Words, lessons: Lessons, draw: DrawAlong, acts: Activities, test: TestReview, games: Games })[tab](i || 0);
   renderBookBar();
+  alignSourceArt();
 }
 const header = (t, extra) => `<div class="panel-title"><h2>${t}</h2>${extra || ""}</div>`;
 
@@ -488,9 +512,9 @@ function Activities(start) {
     on("toGuide", () => { tab = "draw"; renderTabs(); go(D.guides.findIndex(g => g.id === a.guide)); });
     on("ap", () => move(-1));
     on("an", () => { if (i === A.length - 1) { tab = "test"; renderTabs(); go(0); } else move(1); });
-    onJump(k => { i = k; shown = false; picks = {}; draw(); });
+    onJump(k => { i = k; shown = false; picks = {}; draw(); alignSourceArt(); });
   }
-  function move(d) { const n = i + d; if (n < 0 || n >= A.length) return; i = n; shown = false; picks = {}; draw(); }
+  function move(d) { const n = i + d; if (n < 0 || n >= A.length) return; i = n; shown = false; picks = {}; draw(); alignSourceArt(); }
   keyNav = move;
   draw();
 }
@@ -522,9 +546,9 @@ function TestReview(start) {
     on("ans", () => { shown = !shown; draw(); });
     on("tp", () => move(-1));
     on("tn", () => { if (i === Q.length - 1) { tab = "games"; renderTabs(); go(0); } else move(1); });
-    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); else if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); });
+    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); else if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); alignSourceArt(); });
   }
-  function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); }
+  function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); alignSourceArt(); }
   keyNav = move;
   draw();
 }
@@ -611,6 +635,7 @@ function Quiz(box) {
       <div class="timebar"><div id="tb" style="width:100%"></div></div>
       <div class="quiz-q">${B(q.q)}${q.fig ? Art.fig(q.fig) : ""}</div>
       <div class="opts">${q.opts.map((o, k) => `<button class="opt c${k}" data-k="${k}"><span class="let">${SH[k]}</span><span>${B(o.o)}</span></button>`).join("")}</div><div id="fb"></div></div>`;
+    alignSourceArt();
     timer = setInterval(() => {
       const el = (Date.now() - t0) / 1000;
       document.getElementById("tb").style.width = Math.max(0, 100 - el / LIMIT * 100) + "%";
@@ -655,6 +680,7 @@ function Battle(box) {
       <div class="btnrow">${shown ? `<button class="bigbtn grey" id="bn">Nobody ➡<span class="th">ไม่มีทีมไหนถูก</span></button>` : `<button class="bigbtn orange" id="br">👀 Show answer<span class="th">ดูคำตอบ</span></button>`}
       <button class="bigbtn dark" id="be">End 🏁<span class="th">จบเกม</span></button></div></div>`;
     const next = () => { i++; shown = false; i < qs.length ? draw() : end(); };
+    if (!shown) alignSourceArt();
     on("br", () => { shown = true; draw(); }); on("bn", next); on("be", end);
     box.querySelectorAll(".team").forEach((t, k) => t.onclick = () => { scores[k]++; next(); });   // tap anywhere on a team panel = +1 point
   }

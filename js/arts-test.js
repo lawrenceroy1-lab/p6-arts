@@ -79,7 +79,7 @@ function ArtAssessment() {
     stop();owner=s;mode=which;finished=false;runId=newId();
     items=shuffle(pool).slice(0,which==="test"?15:10).map(make);
     answers=new Array(items.length).fill(null);checked=new Array(items.length).fill(false);revealed=new Array(items.length).fill(false);flagged=new Array(items.length).fill(false);
-    i=0;started=Date.now();deadline=started+items.length*60000;persist("active",true);draw();timer=setInterval(tick,1000);
+    i=0;started=Date.now();deadline=started+items.length*60000;persist("active",true);draw();alignSourceArt();timer=setInterval(tick,1000);
   }
   function tick(){
     if(finished||!guarded()||mode!=="test")return;
@@ -110,7 +110,7 @@ function ArtAssessment() {
       if(!(missing||count)||confirm(missing+" unanswered, "+count+" flagged. Finish now? / ยังไม่ได้ตอบ "+missing+" ข้อ ทำเครื่องหมาย "+count+" ข้อ ต้องการส่งตอนนี้ไหม"))finish();});
     if(!practice)tick();
   }
-  function goQuestion(k){if(!guarded()||k<0||k>=items.length)return;i=k;persist();draw();if(items[i].img==="img/unit5/q-storyboards.svg")requestAnimationFrame(scrollToStoryboard);}
+  function goQuestion(k){if(!guarded()||k<0||k>=items.length)return;i=k;persist();draw();if(items[i].img==="img/unit5/q-storyboards.svg")requestAnimationFrame(scrollToStoryboard);alignSourceArt();}
   function finish(){
     if(finished||!items.length||!guarded())return;finished=true;stop();
     // Mark the same local run submitted before queuing its result, so refresh and another tab
