@@ -105,7 +105,7 @@ slide(85, "look", P("Draw with confidence", "วาดอย่างมั่�
 slide(86, "look", P("Picture diagram", "ภาพแผนภาพ"),
       [P("A picture that tells a story or shows information.", "ภาพที่เล่าเรื่องหรือแสดงข้อมูล"),
        P("Clear pictures need no words!", "ถ้าภาพชัดเจน ไม่ต้องใช้คำเลย")],
-      [pic("storyboard.svg")], lesson=P("Lesson 2: Picture diagrams and diagrams", "บทที่ 2: ภาพแผนภาพและแผนผัง"))
+      [pic("tortoise-hare-p86-verified.webp")], lesson=P("Lesson 2: Picture diagrams and diagrams", "บทที่ 2: ภาพแผนภาพและแผนผัง"))
 slide(87, "point", P("The rabbit's happy house", "บ้านแสนสุขของกระต่าย"),
       [P("Bedroom · Pantry · Dining room · Living room · Toilet", "ห้องนอน · ห้องเก็บอาหาร · ห้องรับประทานอาหาร · ห้องนั่งเล่น · ห้องน้ำ"),
        P("A key (a list of names) makes it less complicated.", "คำอธิบายสัญลักษณ์ (รายชื่อ) ช่วยให้ดูไม่ซับซ้อน")],
@@ -113,8 +113,8 @@ slide(87, "point", P("The rabbit's happy house", "บ้านแสนสุข
 slide(88, "look", P("Show the parts", "แสดงส่วนประกอบ"),
       [P("This picture diagram shows what we need for a cake.", "ภาพแผนภาพนี้แสดงสิ่งที่ต้องใช้ทำเค้ก"),
        P("Easy to understand!", "เข้าใจง่าย")],
-      [pic("cake.svg")])
-slide(88, "vote", P("Show each part of a food. Which one?", "แสดงแต่ละส่วนของอาหาร ใช้อะไร"), [AB], [pic("cake.svg")],
+      [pic("cake-p88-verified.webp")])
+slide(88, "vote", P("Show each part of a food. Which one?", "แสดงแต่ละส่วนของอาหาร ใช้อะไร"), [AB], [pic("cake-p88-verified.webp")],
       vote={"options": [P("A. A map", "A. แผนที่"), P("B. A picture diagram", "B. ภาพแผนภาพ")], "answer": 1,
             "why": P("A picture diagram shows each part clearly.", "ภาพแผนภาพแสดงแต่ละส่วนได้ชัดเจน")})
 slide(89, "look", P("Diagram", "แผนผัง"),
@@ -132,7 +132,7 @@ slide(90, "vote", P("Why do we draw a diagram?", "เราวาดแผนผ
 slide(91, "look", P("Illustration", "ภาพประกอบ"),
       [P("A picture that tells a story.", "ภาพที่เล่าเรื่อง"), P("It helps readers understand.", "ช่วยให้ผู้อ่านเข้าใจ"),
        P("It makes the story more interesting.", "ทำให้เรื่องน่าสนใจขึ้น")],
-      [pic("story-4.svg")], lesson=P("Lesson 3: Illustrations", "บทที่ 3: ภาพประกอบ"))
+      [pic("growing-plants-p91-verified.webp")], lesson=P("Lesson 3: Illustrations", "บทที่ 3: ภาพประกอบ"))
 slide(91, "point", P("Steps in pictures", "ขั้นตอนเป็นภาพ"),
       [P("Plant a tree to fight global warming:", "ปลูกต้นไม้ลดโลกร้อน:"),
        P("1 Dig · 2 Plant · 3 Water · 4 Care and fertiliser", "1 ขุด · 2 ปลูก · 3 รดน้ำ · 4 ดูแลและใส่ปุ๋ย")],
@@ -161,8 +161,8 @@ GUIDES = [
                P("Write the room names. Colour each room. Give your house a name.", "เขียนชื่อห้อง ระบายสีแต่ละห้อง ตั้งชื่อบ้าน")],
      "check": [P("Seen from above (bird's eye view)", "มองจากด้านบน (มุมมองแบบตานก)"), P("Every room has a name", "ทุกห้องมีชื่อ"), P("Bright colours", "สีสดใส")]},
     {"id": "story", "page": 95, "title": P("The little worm (story pictures)", "หนอนน้อยย้ายบ้าน (ภาพประกอบเรื่อง)"),
-     "imgs": [f"img/unit5/story-{k}.svg" for k in (1, 2, 3, 4)],
-     "goal": pic("story-4.svg", P("We draw this!", "เราจะวาดภาพนี้")),
+     "imgs": ["img/unit5/story-1.svg"] + [f"img/unit5/story-{k}-verified.webp" for k in (2, 3, 4)],
+     "goal": pic("story-4-verified.webp", P("We draw this!", "เราจะวาดภาพนี้")),
      "names": [P("4 boxes", "4 ช่อง"), P("The start", "ตอนต้น"), P("The middle and the end", "ตอนกลางและตอนจบ"), P("Colour", "ลงสี")],
      "steps": [P("Draw 4 boxes. Number them 1 to 4.", "วาดกรอบ 4 ช่อง ใส่เลข 1 ถึง 4"),
                P("Box 1: the little worm and his mother are hot. Box 2: the rabbit's warren.", "ช่อง 1: หนอนน้อยกับแม่ร้อนมาก ช่อง 2: โพรงกระต่าย"),

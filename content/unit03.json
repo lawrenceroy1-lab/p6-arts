@@ -417,10 +417,10 @@
    "pics": [
     {
      "fig": "sphere:top",
-     "img": "img/unit3/slide-light-sides.jpg",
+     "img": "img/unit3/light-directions-p48-verified.webp",
      "cap": [
-      "Top · Left · Right · Below · Front · Behind",
-      "บน · ซ้าย · ขวา · ล่าง · หน้า · หลัง"
+      "Top · Left · Right · Below · Behind · Front",
+      "บน · ซ้าย · ขวา · ล่าง · หลัง · หน้า"
      ]
     }
    ]

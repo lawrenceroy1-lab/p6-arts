@@ -134,7 +134,7 @@ slide(48, "vote", P("Light from the right. Bright side?", "แสงมาจา
             "why": P("Point to the bright side.", "ชี้ด้านที่สว่าง")})
 slide(48, "point", P("Light can come from many sides", "แสงมาจากหลายทิศทาง"),
       [P("Point to the brightest spot.", "ชี้จุดที่สว่างที่สุด")],
-      [pic("sphere:top", "slide-light-sides.jpg", P("Top · Left · Right · Below · Front · Behind", "บน · ซ้าย · ขวา · ล่าง · หน้า · หลัง"))])
+      [pic("sphere:top", "light-directions-p48-verified.webp", P("Top · Left · Right · Below · Behind · Front", "บน · ซ้าย · ขวา · ล่าง · หลัง · หน้า"))])
 slide(49, "pencil", P("Three tones with lines", "น้ำหนักเส้นสามระดับ"),
       [P("Lines closer together look darker.", "เส้นยิ่งชิดกัน ยิ่งดูเข้ม")],
       [pic("hatch3", "slide-three-tones.jpg", P("Light · Medium · Dark", "อ่อน · กลาง · เข้ม"))])
