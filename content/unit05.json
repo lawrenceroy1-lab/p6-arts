@@ -229,7 +229,11 @@
    ],
    "pics": [
     {
-     "img": "img/unit5/storyboard.svg"
+     "img": "img/unit5/p82-content-map-verified.svg",
+     "cap": [
+      "Practice drawing things · Picture diagram · Diagram · Illustration",
+      "ฝึกวาดสิ่งต่าง ๆ · ภาพแผนภาพ · แผนผัง · ภาพประกอบ"
+     ]
     }
    ],
    "lesson": [
@@ -1401,8 +1405,8 @@
    {
     "page": 101,
     "q": [
-     "Which storyboard shows the story in the right order?",
-     "สตอรีบอร์ดใดเรียงเรื่องตามลำดับที่ถูกต้อง"
+     "Which storyboard shows the correct arrangement for the story?",
+     "สตอรีบอร์ดใดจัดลำดับเรื่องได้ถูกต้อง"
     ],
     "img": "img/unit5/q-storyboards.svg",
     "options": [
@@ -1425,8 +1429,8 @@
     ],
     "answer": 0,
     "why": [
-     "Seed, small plant, bigger plant, big tree.",
-     "เมล็ด ต้นอ่อน ต้นที่โตขึ้น ต้นไม้ใหญ่"
+     "Dig the hole, place the sapling and cover its roots with soil, water it, then imagine the mature tree.",
+     "ขุดหลุม วางต้นกล้าแล้วกลบดินให้คลุมราก รดน้ำ จากนั้นนึกภาพต้นไม้ที่โตเต็มที่"
     ]
    },
    {

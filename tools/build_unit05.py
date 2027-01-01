@@ -85,7 +85,7 @@ def slide(page, routine, title, lines, pics=(), vote=None, tip=None, lesson=None
 slide(82, "start", P("Meaning in pictures", "ความหมายในภาพ"),
       [P("Pictures can tell stories and share ideas.", "ภาพเล่าเรื่องและสื่อความคิดได้"),
        P("Picture diagrams · Diagrams · Illustrations", "ภาพแผนภาพ · แผนผัง · ภาพประกอบ")],
-      [pic("storyboard.svg")], lesson=P("Lesson 1: Draw simply", "บทที่ 1: วาดง่าย ๆ"))
+      [pic("p82-content-map-verified.svg", P("Practice drawing things · Picture diagram · Diagram · Illustration", "ฝึกวาดสิ่งต่าง ๆ · ภาพแผนภาพ · แผนผัง · ภาพประกอบ"))], lesson=P("Lesson 1: Draw simply", "บทที่ 1: วาดง่าย ๆ"))
 slide(82, "think", P("Which do you like best?", "ชอบอะไรมากที่สุด"),
       [P("Picture diagrams, diagrams or illustrations?", "ภาพแผนภาพ แผนผัง หรือภาพประกอบ"), P("Tell a friend why.", "บอกเพื่อนว่าเพราะอะไร")])
 slide(83, "look", P("Keep it simple", "วาดให้ง่าย"),
@@ -136,7 +136,8 @@ slide(91, "look", P("Illustration", "ภาพประกอบ"),
 slide(91, "point", P("Steps in pictures", "ขั้นตอนเป็นภาพ"),
       [P("Plant a tree to fight global warming:", "ปลูกต้นไม้ลดโลกร้อน:"),
        P("1 Dig · 2 Plant · 3 Water · 4 Care and fertiliser", "1 ขุด · 2 ปลูก · 3 รดน้ำ · 4 ดูแลและใส่ปุ๋ย")],
-      [pic("q-storyboards.svg")], tip=P("Picture A shows a tree growing in the right order.", "ภาพ A แสดงต้นไม้เติบโตตามลำดับที่ถูกต้อง"))
+      [pic("plant-a-tree-story.webp", P("Read from top left to bottom right: dig, plant, water and care.", "อ่านจากซ้ายบนไปขวาล่าง: ขุด ปลูก รดน้ำ และดูแล")), pic("q-storyboards.svg", P("Practice grid: compare the four sequences.", "แบบฝึกหัด: เปรียบเทียบลำดับทั้งสี่แบบ"))], tip=P("Try drawing the four steps yourself. Compare your drawing with the practice grid.", "ลองวาดทั้งสี่ขั้นตอนด้วยตนเอง แล้วเปรียบเทียบกับภาพในแบบฝึกหัด"))
+SLIDES[-1]["gallery"] = True
 slide(92, "think", P("Everyone thinks differently", "ทุกคนคิดไม่เหมือนกัน"),
       [P("Draw your ideas.", "วาดความคิดของเรา"), P("Then others understand them easily.", "แล้วคนอื่นจะเข้าใจได้ง่าย")])
 slide(93, "look", P("An illustrated story", "เรื่องเล่าที่มีภาพประกอบ"),
@@ -233,9 +234,9 @@ TEST = [
      "options": [P("The rabbit house has two rooms.", "บ้านกระต่ายมีสองห้อง"), P("The rabbit relaxes by listening to music.", "กระต่ายพักผ่อนด้วยการฟังเพลง"),
                  P("The rabbit likes to eat strawberries.", "กระต่ายชอบกินสตรอว์เบอร์รี"), P("The rabbit lives in the ground.", "กระต่ายอาศัยอยู่ใต้ดิน")], "answer": 3,
      "why": P("The whole house is under the ground.", "บ้านทั้งหลังอยู่ใต้ดิน")},
-    {"page": 101, "q": P("Which storyboard shows the story in the right order?", "สตอรีบอร์ดใดเรียงเรื่องตามลำดับที่ถูกต้อง"), "img": "img/unit5/q-storyboards.svg",
+    {"page": 101, "q": P("Which storyboard shows the correct arrangement for the story?", "สตอรีบอร์ดใดจัดลำดับเรื่องได้ถูกต้อง"), "img": "img/unit5/q-storyboards.svg",
      "options": [P("Picture A", "ภาพ A"), P("Picture B", "ภาพ B"), P("Picture C", "ภาพ C"), P("Picture D", "ภาพ D")], "answer": 0,
-     "why": P("Seed, small plant, bigger plant, big tree.", "เมล็ด ต้นอ่อน ต้นที่โตขึ้น ต้นไม้ใหญ่")},
+     "why": P("Dig the hole, place the sapling and cover its roots with soil, water it, then imagine the mature tree.", "ขุดหลุม วางต้นกล้าแล้วกลบดินให้คลุมราก รดน้ำ จากนั้นนึกภาพต้นไม้ที่โตเต็มที่")},
     {"page": 101, "q": P("Which one shows a view from above?", "ข้อใดแสดงมุมมองจากด้านบน"),
      "options": [P("A tortoise seen from the side", "เต่าที่มองจากด้านข้าง"), P("A boy seen from the front", "เด็กผู้ชายที่มองจากด้านหน้า"),
                  P("A rabbit seen from the top: head, ears and back", "กระต่ายที่มองจากด้านบน: หัว หู และหลัง"), P("A carrot lying on its side", "แครอทที่วางตะแคง")], "answer": 2,

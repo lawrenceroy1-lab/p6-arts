@@ -33,7 +33,7 @@ function assetImage(src, alt = "", main = false, cls = "") {
 function pic(p, cls, main = false, fallback = "") {
   if (!p) return "";
   const inner = p.img ? assetImage(p.img, p.cap ? p.cap[0] : fallback, main) : Art.fig(p.fig);
-  return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}</figure>`;
+  return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}${p.img === "img/unit5/q-storyboards.svg" ? `<a class="picture-zoom" href="img/unit5/q-storyboards.svg?v=20270102p101" target="_blank" rel="noopener">${B(["🔍 Open picture big", "ดูภาพใหญ่"])}</a>` : ""}</figure>`;
 }
 // A failed picture gets one automatic retry, then a visible retry control in
 // the reserved picture area. Thumbnails never contain a nested retry button.
@@ -239,6 +239,16 @@ function scrollToLesson() {
   }
   if (v.getBoundingClientRect().top < topbar || !unitWide.matches || heroClipped)
     window.scrollTo({ top: target, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+function scrollToStoryboard() {
+  const image = view().querySelector('.q-fig img[src*="q-storyboards.svg"]');
+  if (!image) return;
+  const header = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 0;
+  const rect = image.getBoundingClientRect();
+  if (rect.top < header + 8 || rect.bottom > innerHeight - 8) {
+    const top = Math.max(0, rect.top + scrollY - header - 16);
+    window.scrollTo({top, behavior:"auto"});
+  }
 }
 function renderBookBar() {
   let bar = document.getElementById("bookBar");
@@ -501,7 +511,7 @@ function TestReview(start) {
       <div class="q-head"><span>Question ${i + 1} · ข้อ ${i + 1}</span><span class="badge">📖 p.${q.page}</span></div>
       <div class="q-body">
         <div class="q-text">${B(q.q)}</div>
-        ${q.img ? `<div class="q-fig">${assetImage(q.img, "", true)}</div>` : q.fig ? `<div class="q-fig">${Art.fig(q.fig)}</div>` : ""}
+        ${q.img ? `<div class="q-fig">${assetImage(q.img, "", true)}${q.img === "img/unit5/q-storyboards.svg" ? `<a class="picture-zoom" href="img/unit5/q-storyboards.svg?v=20270102p101" target="_blank" rel="noopener">${B(["🔍 Open picture big", "ดูภาพใหญ่"])}</a>` : ""}</div>` : q.fig ? `<div class="q-fig">${Art.fig(q.fig)}</div>` : ""}
         <p class="small">Finger vote: a = 1 · b = 2 · c = 3 · d = 4 · ชูนิ้วเลือกคำตอบ</p>
         <div class="opts${optionPics ? " art-option-grid" : ""}">${q.options.map((o, k) => `<div class="opt ${isPic || optionPics ? "pic" : ""} c${k} ${shown ? (k === q.answer ? "right" : "dim") : ""}"><span class="let">${L[k]}</span><span style="flex:1">${optionPics ? assetImage(q.optionPics[k], "", true, "art-option-img") : ""}${opt(o)}</span></div>`).join("")}</div>
         <div class="btnrow"><button class="bigbtn ${shown ? "grey" : "green"}" id="ans">${shown ? `🙈 Hide answer<span class="th">ซ่อนคำตอบ</span>` : `👀 Show answer<span class="th">ดูคำตอบ</span>`}</button></div>
@@ -512,9 +522,9 @@ function TestReview(start) {
     on("ans", () => { shown = !shown; draw(); });
     on("tp", () => move(-1));
     on("tn", () => { if (i === Q.length - 1) { tab = "games"; renderTabs(); go(0); } else move(1); });
-    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); });
+    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); else if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); });
   }
-  function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); }
+  function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); }
   keyNav = move;
   draw();
 }
