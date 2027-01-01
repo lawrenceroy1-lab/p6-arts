@@ -557,3 +557,8 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .pg-slide figure:has(img[src*="img/unit4/parts/"]) > .picture-zoom { flex:0 0 auto; min-height:40px; width:auto; }
 .pg-slide figure:has(img[src*="img/unit4/parts/"]) > img { flex:1 1 auto; min-height:0; max-height:calc(100% - 86px)!important; }
 .pg-stage:has(.pg-slide:not([hidden]) img[src*="img/unit4/parts/"]) { min-height:330px; }
+
+/* Drawing time (p.114): compare the two existing example drawings side by side. */
+.slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"]) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; align-items:center; }
+.slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"]) > .pic { min-width:0; }
+.slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"]) > .pic > .lesson-image { display:block; width:100%; height:auto; max-height:min(36vh,280px); object-fit:contain; margin:auto; }

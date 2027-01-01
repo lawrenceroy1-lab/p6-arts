@@ -228,7 +228,7 @@ function scrollToLesson() {
   // sticky header if it is clipped. Keep the book navigation and full image.
   let heroClipped = false;
   if (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid, .match-book .book-match-photo")) {
-    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .slide .pics .clay-tools-visual, .activity-stimulus .lesson-image, .art-option-grid, .match-book .book-match-photo");
+    const hero = view().querySelector('.slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"])') || view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .slide .pics .clay-tools-visual, .activity-stimulus .lesson-image, .art-option-grid, .match-book .book-match-photo");
     if (hero) {
       const box = hero.getBoundingClientRect();
       heroClipped = !!box.height && (box.top < topbar + 10 || box.bottom > innerHeight - 12);
