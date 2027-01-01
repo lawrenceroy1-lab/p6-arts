@@ -141,7 +141,7 @@ function openRoute() {
   tab = TABS.some(t => t.id === h.get("t")) ? h.get("t") : "need";
   renderTabs();
   go(Math.max(0, Math.trunc(+h.get("i")) || 0));
-  if (!unitWide.matches && (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid"))) requestAnimationFrame(scrollToLesson);
+  if (!unitWide.matches && (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid, .match-book .book-match-photo"))) requestAnimationFrame(scrollToLesson);
 }
 window.addEventListener("hashchange", openRoute);
 window.onTeacherLogin = window.onPupilLogin = () => { if (D && tab === "test") { renderTabs(); go(0); } };
@@ -227,8 +227,8 @@ function scrollToLesson() {
   // On any short viewport, align the selected main visual beneath the
   // sticky header if it is clipped. Keep the book navigation and full image.
   let heroClipped = false;
-  if (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid")) {
-    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .activity-stimulus .lesson-image, .art-option-grid");
+  if (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid, .match-book .book-match-photo")) {
+    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .activity-stimulus .lesson-image, .art-option-grid, .match-book .book-match-photo");
     if (hero) {
       const box = hero.getBoundingClientRect();
       heroClipped = !!box.height && (box.top < topbar + 10 || box.bottom > innerHeight - 12);
@@ -447,8 +447,9 @@ function Activities(start) {
     }
     if (a.kind === "match") {
       const L = ["A", "B", "C", "D"];
-      body = `<div class="match-book"><div>${a.pairs.map((p, k) => `<div class="mb-item"><span class="no">${k + 1}</span>${Art.fig(p[0])}</div>`).join("")}</div>
-        <div>${a.order.map((j, k) => `<div class="mb-item"><span class="no let">${L[k]}</span>${Art.fig(a.pairs[j][1])}</div>`).join("")}</div></div>
+      const matchPic = (key, label) => a.imgs?.[key] ? assetImage(a.imgs[key], label, true, "book-match-photo") : Art.fig(key);
+      body = `<div class="match-book"><div>${a.pairs.map((p, k) => `<div class="mb-item"><span class="no">${k + 1}</span>${matchPic(p[0], `Sculpture ${k + 1}`)}</div>`).join("")}</div>
+        <div>${a.order.map((j, k) => `<div class="mb-item"><span class="no let">${L[k]}</span>${matchPic(a.pairs[j][1], `Parts ${L[k]}`)}</div>`).join("")}</div></div>
         ${shown ? `<p class="answer-box">✅ ${a.pairs.map((_, k) => `${k + 1} → ${L[a.order.indexOf(k)]}`).join(" · ")}</p>` : ""}`;
     }
     if (a.example) body += `<h3 style="margin-top:14px">💡 Ideas<span class="th">ตัวอย่างไอเดีย</span></h3><div class="pics n${Math.min(a.example.length, 3)}">${a.example.map((p, j) => pic(p, "", j === 0)).join("")}</div>`;
@@ -462,8 +463,9 @@ function Activities(start) {
         <div class="q-text">${B(a.title)}</div>
         <p style="font-weight:800">${B(a.task)}</p>
         ${a.stimulus ? `<div class="pics n1 activity-stimulus">${pic(a.stimulus, "", true)}</div>` : ""}
+        ${a.kind === "match" && a.imgs ? body : ""}
         <ol class="steps">${a.steps.map(s => `<li>${B(s)}</li>`).join("")}</ol>
-        ${body}
+        ${a.kind === "match" && a.imgs ? "" : body}
         ${a.guide ? `<div class="btnrow"><button class="bigbtn pink" id="toGuide">✏️ Draw along: step by step<span class="th">วาดตามทีละขั้น</span></button></div>` : ""}
         <div class="score-card"><h3>📋 Scoring criteria<span class="th">เกณฑ์การให้คะแนน</span></h3><p style="font-weight:800;margin:0">${B(a.scoring)}</p>${rub}</div>
         <div class="btnrow"><button class="bigbtn ${shown ? "grey" : "green"}" id="ans">${shown ? `🙈 Hide answer<span class="th">ซ่อนคำตอบ</span>` : `👀 Show answer<span class="th">ดูคำตอบ</span>`}</button></div>

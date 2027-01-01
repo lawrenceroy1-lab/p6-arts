@@ -95,7 +95,7 @@ slide(65, "look", P("What is a sculpture?", "ประติมากรรม�
       [pic("clayFinal:hippo", "hippo.jpg"), pic("clayFinal:doll", "doll.jpg")])
 slide(65, "look", P("Adding = stick clay ON", "การเพิ่ม = ติดดินเพิ่ม"),
       [P("Stick or attach more clay.", "ติดหรือแปะดินเพิ่ม")],
-      [pic("clayAdd")])
+      [pic("clayAdd", "adding-p65-verified.webp")])
 slide(65, "look", P("Reducing = take clay OFF", "การลด = เอาดินออก"),
       [P("Scrape, cut, squeeze or pull clay away.", "ขูด ตัด บีบ หรือดึงดินออก")],
       [pic("clayReduce")])
@@ -173,6 +173,7 @@ ACTIVITIES = [
      "steps": [P("Look at the shapes in each sculpture.", "ดูรูปทรงในงานปั้นแต่ละชิ้น"), P("Find the same shapes on the right.", "หารูปทรงเดียวกันทางขวา")],
      "pairs": [["clayFinal:tank", "clayParts:tank"], ["clayFinal:doll", "clayParts:doll"], ["clayFinal:hippo", "clayParts:hippo"], ["clayFinal:bun", "clayParts:bun"]],
      "order": [2, 3, 0, 1],
+     "imgs": {"clayFinal:tank": "img/unit4/p74-final-cart-verified.webp", "clayFinal:doll": "img/unit4/p74-final-doll-verified.webp", "clayFinal:hippo": "img/unit4/p74-final-hippo-verified.webp", "clayFinal:bun": "img/unit4/p74-final-bun-verified.webp", "clayParts:tank": "img/unit4/p74-parts-cart-verified.webp", "clayParts:doll": "img/unit4/p74-parts-doll-verified.webp", "clayParts:hippo": "img/unit4/p74-parts-hippo-verified.webp", "clayParts:bun": "img/unit4/p74-parts-bun-verified.webp"},
      "answer": P("Tank → blocks and wheels · Doll → cone, head, arms · Hippo → ovals and small parts · Cutie Bun → head, nose, ears and bun",
                  "รถถัง → ก้อนเหลี่ยมและล้อ · ตุ๊กตา → กรวย หัว แขน · ฮิปโป → วงรีและชิ้นเล็ก · หนูจุก → หัว จมูก หู และจุก"),
      "scoring": P("20 marks: 5 marks for each pair.", "20 คะแนน: คู่ละ 5 คะแนน")},
@@ -211,7 +212,7 @@ TEST = [
     {"page": 78, "q": P("Which one makes 3D art?", "ข้อใดใช้สร้างงานศิลปะ 3 มิติ"),
      "options": [P("Drawing", "การวาด"), P("Printing", "การพิมพ์ภาพ"), P("Painting", "การระบายสี"), P("Sculpting", "การปั้น")], "answer": 3,
      "why": P("A sculpture is 3D.", "งานปั้นเป็น 3 มิติ")},
-    {"page": 78, "q": P("Which technique is in this picture?", "ภาพนี้ใช้เทคนิคใด"), "fig": "clayBottle",
+    {"page": 78, "q": P("Which technique is in this picture?", "ภาพนี้ใช้เทคนิคใด"), "img": "img/unit4/bottle-p78-verified.webp",
      "options": [P("Adding technique", "เทคนิคการเพิ่ม"), P("Reducing technique", "เทคนิคการลด"), P("Symmetry", "ความสมมาตร"), P("Balancing", "ความสมดุล")], "answer": 0,
      "why": P("Clay is added to cover the bottle.", "เพิ่มดินหุ้มขวด")},
     {"page": 79, "q": P("Which technique does the picture show?", "ภาพแสดงเทคนิคใด"), "fig": "clayReduce",

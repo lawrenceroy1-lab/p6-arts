@@ -84,7 +84,7 @@ def slide(page, routine, title, lines, pics=(), vote=None, tip=None, lesson=None
 # Lesson 1: art in our lives (p.104 to 106)
 slide(104, "start", P("Visual arts reflect lives", "ทัศนศิลป์สะท้อนชีวิต"),
       [P("Art shows how people live.", "ศิลปะแสดงวิถีชีวิตของผู้คน"), P("Work · Beliefs · Festivals", "การทำงาน · ความเชื่อ · เทศกาล")],
-      [pic("lantern-4.svg")], lesson=P("Lesson 1: Art in our lives", "บทที่ 1: ศิลปะในชีวิต"))
+      [pic("lanna-lantern-illustrative.webp", P("Illustrative example: Lanna paper lantern", "ตัวอย่างภาพประกอบ: โคมกระดาษล้านนา"))], lesson=P("Lesson 1: Art in our lives", "บทที่ 1: ศิลปะในชีวิต"))
 slide(104, "think", P("Art near you", "ศิลปะใกล้ตัว"),
       [P("What art can you find in your home or town?", "เราพบศิลปะอะไรบ้างในบ้านหรือในเมือง"), P("Tell a friend.", "บอกเพื่อน")])
 slide(105, "look", P("Old art, passed down", "ศิลปะเก่าแก่ที่สืบทอดกันมา"),

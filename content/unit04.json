@@ -272,7 +272,8 @@
    ],
    "pics": [
     {
-     "fig": "clayAdd"
+     "fig": "clayAdd",
+     "img": "img/unit4/adding-p65-verified.webp"
     }
    ]
   },
@@ -1797,6 +1798,16 @@
     0,
     1
    ],
+   "imgs": {
+    "clayFinal:tank": "img/unit4/p74-final-cart-verified.webp",
+    "clayFinal:doll": "img/unit4/p74-final-doll-verified.webp",
+    "clayFinal:hippo": "img/unit4/p74-final-hippo-verified.webp",
+    "clayFinal:bun": "img/unit4/p74-final-bun-verified.webp",
+    "clayParts:tank": "img/unit4/p74-parts-cart-verified.webp",
+    "clayParts:doll": "img/unit4/p74-parts-doll-verified.webp",
+    "clayParts:hippo": "img/unit4/p74-parts-hippo-verified.webp",
+    "clayParts:bun": "img/unit4/p74-parts-bun-verified.webp"
+   },
    "answer": [
     "Tank → blocks and wheels · Doll → cone, head, arms · Hippo → ovals and small parts · Cutie Bun → head, nose, ears and bun",
     "รถถัง → ก้อนเหลี่ยมและล้อ · ตุ๊กตา → กรวย หัว แขน · ฮิปโป → วงรีและชิ้นเล็ก · หนูจุก → หัว จมูก หู และจุก"
@@ -2109,7 +2120,7 @@
      "Which technique is in this picture?",
      "ภาพนี้ใช้เทคนิคใด"
     ],
-    "fig": "clayBottle",
+    "img": "img/unit4/bottle-p78-verified.webp",
     "options": [
      [
       "Adding technique",

@@ -518,3 +518,6 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 }
 
 .mat .material-photo { display:block; width:100%; max-width:220px; height:110px; object-fit:contain; margin:0 auto; border-radius:8px; }
+
+.match-book .book-match-photo { display:block; width:100%; height:220px; object-fit:contain; border-radius:8px; }
+@media(max-width:600px){ .match-book .book-match-photo{ height:clamp(100px,34vw,170px); } }
