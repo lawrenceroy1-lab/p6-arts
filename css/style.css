@@ -529,3 +529,10 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .pg-slide figure:has(img[src*="q-storyboards.svg"]) > img { flex:1 1 auto; min-height:0; max-height:calc(100% - 50px) !important; }
 .pg-stage:has(.pg-slide:not([hidden]) img[src*="q-storyboards.svg"]) { min-height:330px; }
 .pg-tile .picture-zoom { display:none !important; }
+
+/* Equal, neutral presentation of the original source-matched art options. */
+.quiz-q img.clay-tank-source { width:100%; max-width:260px!important; }
+.opts:has(.p59-choice) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.opts:has(.p59-choice) .opt { display:flex; flex-direction:column; align-items:center; gap:5px; padding:7px; min-width:0; }
+.opts:has(.p59-choice) .opt > span:last-child { width:100%; min-width:0; }
+.opts img.p59-choice { display:block; width:100%; height:auto; max-height:160px; object-fit:contain; border-radius:8px; background:white; }

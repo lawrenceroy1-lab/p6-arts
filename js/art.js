@@ -4,6 +4,9 @@ const Art = (() => {
   let uid = 0;
   const id = p => `${p}${++uid}`;
 
+  // Original source-matched art examples, with stable figure identifiers and neutral descriptions.
+  const bookChoice = (subject, alt) => `<img class="lesson-image p59-choice" src="img/unit3/p59-${subject}-source-verified.webp" alt="${alt}" width="768" height="512" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>`;
+
   // ---------- colour helpers ----------
   function mix(hex, to, f) {           // f = 0..1 towards "to"
     const a = parseInt(hex.slice(1), 16), b = parseInt(to.slice(1), 16);
@@ -351,7 +354,7 @@ const Art = (() => {
     glassFruit: () => svg(400, 280, glassFruit(400, 280)),
     veg: () => svg(400, 280, veg(400, 280)),
     // Unit 4 clay pictures (drawn in js/clay.js). crop() shows only part of a step picture.
-    clayFinal: g => typeof Clay !== "undefined" ? crop(Clay.draw(g, Clay.count(g)), "272 20 368 330") : "",
+    clayFinal: g => g === "tank" ? '<img class="lesson-image clay-tank-source" src="img/unit4/p79-toy-tank-source-verified.webp" alt="Handmade blue clay toy with circular windows, wheels and attached clay parts" width="1152" height="768" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">' : typeof Clay !== "undefined" ? crop(Clay.draw(g, Clay.count(g)), "272 20 368 330") : "",
     clayParts: g => typeof Clay !== "undefined" ? crop(Clay.draw(g, 2), "16 48 208 268") : "",
     clayBottle: () => '<img class="clay-bottle lesson-image" src="img/unit4/bottle-p78-verified.webp" alt="Two pictures of the same bottle before and after a clay change" width="1280" height="853" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">',
     clayShapes: () => typeof Clay !== "undefined" ? Clay.shapes() : "",
@@ -368,7 +371,7 @@ const Art = (() => {
     sort1: () => svg(200, 180, octagon(100, 90, 62, "#1E88E5")),
     sort2: () => svg(200, 180, apple(100, 95, 60)),
     sort3: () => svg(200, 180, umbrella(100, 80, 70)),
-    sort4: () => svg(200, 180, puppyBall(100, 90, 55)),
+    sort4: () => bookChoice("puppy", "Standing puppy drawing"),
     sort5: () => svg(200, 180, teapot(100, 95, 60)),
     sort6: () => svg(200, 180, `<circle cx="100" cy="90" r="62" fill="none" stroke="#FB8C00" stroke-width="3.5"/>`),
     sort7: () => svg(200, 180, pyramid(100, 145, 120, 110, "#B0BEC5", { shadow: true })),
@@ -378,10 +381,10 @@ const Art = (() => {
     t1b: () => svg(200, 170, hatchBall(100, 85, 60, { shadow: true })),
     t1c: () => svg(200, 170, apple(100, 95, 58, { flat: "line" })),
     t1d: () => svg(200, 170, `<rect x="45" y="20" width="110" height="130" fill="none" stroke="${INK}" stroke-width="3.5"/>`),
-    t3a: () => svg(200, 170, mango(100, 90, 55, 3)),
-    t3b: () => svg(200, 170, kid(100, 160, 130, { shirt: "#FF7043", skirt: "#EC407A" })),
-    t3c: () => svg(200, 170, puppyBall(100, 85, 55)),
-    t3d: () => svg(200, 170, tree(100, 160, 75, { shadow: true })),
+    t3a: () => bookChoice("mango", "Mango drawing"),
+    t3b: () => bookChoice("girl", "Girl drawing"),
+    t3c: () => bookChoice("puppy", "Standing puppy drawing"),
+    t3d: () => bookChoice("tree", "Tree drawing"),
     t5: () => svg(480, 320, beach(480, 320)),
     t6: () => svg(320, 260, vase(140, 220, 100)),
     t8: () => svg(260, 220, `<polygon points="60,70 160,70 160,190 60,190" fill="#90CAF9" stroke="${INK}" stroke-width="2.5"/><polygon points="60,70 100,35 200,35 160,70" fill="#90CAF9" stroke="${INK}" stroke-width="2.5"/><polygon points="160,70 200,35 200,155 160,190" fill="#90CAF9" stroke="${INK}" stroke-width="2.5"/>`),
