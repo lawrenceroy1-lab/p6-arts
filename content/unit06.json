@@ -964,7 +964,14 @@
    "scoring": [
     "20 marks: 5 marks for each picture.",
     "20 คะแนน: ภาพละ 5 คะแนน"
-   ]
+   ],
+   "stimulus": {
+    "img": "img/unit6/p2-302-art-from-religion.webp",
+    "cap": [
+     "Six illustrations, in book order",
+     "ภาพประกอบ 6 ภาพ ตามลำดับในหนังสือ"
+    ]
+   }
   },
   {
    "num": 3,
