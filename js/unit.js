@@ -269,7 +269,8 @@ const header = (t, extra) => `<div class="panel-title"><h2>${t}</h2>${extra || "
 function Need() {
   setHash(0);
   const m = D.materials, r = m.recommend;
-  const card = x => `<div class="mat">${Art.fig(x.fig)}<h3>${B(x.name)}</h3>${x.note ? `<p>${B(x.note)}</p>` : ""}</div>`;
+  const materialPhoto = { matSharpener: "img/materials/sharpener.webp", matTissue: "img/materials/tissue-cloth.webp", matBoard: "img/materials/plastic-folder.webp" };
+  const card = x => `<div class="mat">${materialPhoto[x.fig] ? assetImage(materialPhoto[x.fig], plain(x.name), true, "material-photo") : Art.fig(x.fig)}<h3>${B(x.name)}</h3>${x.note ? `<p>${B(x.note)}</p>` : ""}</div>`;
   view().innerHTML = `<div class="panel">${header(`🎒 What you need<span class="th">สิ่งที่ต้องใช้</span>`)}
     <p style="font-weight:800">${B(m.intro)}</p>
     <h3 class="section-h">✅ Everyone needs<span class="th">ทุกคนต้องมี</span></h3>

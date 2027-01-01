@@ -516,3 +516,5 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .clay-studio .step-visual .pg-tile { min-width: 52px; }
   .studio .step-name { margin:6px 0 8px; }
 }
+
+.mat .material-photo { display:block; width:100%; max-width:220px; height:110px; object-fit:contain; margin:0 auto; border-radius:8px; }
