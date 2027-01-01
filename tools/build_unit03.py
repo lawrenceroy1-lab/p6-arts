@@ -337,7 +337,7 @@ ACTIVITIES = [
 # ---------------------------------------------------------------- UNIT TEST (book p.59 to 61), for class review
 TEST = [
     {"page": 59, "q": P("Which choice shows a 3D sketch?", "ข้อใดเป็นภาพร่าง 3 มิติ"), "options": ["fig:t1a", "fig:t1b", "fig:t1c", "fig:t1d"], "answer": 1,
-     "why": P("It has shading, so it looks round.", "มีการแรเงา จึงดูกลม")},
+     "why": P("The curved contour lines suggest a three-dimensional form.", "เส้นโค้งตามรูปทรงช่วยให้เห็นรูปทรงสามมิติ")},
     {"page": 59, "q": P("Which choice describes a 3D drawing?", "ข้อใดบอกลักษณะของภาพวาด 3 มิติ"),
      "options": [P("A cave with depth", "ถ้ำที่มีความลึก"), P("A 4×6\" photo", "รูปถ่ายขนาด 4×6 นิ้ว"), P("A sheet of drawing paper", "กระดาษวาดเขียนหนึ่งแผ่น"), P("A piece of locally woven cloth", "ผ้าทอพื้นเมืองหนึ่งผืน")], "answer": 0,
      "why": P("3D shows depth. A cave is deep.", "3 มิติแสดงความลึก ถ้ำมีความลึก")},

@@ -254,8 +254,8 @@ function scrollToStoryboard() {
 // Do not move the page on answer selection and do not affect any test/game result.
 function alignSourceArt() {
   requestAnimationFrame(() => requestAnimationFrame(() => {
-    const v = view(), choices = v.querySelector('.opts:has(.p59-choice)');
-    const toy = v.querySelector('.q-fig .clay-tank-source, .quiz-q .clay-tank-source, .quiz-q .clay-model-source');
+    const v = view(), choices = v.querySelector('.opts:has(.p59-choice), .opts:has(.source-q1-choice)');
+    const toy = v.querySelector('.q-fig .clay-tank-source, .quiz-q .clay-tank-source, .quiz-q .clay-model-source, .q-fig .source-q8-prism');
     const puppy = v.querySelector('.sort-item .p59-choice');
     const block = choices || toy?.closest('.q-fig, .quiz-q') || puppy?.closest('.sort-pool');
     if (!block) return;
