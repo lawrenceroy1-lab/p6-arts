@@ -104,7 +104,7 @@ slide(106, "vote", P("Folk wisdom art uses...", "งานศิลปะภู�
 slide(107, "look", P("Religion inspires art", "ศาสนาเป็นแรงบันดาลใจของศิลปะ"),
       [P("In the past, religion was a big inspiration.", "ในอดีต ศาสนาเป็นแรงบันดาลใจสำคัญ"),
        P("Lai Thai patterns are intricate and unique to Thailand.", "ลายไทยประณีตและเป็นเอกลักษณ์ของไทย")],
-      [pic("lotus-4.svg")], lesson=P("Lesson 2: Art and religion", "บทที่ 2: ศิลปะกับศาสนา"))
+      [pic("p107-motifs-illustrative.webp", P("Illustrative reconstructions: carved stucco, wood and decorated glass.", "ภาพจำลองเพื่อการเรียนรู้: ลายปูนปั้น ไม้แกะสลัก และกระจกประดับ"))], lesson=P("Lesson 2: Art and religion", "บทที่ 2: ศิลปะกับศาสนา"))
 slide(108, "point", P("The lotus pattern", "ลายบัว"),
       [P("Stucco petals around the base of a chedi or a Buddha statue.", "กลีบบัวปูนปั้นรอบฐานเจดีย์หรือฐานพระพุทธรูป"),
        P("The shape comes from lotus petals.", "รูปทรงมาจากกลีบดอกบัว")],
@@ -126,8 +126,8 @@ slide(110, "look", P("Each region is special", "แต่ละภาคมี�
       [pic("lantern-4.svg")], lesson=P("Lesson 3: Art and local culture", "บทที่ 3: ศิลปะกับวัฒนธรรมท้องถิ่น"))
 slide(111, "look", P("Houses fit the land", "บ้านเหมาะกับพื้นที่"),
       [P("Near a river: a house on stilts.", "ริมแม่น้ำ: บ้านใต้ถุนสูง"), P("In the hills: a house with a basement.", "บนเนินเขา: บ้านมีห้องใต้ดิน")],
-      [pic("houses.svg")])
-slide(111, "vote", P("What decides the style of houses?", "อะไรเป็นตัวกำหนดแบบบ้าน"), [AB], [pic("houses.svg")],
+      [pic("p111-housing-illustrative.webp", P("Original illustration of two house settings.", "ภาพประกอบใหม่ของบ้านในสภาพแวดล้อมสองแบบ"))])
+slide(111, "vote", P("What decides the style of houses?", "อะไรเป็นตัวกำหนดแบบบ้าน"), [AB], [pic("p111-housing-illustrative.webp", P("Original illustration of two house settings.", "ภาพประกอบใหม่ของบ้านในสภาพแวดล้อมสองแบบ"))],
       vote={"options": [P("A. Clothing", "A. การแต่งกาย"), P("B. Geography (the land)", "B. ภูมิศาสตร์ (สภาพพื้นที่)")], "answer": 1,
             "why": P("Houses are built to fit the land.", "บ้านสร้างให้เหมาะกับสภาพพื้นที่")})
 slide(111, "point", P("Food and clothes", "อาหารและเสื้อผ้า"),

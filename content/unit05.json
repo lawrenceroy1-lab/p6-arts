@@ -555,7 +555,7 @@
    ],
    "pics": [
     {
-     "img": "img/unit5/map.svg"
+     "img": "img/unit5/p89-public-park-source.svg"
     }
    ]
   },
@@ -581,10 +581,10 @@
    ],
    "pics": [
     {
-     "img": "img/unit5/national-park-practice.webp",
+     "img": "img/unit5/p90-national-park-source.svg",
      "cap": [
-      "Practice map, not the book map. Trace the path to all four landmarks.",
-      "แผนที่ตัวอย่าง ไม่ใช่แผนที่ในหนังสือ ลากนิ้วตามทางไปยังสถานที่ทั้งสี่"
+      "Original redrawn practice map based on textbook p.90, not a scan.",
+      "แผนที่ฝึกวาดใหม่จากหนังสือหน้า 90 ไม่ใช่ภาพสแกน"
      ]
     }
    ],
@@ -611,7 +611,7 @@
    ],
    "pics": [
     {
-     "img": "img/unit5/map.svg"
+     "img": "img/unit5/p89-public-park-source.svg"
     }
    ],
    "vote": {

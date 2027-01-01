@@ -536,3 +536,12 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .opts:has(.p59-choice) .opt { display:flex; flex-direction:column; align-items:center; gap:5px; padding:7px; min-width:0; }
 .opts:has(.p59-choice) .opt > span:last-child { width:100%; min-width:0; }
 .opts img.p59-choice { display:block; width:100%; height:auto; max-height:160px; object-fit:contain; border-radius:8px; background:white; }
+
+/* Existing source-matched clay model photographs remain unclipped in own-game questions. */
+.quiz-q img.clay-model-source { display:block; width:100%; height:auto; max-width:260px!important; margin:6px auto; border-radius:12px; }
+
+/* Original craft-tools photo with the exact existing bilingual teaching labels. */
+.clay-tools-visual { width:100%; max-width:640px; margin:auto; }
+.clay-tools-photo { display:block; width:100%; height:auto; max-height:min(300px,42vh); object-fit:contain; border-radius:12px; }
+.clay-tool-labels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; text-align:center; font-weight:800; font-size:clamp(.74rem,1.7vw,1.05rem); padding:7px 0; line-height:1.22; }
+.clay-tool-labels > div { overflow-wrap:anywhere; }

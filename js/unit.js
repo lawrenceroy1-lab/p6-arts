@@ -33,7 +33,7 @@ function assetImage(src, alt = "", main = false, cls = "") {
 function pic(p, cls, main = false, fallback = "") {
   if (!p) return "";
   const inner = p.img ? assetImage(p.img, p.cap ? p.cap[0] : fallback, main) : Art.fig(p.fig);
-  return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}${p.img === "img/unit5/q-storyboards.svg" ? `<a class="picture-zoom" href="img/unit5/q-storyboards.svg?v=20270102p101" target="_blank" rel="noopener">${B(["🔍 Open picture big", "ดูภาพใหญ่"])}</a>` : ""}</figure>`;
+  return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}${["img/unit5/q-storyboards.svg", "img/unit5/p89-public-park-source.svg", "img/unit5/p90-national-park-source.svg"].includes(p.img) ? `<a class="picture-zoom" href="${esc(p.img)}?v=20270102sourceMap" target="_blank" rel="noopener">${B(["🔍 Open picture big", "ดูภาพใหญ่"])}</a>` : ""}</figure>`;
 }
 // A failed picture gets one automatic retry, then a visible retry control in
 // the reserved picture area. Thumbnails never contain a nested retry button.
@@ -228,7 +228,7 @@ function scrollToLesson() {
   // sticky header if it is clipped. Keep the book navigation and full image.
   let heroClipped = false;
   if (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid, .match-book .book-match-photo")) {
-    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .activity-stimulus .lesson-image, .art-option-grid, .match-book .book-match-photo");
+    const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .slide .pics .clay-tools-visual, .activity-stimulus .lesson-image, .art-option-grid, .match-book .book-match-photo");
     if (hero) {
       const box = hero.getBoundingClientRect();
       heroClipped = !!box.height && (box.top < topbar + 10 || box.bottom > innerHeight - 12);
@@ -255,7 +255,7 @@ function scrollToStoryboard() {
 function alignSourceArt() {
   requestAnimationFrame(() => requestAnimationFrame(() => {
     const v = view(), choices = v.querySelector('.opts:has(.p59-choice)');
-    const toy = v.querySelector('.q-fig .clay-tank-source, .quiz-q .clay-tank-source');
+    const toy = v.querySelector('.q-fig .clay-tank-source, .quiz-q .clay-tank-source, .quiz-q .clay-model-source');
     const puppy = v.querySelector('.sort-item .p59-choice');
     const block = choices || toy?.closest('.q-fig, .quiz-q') || puppy?.closest('.sort-pool');
     if (!block) return;

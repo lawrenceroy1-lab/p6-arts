@@ -119,12 +119,13 @@ slide(88, "vote", P("Show each part of a food. Which one?", "แสดงแต�
             "why": P("A picture diagram shows each part clearly.", "ภาพแผนภาพแสดงแต่ละส่วนได้ชัดเจน")})
 slide(89, "look", P("Diagram", "แผนผัง"),
       [P("A diagram shows WHERE things are.", "แผนผังแสดงว่าสิ่งต่าง ๆ อยู่ที่ไหน"), P("Simple, clear, easy to understand.", "ง่าย ชัดเจน เข้าใจง่าย")],
-      [pic("map.svg")])
+      [pic("p89-public-park-source.svg")])
 slide(90, "point", P("A map of a national park", "แผนที่อุทยานแห่งชาติ"),
       [P("Waterfall · Shelter · Bird watching point · Flower garden", "น้ำตก · ที่พัก · จุดดูนก · สวนดอกไม้"),
        P("A bird's eye view with a simple layout.", "มุมมองแบบตานก วางผังง่าย ๆ")],
+      [pic("p90-national-park-source.svg", P("Original redrawn practice map based on textbook p.90, not a scan.", "แผนที่ฝึกวาดใหม่จากหนังสือหน้า 90 ไม่ใช่ภาพสแกน"))],
       tip=P("Try it: draw the way from your home to school.", "ลองดู: วาดทางจากบ้านไปโรงเรียน"))
-slide(90, "vote", P("Why do we draw a diagram?", "เราวาดแผนผังเพื่ออะไร"), [AB], [pic("map.svg")],
+slide(90, "vote", P("Why do we draw a diagram?", "เราวาดแผนผังเพื่ออะไร"), [AB], [pic("p89-public-park-source.svg")],
       vote={"options": [P("A. To show the layout of a place", "A. แสดงผังของสถานที่"), P("B. To show our feelings", "B. แสดงความรู้สึก")], "answer": 0,
             "why": P("A diagram shows the overall layout of a place.", "แผนผังแสดงผังโดยรวมของสถานที่")})
 

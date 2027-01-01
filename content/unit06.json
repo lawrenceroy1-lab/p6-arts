@@ -426,7 +426,11 @@
    ],
    "pics": [
     {
-     "img": "img/unit6/lotus-4.svg"
+     "img": "img/unit6/p107-motifs-illustrative.webp",
+     "cap": [
+      "Illustrative reconstructions: carved stucco, wood and decorated glass.",
+      "ภาพจำลองเพื่อการเรียนรู้: ลายปูนปั้น ไม้แกะสลัก และกระจกประดับ"
+     ]
     }
    ],
    "lesson": [
@@ -642,7 +646,11 @@
    ],
    "pics": [
     {
-     "img": "img/unit6/houses.svg"
+     "img": "img/unit6/p111-housing-illustrative.webp",
+     "cap": [
+      "Original illustration of two house settings.",
+      "ภาพประกอบใหม่ของบ้านในสภาพแวดล้อมสองแบบ"
+     ]
     }
    ]
   },
@@ -664,7 +672,11 @@
    ],
    "pics": [
     {
-     "img": "img/unit6/houses.svg"
+     "img": "img/unit6/p111-housing-illustrative.webp",
+     "cap": [
+      "Original illustration of two house settings.",
+      "ภาพประกอบใหม่ของบ้านในสภาพแวดล้อมสองแบบ"
+     ]
     }
    ],
    "vote": {
