@@ -552,3 +552,8 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .opts:has(.source-q1-choice) .opt > span:last-child { width:100%; min-width:0; }
 .opts .source-q1-choice { width:100%; max-height:135px; display:block; background:#fff; border-radius:8px; }
 .q-fig svg.source-q8-prism { width:auto; max-width:100%; max-height:270px; height:auto; display:block; margin:0 auto; }
+
+/* Keep the exact craft-parts chart large and make its full-size view reachable. */
+.pg-slide figure:has(img[src*="img/unit4/parts/"]) > .picture-zoom { flex:0 0 auto; min-height:40px; width:auto; }
+.pg-slide figure:has(img[src*="img/unit4/parts/"]) > img { flex:1 1 auto; min-height:0; max-height:calc(100% - 86px)!important; }
+.pg-stage:has(.pg-slide:not([hidden]) img[src*="img/unit4/parts/"]) { min-height:330px; }

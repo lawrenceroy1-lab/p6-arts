@@ -33,7 +33,7 @@ function assetImage(src, alt = "", main = false, cls = "") {
 function pic(p, cls, main = false, fallback = "") {
   if (!p) return "";
   const inner = p.img ? assetImage(p.img, p.cap ? p.cap[0] : fallback, main) : Art.fig(p.fig);
-  return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}${["img/unit5/q-storyboards.svg", "img/unit5/p89-public-park-source.svg", "img/unit5/p90-national-park-source.svg"].includes(p.img) ? `<a class="picture-zoom" href="${esc(p.img)}?v=20270102sourceMap" target="_blank" rel="noopener">${B(["🔍 Open picture big", "ดูภาพใหญ่"])}</a>` : ""}</figure>`;
+  return `<figure class="pic ${cls || ""}">${inner}${p.cap ? `<figcaption>${B(p.cap)}</figcaption>` : ""}${["img/unit5/q-storyboards.svg", "img/unit5/p89-public-park-source.svg", "img/unit5/p90-national-park-source.svg"].includes(p.img) || p.img?.startsWith("img/unit4/parts/") ? `<a class="picture-zoom" href="${esc(p.img)}?v=20270102sourceMap" target="_blank" rel="noopener">${B(["🔍 Open picture big", "ดูภาพใหญ่"])}</a>` : ""}</figure>`;
 }
 // A failed picture gets one automatic retry, then a visible retry control in
 // the reserved picture area. Thumbnails never contain a nested retry button.
