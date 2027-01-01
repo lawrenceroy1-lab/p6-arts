@@ -955,9 +955,6 @@
     ],
     "8": [
      "img/unit4/bun-3.jpg"
-    ],
-    "9": [
-     "img/unit4/bun-4.jpg"
     ]
    }
   },
@@ -1274,9 +1271,6 @@
     "1": [
      "img/unit4/hippo-1.jpg"
     ],
-    "4": [
-     "img/unit4/hippo-2.jpg"
-    ],
     "7": [
      "img/unit4/hippo-3.jpg"
     ],
@@ -1442,7 +1436,7 @@
     "3": [
      "img/unit4/elephant-3.jpg"
     ],
-    "4": [
+    "5": [
      "img/unit4/elephant-4.jpg"
     ],
     "6": [
@@ -1748,9 +1742,6 @@
    "alts": {
     "2": [
      "img/unit4/relief-1.jpg"
-    ],
-    "5": [
-     "img/unit4/relief-2.jpg"
     ],
     "9": [
      "img/unit4/relief-3.jpg"
