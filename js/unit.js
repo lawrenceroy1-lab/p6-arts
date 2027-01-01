@@ -224,18 +224,20 @@ function scrollToLesson() {
   const v = document.getElementById("bookBar") || view();
   const topbar = document.querySelector(".topbar")?.getBoundingClientRect().height || 70;
   let target = Math.max(0, v.getBoundingClientRect().top + scrollY - topbar - 10);
-  // On a short phone, move just far enough to show the entire main visual
-  // below the sticky header. Do not shrink the picture or lose navigation.
-  if (!unitWide.matches && (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid"))) {
+  // On any short viewport, align the selected main visual beneath the
+  // sticky header if it is clipped. Keep the book navigation and full image.
+  let heroClipped = false;
+  if (tab === "lessons" || view().querySelector(".activity-stimulus, .art-option-grid")) {
     const hero = view().querySelector(".slide .pics .pg-stage, .slide .pics .pic > .lesson-image, .slide .pics .pic > svg, .activity-stimulus .lesson-image, .art-option-grid");
     if (hero) {
       const box = hero.getBoundingClientRect();
+      heroClipped = !!box.height && (box.top < topbar + 10 || box.bottom > innerHeight - 12);
       const top = box.top + scrollY, bottom = box.bottom + scrollY;
       if (box.height && bottom - target > innerHeight - 12)
         target = Math.max(target, Math.min(bottom - innerHeight + 12, top - topbar - 12));
     }
   }
-  if (v.getBoundingClientRect().top < topbar || !unitWide.matches)
+  if (v.getBoundingClientRect().top < topbar || !unitWide.matches || heroClipped)
     window.scrollTo({ top: target, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 }
 function renderBookBar() {
@@ -329,7 +331,7 @@ function Lessons(start) {
       if (chipRect.left < pickRect.left) lessonPick.scrollLeft += chipRect.left - pickRect.left;
     }
     view().querySelectorAll(".vote-opt").forEach(b => b.onclick = () => { shown = true; draw(); });
-    on("ans", () => { shown = !shown; draw(); });
+    on("ans", () => { shown = !shown; draw(); if (v && (v.img || v.fig)) requestAnimationFrame(scrollToLesson); });
     on("lp", () => move(-1));
     on("ln", () => { if (i === S.length - 1) { tab = "acts"; renderTabs(); go(0); } else move(1); });
     if (s.routine[0] === "DRAW ALONG") { view().querySelector(".slide-body").insertAdjacentHTML("beforeend", `<div class="btnrow"><button class="bigbtn pink" id="toDraw">✏️ Start drawing<span class="th">เริ่มวาด</span></button></div>`); on("toDraw", () => { tab = "draw"; renderTabs(); go(Math.max(0, D.guides.findIndex(x => x.id === s.guide))); }); }
