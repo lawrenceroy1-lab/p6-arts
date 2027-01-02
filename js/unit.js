@@ -257,7 +257,8 @@ function alignSourceArt() {
     const v = view(), choices = v.querySelector('.opts:has(.p59-choice), .opts:has(.source-q1-choice)');
     const toy = v.querySelector('.q-fig .clay-tank-source, .quiz-q .clay-tank-source, .quiz-q .clay-model-source, .q-fig .source-q8-prism');
     const puppy = v.querySelector('.sort-item .p59-choice');
-    const block = choices || toy?.closest('.q-fig, .quiz-q') || puppy?.closest('.sort-pool');
+    const religious = v.querySelector('.activity-stimulus img[src*="p2-302-art-from-religion.webp"]');
+    const block = choices || toy?.closest('.q-fig, .quiz-q') || puppy?.closest('.sort-pool') || religious;
     if (!block) return;
     const sticky = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 0;
     const target = puppy ? puppy.closest('.sort-item') : block;
@@ -296,6 +297,23 @@ function go(i) {
   ({ need: Need, words: Words, lessons: Lessons, draw: DrawAlong, acts: Activities, test: TestReview, games: Games })[tab](i || 0);
   renderBookBar();
   alignSourceArt();
+  // The tall p.113 six-panel sheet can settle after the initial layout pass.
+  const religionSheet = view().querySelector('.activity-stimulus img[src*="p2-302-art-from-religion.webp"]');
+  if (religionSheet) {
+    const hash = location.hash;
+    let cancelled = false;
+    const input = () => { cancelled = true; };
+    const events = ["wheel", "touchstart", "pointerdown", "keydown"];
+    events.forEach(e => window.addEventListener(e, input, {capture:true, once:true, passive:true}));
+    setTimeout(() => {
+      events.forEach(e => window.removeEventListener(e,input,true));
+      if (cancelled || !religionSheet.isConnected || location.hash !== hash) return;
+      const bar = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 60;
+      const r = religionSheet.getBoundingClientRect();
+      if (r.height && (r.top < bar + 6 || r.bottom > innerHeight - 6))
+        window.scrollTo({top:Math.max(0,scrollY+r.top-bar-10),behavior:"auto"});
+    }, 180);
+  }
 }
 const header = (t, extra) => `<div class="panel-title"><h2>${t}</h2>${extra || ""}</div>`;
 

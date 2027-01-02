@@ -595,3 +595,9 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .clay-studio .project-brief .pg-slide figure:has(img[src*="img/unit4/parts/"])>img{max-height:calc(100% - 86px)!important;}
   .slide .pg-stage:has(.pg-slide:not([hidden]) img[src*="img/unit4/parts/"]){min-height:370px;}
 }
+
+/* The six p.113 source-order panels form one tall reference sheet. Give it
+   more of the screen, while retaining the original six-panel order and zoom. */
+@media(min-width:800px){
+  .activity-stimulus img[src*="p2-302-art-from-religion.webp"]{width:auto!important;height:auto!important;max-width:100%!important;max-height:min(71vh,680px)!important;object-fit:contain;margin-inline:auto;}
+}
