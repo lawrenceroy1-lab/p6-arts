@@ -520,6 +520,20 @@ function Activities(start) {
 }
 
 // =============== ✅ UNIT TEST (class review, nothing is saved) ===============
+// Only teacher's existing visual review: next/jump can otherwise leave the new picture above the sticky header.
+function alignTeacherReviewPicture() {
+  if (!isTeacher() || tab !== "test") return;
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const picture = view().querySelector('.q-fig') || view().querySelector('.opts:has(img[data-lesson-image], svg)');
+    if (!picture) return;
+    const top = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 60;
+    const r = picture.getBoundingClientRect();
+    if (r.height && (r.top < top + 6 || r.bottom > innerHeight - 6)) {
+      const target = Math.max(0, scrollY + r.top - top - 10);
+      window.scrollTo({top:target,behavior:"auto"});
+    }
+  }));
+}
 function TestReview(start) {
   if (!isTeacher()) return ArtAssessment();
   const Q = D.test.questions;
@@ -546,9 +560,9 @@ function TestReview(start) {
     on("ans", () => { shown = !shown; draw(); });
     on("tp", () => move(-1));
     on("tn", () => { if (i === Q.length - 1) { tab = "games"; renderTabs(); go(0); } else move(1); });
-    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); else if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); alignSourceArt(); });
+    onJump(k => { i = k; shown = false; draw(); if (Q[i].optionPics) requestAnimationFrame(scrollToLesson); else if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); alignSourceArt(); alignTeacherReviewPicture(); });
   }
-  function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); alignSourceArt(); }
+  function move(d) { const n = i + d; if (n < 0 || n >= Q.length) return; i = n; shown = false; if (window.DrawPad) DrawPad.clear(); draw(); if (Q[i].img === "img/unit5/q-storyboards.svg") requestAnimationFrame(scrollToStoryboard); alignSourceArt(); alignTeacherReviewPicture(); }
   keyNav = move;
   draw();
 }

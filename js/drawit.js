@@ -195,7 +195,7 @@
   // ---------- one unit: the list of tasks + the task ----------
   let tIdx = 0, pad = null, saveTimer = null, doneSet = new Set();
   function workKey(t) { const w = who(); return `${SITE}|${UNIT}|${t.id}|${w ? w.name : "guest"}`; }
-  function renderUnit(fromLink = false) {
+  function renderUnit(fromLink = false, alignSample = false) {
     const U0 = DATA.units[UNIT];
     if (!U0) { $("unitTitle").innerHTML = B("No drawings for this unit yet.", "หน่วยนี้ยังไม่มีงานวาด"); backBars(""); return; }
     const h = location.hash.match(/t=(\d+)/); if (fromLink && h && U0.tasks[+h[1] - 1]) tIdx = +h[1] - 1;
@@ -204,8 +204,19 @@
     $("unitTitle").innerHTML = `<h1>🎨 ${B("Draw it", "วาดภาพ")}</h1><p class="dw-sub">${unitName(UNIT)}: ${BL(U0.title)}</p>`;
     $("sideTools").innerHTML = sideTools(); wireTh(() => { renderUnit(); });
     $("tabs").innerHTML = U0.tasks.map((t, i) => `<button class="tab ${i === tIdx ? "on" : ""}" data-i="${i}"><span class="dw-n">${i + 1}</span> ${BL(t.title)}${doneSet.has(t.id) ? ' <span class="dw-done" title="Saved">✅</span>' : ""}</button>`).join("");
-    document.querySelectorAll("#tabs .tab").forEach(b => b.onclick = () => { tIdx = +b.dataset.i; renderUnit(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+    document.querySelectorAll("#tabs .tab").forEach(b => b.onclick = () => { tIdx = +b.dataset.i; renderUnit(false, true); });
     renderTask(U0, U0.tasks[tIdx]);
+    if (fromLink || alignSample) {
+      const image = document.querySelector(".dw-sample img"), hash = location.hash;
+      const showSample = () => requestAnimationFrame(() => {
+        if (!image || !image.isConnected || location.hash !== hash) return;
+        const bar = document.querySelector(".topbar")?.getBoundingClientRect().bottom || 60;
+        const box = image.getBoundingClientRect();
+        if (box.height && (box.top < bar + 5 || box.bottom > innerHeight - 5))
+          window.scrollTo({top: Math.max(0, scrollY + box.top - bar - 42), behavior:"auto"});
+      });
+      if (image?.complete) showSample(); else image?.addEventListener("load", showSample, {once:true});
+    }
   }
   function renderTask(U0, t) {
     history.replaceState(null, "", `#t=${tIdx + 1}`);
@@ -295,8 +306,8 @@
         toast("✅ " + (how === "share" ? B("Saved in 🖼️ My drawings. Pick <b>Save Image</b> to keep it in Photos.", "บันทึกใน 🖼️ ภาพของฉันแล้ว เลือก <b>Save Image</b> เพื่อเก็บในรูปภาพ") : B("Saved in 🖼️ My drawings and in Downloads.", "บันทึกใน 🖼️ ภาพของฉัน และใน Downloads แล้ว")));
       }).catch(() => toast("⚠️ " + B("The picture file was made, but this device could not keep a copy in My drawings.", "สร้างไฟล์ภาพแล้ว แต่เครื่องนี้เก็บสำเนาใน ภาพของฉัน ไม่ได้")));
     };
-    $("dwPrev").onclick = () => { if (tIdx > 0) { tIdx--; renderUnit(); window.scrollTo({ top: 0, behavior: "smooth" }); } };
-    $("dwNext").onclick = () => { if (tIdx < n - 1) { tIdx++; renderUnit(); window.scrollTo({ top: 0, behavior: "smooth" }); } };
+    $("dwPrev").onclick = () => { if (tIdx > 0) { tIdx--; renderUnit(false,true); } };
+    $("dwNext").onclick = () => { if (tIdx < n - 1) { tIdx++; renderUnit(false,true); } };
   }
 
   // ---------- 🖼️ My drawings (all four subjects, this device) ----------

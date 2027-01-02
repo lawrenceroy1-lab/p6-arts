@@ -577,3 +577,10 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .match-book:has(.book-match-photo) .book-match-photo { height:clamp(100px,16vh,120px); }
   .match-book:has(.book-match-photo) .no { width:25px;height:25px;top:4px;left:4px;font-size:13px; }
 }
+
+/* Unit 3 paired shading examples: keep both comparisons together on tablets/laptops. */
+@media(min-width:800px){
+  .slide .pics.n2:has(> .pic > img[src*="img/unit3/"]){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:center;}
+  .slide .pics.n2:has(> .pic > img[src*="img/unit3/"])>.pic{min-width:0;}
+  .slide .pics.n2:has(> .pic > img[src*="img/unit3/"])>.pic>img,.slide .pics.n2:has(> .pic > img[src*="img/unit3/"])>.pic>svg{display:block;width:100%;height:auto;max-height:min(36vh,280px);object-fit:contain;margin:auto;}
+}
