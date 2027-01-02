@@ -1853,8 +1853,8 @@
     "วางแผนงานปั้น"
    ],
    "task": [
-    "Choose one thing you want to sculpt. Draw and paint it. Then draw the parts you need.",
-    "เลือกสิ่งที่อยากปั้น 1 อย่าง วาดและระบายสี แล้ววาดชิ้นส่วนที่ต้องใช้"
+    "Choose one thing you would like to sculpt. Draw and paint it in the space below.",
+    "เลือกสิ่งที่อยากปั้น 1 อย่าง วาดและระบายสีในพื้นที่ว่างด้านล่าง"
    ],
    "steps": [
     [
@@ -1862,12 +1862,8 @@
      "อยากปั้นอะไร"
     ],
     [
-     "Draw it and colour it.",
-     "วาดและระบายสี"
-    ],
-    [
-     "Which shapes and parts do you need?",
-     "ต้องใช้รูปทรงและชิ้นส่วนอะไรบ้าง"
+     "What parts do you need to sculpt your object?",
+     "ต้องใช้ชิ้นส่วนอะไรบ้างในการปั้นชิ้นงาน"
     ]
    ],
    "example": [
@@ -2261,8 +2257,8 @@
    {
     "page": 79,
     "q": [
-     "Which part of the tank was NOT made by adding or reducing?",
-     "ส่วนใดของรถถังไม่ได้ทำด้วยการเพิ่มหรือการลด"
+     "From the picture, which part of the tank was not made by adding or reducing technique?",
+     "จากภาพ ส่วนใดของรถถังไม่ได้ทำด้วยเทคนิคการเพิ่มหรือการลด"
     ],
     "fig": "clayFinal:tank",
     "options": [

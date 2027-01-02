@@ -341,7 +341,7 @@ TEST = [
     {"page": 59, "q": P("Which choice describes a 3D drawing?", "ข้อใดบอกลักษณะของภาพวาด 3 มิติ"),
      "options": [P("A cave with depth", "ถ้ำที่มีความลึก"), P("A 4×6\" photo", "รูปถ่ายขนาด 4×6 นิ้ว"), P("A sheet of drawing paper", "กระดาษวาดเขียนหนึ่งแผ่น"), P("A piece of locally woven cloth", "ผ้าทอพื้นเมืองหนึ่งผืน")], "answer": 0,
      "why": P("3D shows depth. A cave is deep.", "3 มิติแสดงความลึก ถ้ำมีความลึก")},
-    {"page": 59, "q": P("Which choice shows a 3D picture with pencil shading?", "ข้อใดเป็นภาพ 3 มิติที่แรเงาด้วยดินสอ"), "options": ["fig:t3a", "fig:t3b", "fig:t3c", "fig:t3d"], "answer": 2,
+    {"page": 59, "q": P("Which choice shows a 3D picture with pencil drawn shading?", "ข้อใดเป็นภาพ 3 มิติที่วาดแรเงาด้วยดินสอ"), "options": ["fig:t3a", "fig:t3b", "fig:t3c", "fig:t3d"], "answer": 2,
      "why": P("It is shaded with a grey pencil only.", "แรเงาด้วยดินสอสีเทาอย่างเดียว")},
     {"page": 60, "q": P("Why do we use a cast shadow?", "เราใช้เงาตกทอดเพื่ออะไร"),
      "options": [P("To make the picture bigger", "ทำให้ภาพใหญ่ขึ้น"), P("To make the picture brighter", "ทำให้ภาพสว่างขึ้น"), P("To show the picture from one angle", "ทำให้เห็นภาพจากมุมเดียว"), P("To make the picture more realistic", "ทำให้ภาพดูเหมือนจริงมากขึ้น")], "answer": 3,
