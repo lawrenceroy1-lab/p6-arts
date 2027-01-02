@@ -567,3 +567,13 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .slide .pics.n2:has(img[src*="img/unit4/hippo.jpg"]):has(img[src*="img/unit4/doll.jpg"]) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; align-items:center; }
 .slide .pics.n2:has(img[src*="img/unit4/hippo.jpg"]):has(img[src*="img/unit4/doll.jpg"]) > .pic { min-width:0; }
 .slide .pics.n2:has(img[src*="img/unit4/hippo.jpg"]):has(img[src*="img/unit4/doll.jpg"]) > .pic > .lesson-image { display:block; width:100%; height:auto; max-height:min(36vh,280px); object-fit:contain; margin:auto; }
+
+/* Keep the Book p.74 left/right matching columns, with each set in a compact 2×2 grid. */
+@media (min-width: 800px) {
+  .q-body:has(.match-book .book-match-photo) > p { margin-block:12px; }
+  .match-book:has(.book-match-photo) { gap: 12px; margin-top:4px; }
+  .match-book:has(.book-match-photo) > div { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .match-book:has(.book-match-photo) .mb-item { min-width:0; margin-bottom:0; padding:4px; }
+  .match-book:has(.book-match-photo) .book-match-photo { height:clamp(100px,16vh,120px); }
+  .match-book:has(.book-match-photo) .no { width:25px;height:25px;top:4px;left:4px;font-size:13px; }
+}
