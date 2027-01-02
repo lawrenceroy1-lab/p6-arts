@@ -584,3 +584,14 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
   .slide .pics.n2:has(> .pic > img[src*="img/unit3/"])>.pic{min-width:0;}
   .slide .pics.n2:has(> .pic > img[src*="img/unit3/"])>.pic>img,.slide .pics.n2:has(> .pic > img[src*="img/unit3/"])>.pic>svg{display:block;width:100%;height:auto;max-height:min(36vh,280px);object-fit:contain;margin:auto;}
 }
+
+/* Clay project goal/parts are instructional images, not a small side thumbnail. */
+@media(min-width:800px){
+  .clay-studio .project-brief{grid-template-columns:minmax(0,1fr);align-items:start;}
+  .clay-studio .project-brief .pg{margin-block:4px 8px;}
+  .clay-studio .project-brief .pg-stage{height:330px;min-height:0;}
+  .clay-studio .project-brief .pg-stage:has(.pg-slide:not([hidden]) img[src*="img/unit4/parts/"]){height:360px;min-height:360px;}
+  .clay-studio .project-brief .pg-slide .pic>img{max-height:calc(100% - 40px)!important;}
+  .clay-studio .project-brief .pg-slide figure:has(img[src*="img/unit4/parts/"])>img{max-height:calc(100% - 86px)!important;}
+  .slide .pg-stage:has(.pg-slide:not([hidden]) img[src*="img/unit4/parts/"]){min-height:370px;}
+}
