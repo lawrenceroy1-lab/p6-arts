@@ -562,3 +562,8 @@ body.big .with-side { grid-template-columns: minmax(0, 1fr); }
 .slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"]) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; align-items:center; }
 .slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"]) > .pic { min-width:0; }
 .slide .pics.n2:has(img[src*="lotus-4.svg"]):has(img[src*="lantern-4-pattern.svg"]) > .pic > .lesson-image { display:block; width:100%; height:auto; max-height:min(36vh,280px); object-fit:contain; margin:auto; }
+
+/* Comparing shapes (p.65): keep both original sculptures visible together. */
+.slide .pics.n2:has(img[src*="img/unit4/hippo.jpg"]):has(img[src*="img/unit4/doll.jpg"]) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; align-items:center; }
+.slide .pics.n2:has(img[src*="img/unit4/hippo.jpg"]):has(img[src*="img/unit4/doll.jpg"]) > .pic { min-width:0; }
+.slide .pics.n2:has(img[src*="img/unit4/hippo.jpg"]):has(img[src*="img/unit4/doll.jpg"]) > .pic > .lesson-image { display:block; width:100%; height:auto; max-height:min(36vh,280px); object-fit:contain; margin:auto; }
