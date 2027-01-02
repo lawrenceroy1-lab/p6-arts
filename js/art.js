@@ -5,7 +5,7 @@ const Art = (() => {
   const id = p => `${p}${++uid}`;
 
   // Original source-matched art examples, with stable figure identifiers and neutral descriptions.
-  const bookChoice = (subject, alt) => `<img class="lesson-image p59-choice" src="img/unit3/p59-${subject}-source-verified.webp" alt="${alt}" width="768" height="512" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>`;
+  const bookChoice = (subject, alt, kind = "source-verified") => `<img class="lesson-image p59-choice" src="img/unit3/p59-${subject}-${kind}.webp" alt="${alt}" width="768" height="512" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>`;
 
   // ---------- colour helpers ----------
   function mix(hex, to, f) {           // f = 0..1 towards "to"
@@ -354,7 +354,7 @@ const Art = (() => {
     glassFruit: () => svg(400, 280, glassFruit(400, 280)),
     veg: () => svg(400, 280, veg(400, 280)),
     // Unit 4 clay pictures (drawn in js/clay.js). crop() shows only part of a step picture.
-    clayFinal: g => g === "elephant" ? '<img class="lesson-image clay-model-source" src="img/unit4/elephant.jpg" alt="Hand-modelled blue clay elephant" width="800" height="599" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>' : g === "doll" ? '<img class="lesson-image clay-model-source" src="img/unit4/p74-final-doll-verified.webp" alt="Hand-modelled terracotta clay doll" width="750" height="495" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>' : g === "tank" ? '<img class="lesson-image clay-tank-source" src="img/unit4/p79-toy-tank-source-verified.webp" alt="Handmade blue clay toy with circular windows, wheels and attached clay parts" width="1152" height="768" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">' : typeof Clay !== "undefined" ? crop(Clay.draw(g, Clay.count(g)), "272 20 368 330") : "",
+    clayFinal: g => g === "elephant" ? '<img class="lesson-image clay-model-source" src="img/unit4/elephant.jpg" alt="Hand-modelled blue clay elephant" width="800" height="599" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>' : g === "doll" ? '<img class="lesson-image clay-model-source" src="img/unit4/p74-final-doll-verified.webp" alt="Hand-modelled terracotta clay doll" width="750" height="495" loading="eager" fetchpriority="high" decoding="async" data-lesson-image>' : g === "tank" ? '<img class="lesson-image clay-tank-source" src="img/unit4/p79-toy-tank-small-windows.webp" alt="Handmade blue clay toy with circular windows, wheels and attached clay parts" width="1152" height="768" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">' : typeof Clay !== "undefined" ? crop(Clay.draw(g, Clay.count(g)), "272 20 368 330") : "",
     clayParts: g => typeof Clay !== "undefined" ? crop(Clay.draw(g, 2), "16 48 208 268") : "",
     clayBottle: () => '<img class="clay-bottle lesson-image" src="img/unit4/bottle-p78-verified.webp" alt="Two pictures of the same bottle before and after a clay change" width="1280" height="853" loading="eager" fetchpriority="high" decoding="async" data-lesson-image style="max-width:100%;height:auto;display:block;margin:6px auto">',
     clayShapes: () => typeof Clay !== "undefined" ? Clay.shapes() : "",
@@ -381,10 +381,10 @@ const Art = (() => {
     t1b: () => svg(200, 170, `<g fill="none" stroke="#292929" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M38 112C40 83 60 49 99 34C129 22 157 35 172 57C163 89 139 119 103 135C75 146 49 137 38 112Z"/><path d="M44 112C69 127 93 115 118 96C143 76 157 58 166 56"/><path d="M38 112l-9 6-4-6 11-13M172 57l9-6 4 5-8 7"/></g>`, "source-q1-choice"),
     t1c: () => svg(200, 170, `<g fill="none" stroke="#b58a24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M100 49C131 31 160 56 160 94C160 132 130 148 102 149C71 150 40 132 40 95C40 57 69 31 100 49Z"/><path d="M100 49Q97 30 104 18M105 29Q126 13 145 33Q124 44 105 29Z"/></g>`, "source-q1-choice"),
     t1d: () => svg(200, 170, `<rect x="43" y="27" width="114" height="116" fill="none" stroke="#262626" stroke-width="3.5"/>`, "source-q1-choice"),
-    t3a: () => bookChoice("mango", "Mango drawing"),
+    t3a: () => bookChoice("mango", "Mango drawing", "painted"),
     t3b: () => bookChoice("girl", "Girl drawing"),
     t3c: () => bookChoice("puppy", "Standing puppy drawing"),
-    t3d: () => bookChoice("tree", "Tree drawing"),
+    t3d: () => bookChoice("tree", "Tree drawing", "painted"),
     t5: () => svg(480, 320, beach(480, 320)),
     t6: () => svg(320, 260, vase(140, 220, 100)),
     t8: () => svg(240, 270, `<g fill="#aed8ef" stroke="#272727" stroke-width="2.5" stroke-linejoin="round"><path d="M63 55L143 55 143 238 63 238Z"/><path d="M63 55L100 25 180 25 143 55Z"/><path d="M143 55L180 25 180 208 143 238Z"/></g>`, "source-q8-prism"),
